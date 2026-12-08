@@ -1,0 +1,60 @@
+Viper Strike
+Attack
+AoE, Melee, Strike, Trigger, Chaos
+Tier:
+1
+Level:
+13
+Cost:
+22 Mana
+Attack Speed:
+85% of base
+Attack Damage:
+164%
+Requires:
+Level 52
+,
+51 Dex
+,
+51 Int
+Requires:
+Dagger
+Perform a noxious stab that Poisons enemies. If the target is further away, dash to them and Trigger Virulent Burst in addition to the stab.
+Ambushing
+a target Empowers your next few Melee Attacks to also Trigger Virulent Burst the first time they Hit a target.
+Viper Strike
++0.3 metres to Melee Strike Range
+Hits inflict Poison
+100% more Magnitude of Poison inflicted
+While Dual Wielding, both weapons Hit separately, with 25% less Damage
+Targets can be affected by +1 Poisons from this skill at the same time while Dual Wielding
+Ambushing an enemy Empowers your next 3 Melee
+Attacks to Trigger Virulent Burst on Hit
+Virulent Burst
+Attack Damage:
+59%
+Explodes in an area, applying Poison on Hit.
+Hits inflict Poison
+200% more Magnitude of Poison Inflicted
+Explosion radius is 1.4 metres
+Skills can be managed in the Skills Panel.
+Viper Strike
+" data-category="ActiveSkills">
+Viper Strike
+Hits enemies, converting some of your physical damage to chaos damage and inflicting poison which will be affected by modifiers to skill duration. If dual wielding, will strike with both weapons.
+BaseType
+Viper Strike
+TargetTypes
+Ground, Enemy
+Type
+Attack, Duration, Melee, MeleeSingleTarget, DamageOverTime, Chaos, AttackInPlace
+ActiveSkillsCode
+viper_strike
+Supported By /238
+Active Type: Attack, Duration, Melee, MeleeSingleTarget, DamageOverTime, Chaos, AttackInPlace
+Fire Attunement
+Supports any skill that deals damage, causing them to
+Gain
+Fire
+Damage but deal less
+Cold

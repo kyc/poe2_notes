@@ -1,0 +1,177 @@
+# PoE2 1.0 资料库
+
+《流放之路 2》1.0.0 正式版（2026-12-11 上线）的官方资料、深度分析与构筑指南。
+
+> **数据基线说明**
+> - 官方数据：1.0.0 Patch Notes（[news/683](https://pathofexile2.com/news/683)，2026-12-08 发布）
+> - 本地 poe2brain 库：**0.5.5**（未含 1.0 内容，暗影/决斗者等新内容查不到）
+> - 因此本库中所有 1.0 数值均来自**官方公告原文或官方升华树说明**，未经 PoB2 实测
+
+---
+
+## 目录结构
+
+```
+poe2_notes/
+├── README.md                ← 本索引
+├── TODO_1.0_POST_JSON.md    ← 1.0 完整 JSON 落地后的后续工作清单（P0–P2）
+├── 01-patchnotes/  (3)      官方补丁说明（原文 / 全译 / 速览）
+├── 02-analysis/    (3)      职业与升华深度分析
+├── 03-builds/     (12)      开荒与构筑指南（全职业推荐 / 刺客毒流与陷阱开荒、速查卡、终局 + 过滤器 / 4 套 1.0 潜力股轮椅构筑）
+├── 04-reference/   (3)      升华树权威数据 + 术语表
+└── assets/                  素材
+    ├── images/     (6)      官方天赋树图
+    ├── ocr/       (13)      OCR 提取文本
+    ├── skills/    (26)      暗影技能抓取数据
+    ├── raw/        (1)      官方 API 原始 JSON
+    └── archive/    (3)      已归档的过时文档
+```
+
+---
+
+## 01 · 官方补丁说明
+
+| 文件 | 说明 |
+|---|---|
+| [poe2_1.0.0_patchnotes.md](01-patchnotes/poe2_1.0.0_patchnotes.md) | **英文原文**，2070 行。从 GGG 内部 API JSON 转换，1793 个文本节点零丢失，含 6 张天赋树图 |
+| [poe2_1.0.0_patchnotes_zh.md](01-patchnotes/poe2_1.0.0_patchnotes_zh.md) | **完整中文全译**，2056 行。逐条对应原文，数字 token 2688 个逐一比对一致 |
+| [poe2_1.0.0_summary_zh.md](01-patchnotes/poe2_1.0.0_summary_zh.md) | **中文速览**，151 行。关键时间点、核心机制改动、构筑影响解读 |
+
+---
+
+## 02 · 深度分析
+
+| 文件 | 说明 |
+|---|---|
+| [poe2_1.0.0_shadow_analysis_zh.md](02-analysis/poe2_1.0.0_shadow_analysis_zh.md) | **暗影（Shadow）总览**，300 行：两职业分野、升华树结构速查、与 1.0 全局改动的耦合、横向对比（不重复节点细节） |
+| [poe2_1.0.0_assassin_analysis_zh.md](02-analysis/poe2_1.0.0_assassin_analysis_zh.md) | **刺客（Assassin）独立分析**：Shade 复制体系、Darkness/Eclipse 经济、Killstreak 里程碑 |
+| [poe2_1.0.0_infiltrator_analysis_zh.md](02-analysis/poe2_1.0.0_infiltrator_analysis_zh.md) | **渗透者（Infiltrator）独立分析**：危险物状态机、Spectral Impale、Neurotoxin、Runic Ward 引擎 |
+
+### 刺客升华树（6 条分支）
+
+> 完整节点数值与配点方案见 [刺客升华树文档](04-reference/poe2-shadow-1.0-assassin-tree-analysis.md)
+
+| 分支 | 核心节点 | 点满 |
+|---|---|---|
+| 剧毒 | Lethal Venom | 2 点 |
+| 收割/连杀 | Reaper's Touch → Soul Collector | 4 点 |
+| 灵魂契约 | Prospero's Blade | 2 点 |
+| 鲜血追猎 | First Blood | 2 点 |
+| 印记/黑暗 | Marked for Death → Dark Fortune | 4 点 |
+| 潜行/偏斜 | Veil of Night **或** Elusive Shade | 2 点 |
+
+> 全点满需 **16 点**，角色上限 **8 点** → 必须放弃一半。
+
+### 渗透者升华树（4 条分支）
+
+> 完整节点数值与配点方案见 [渗透者升华树文档](04-reference/poe2-shadow-1.0-infiltrator-tree-analysis.md)
+
+| 分支 | 核心节点 | 点满 |
+|---|---|---|
+| 致盲/替罪羊 | Stolen Sight → Perfect Crime | 4 点 |
+| 火焰引爆 | Leave No Trace | 2 点 |
+| 周密计划 | Expert Planning | 2 点 |
+| 三大盗窃目标（单条） | Target → The Grand Heist | 4 点 |
+
+> 全点满需 **10 点以上**，角色上限 **8 点** → 必须取舍。
+
+---
+
+## 03 · 构筑指南
+
+| 文件 | 说明 |
+|---|---|
+| [poe2_1.0.0_leveling_builds_zh.md](03-builds/poe2_1.0.0_leveling_builds_zh.md) | **全职业开荒推荐**：6 个方案 + 1.0 加强/削弱对照 + 横向评级 |
+| [poe2_1.0.0_assassin_leveling_wheelchair_zh.md](03-builds/poe2_1.0.0_assassin_leveling_wheelchair_zh.md) | **刺客开荒轮椅指南**：Viper Strike 3→5 孔演进、Act 1–6 完整路线、双武器套分工与符文/基底避坑 |
+| [poe2_1.0.0_assassin_leveling_cheatsheet_zh.md](03-builds/poe2_1.0.0_assassin_leveling_cheatsheet_zh.md) | **刺客开荒技能与装备速查卡**：1–65 级里程碑总表、Act 1–4 永久奖励勾选表、商店检索正则（Regex）与十大避坑清单 |
+| [poe2_1.0.0_assassin_poison_leveling.filter](03-builds/poe2_1.0.0_assassin_poison_leveling.filter) | **刺客毒流 1.0 开荒物品过滤器**：可直接导入游戏，突出高物理匕首、跑速鞋、6 槽护符、毒/混沌精华与符文（已通过语法与零误报校验） |
+| [poe2_1.0.0_assassin_trap_leveling_zh.md](03-builds/poe2_1.0.0_assassin_trap_leveling_zh.md) | **刺客陷阱开荒指南（冰冻震荡爆发流）**：基于 Fubgun 1.0 框架并按正式 PN 勘误，单把双手陷阱物/元通吃，Act 3 起 `Detonate` 潜行 4 连碎冰秒 Boss，8 点升华零洗点直通终局 `Eclipse` |
+| [poe2_1.0.0_assassin_trap_cheatsheet_zh.md](03-builds/poe2_1.0.0_assassin_trap_cheatsheet_zh.md) | **刺客陷阱开荒一页速查卡**：1–65 级里程碑总表、Act 1–4 永久奖励勾选表、商店检索正则（双手陷阱/跑速鞋/终局暴击底子）、Boss 三步秒杀轴与十大避坑速查 |
+| [poe2_1.0.0_assassin_endgame_eclipse_zh.md](03-builds/poe2_1.0.0_assassin_endgame_eclipse_zh.md) | **刺客终局转型指南**：从 Viper Strike 开荒无缝转型 `Eclipse + 3 Shade` 爆发流（硬性门槛、8 点洗点、1.0 暴击换装、精神配置与 `Eclipse` 爆发操作轴） |
+| [poe2_1.0.0_assassin_endgame_eclipse.filter](03-builds/poe2_1.0.0_assassin_endgame_eclipse.filter) | **刺客终局 `Eclipse + 3 Shade` 物品过滤器**：严格档位，突出本地暴击/高物理 `Cinquedea / Kris Knife`、暴击率/攻速手套、精神护符、暴伤珠宝与终局通货（已通过语法与零误报校验） |
+| [poe2_1.0.0_warbringer_totem_wheelchair_zh.md](03-builds/poe2_1.0.0_warbringer_totem_wheelchair_zh.md) | **1.0 潜力轮椅 · 战争使者木墙震荡/先祖图腾**（A+ / ★★★★★）：30% 木墙分摊 + 75% 格挡 15% 承伤 + 护甲爆炸 365% + 图腾魔耗大减的纯物理脱手轮椅 |
+| [poe2_1.0.0_tactician_mortar_gas_wheelchair_zh.md](03-builds/poe2_1.0.0_tactician_mortar_gas_wheelchair_zh.md) | **1.0 潜力轮椅 · 战术家迫击炮毒气手雷**（A+ / ★★★★★）：迫击炮降耗修 Bug + 毒气手雷 6 充能坏死毒云 + 全屏钉刺控场的纯塔防洗地轮椅 |
+| [poe2_1.0.0_infernalist_minion_wheelchair_zh.md](03-builds/poe2_1.0.0_infernalist_minion_wheelchair_zh.md) | **1.0 潜力轮椅 · 炼狱师三犬+恶魔法师+永久虫群**（A / ★★★★★）：绕开幽魂削弱雷区，靠 3 永生犬 + 自动施法恶魔法师 + 永久贪婪虫群打造全自动召唤大军 |
+| [poe2_1.0.0_pathfinder_concoction_wheelchair_zh.md](03-builds/poe2_1.0.0_pathfinder_concoction_wheelchair_zh.md) | **1.0 潜力轮椅 · 寻路者爆炸调和单键走 A**（S / ★★★★☆）：408% 效能暴涨 + 4 阶炼金师之恩惠 + 35 新药剂天赋的零武器焦虑单键黑马 |
+
+### 全职业开荒评级速查
+
+| 排名 | Build | 技能最早可用 | 装备依赖 | 综合 |
+|---|---|---|---|---|
+| 1 | 火球点燃女巫 | 1 级（Flame Wall） | 极低 | **S** |
+| 2 | 毒爆箭游侠 | 1 级 | 中（弓） | **S** |
+| 3 | 七伤破战士 | 1 级 | 高（锤） | **A+** |
+| 4 | 弩手手雷流 | 1 级 | 中（弩） | **A** |
+| 5 | 电弧魔巫 | 14 级 | 极低 | **A** |
+| 6 | 暗影刺客 | 1 级 | 中~高（双匕首） | **A-（Viper Strike 轮椅） / B（传统机制流）** |
+
+---
+
+## 04 · 参考资料
+
+| 文件 | 说明 |
+|---|---|
+| [poe2-shadow-1.0-assassin-tree-analysis.md](04-reference/poe2-shadow-1.0-assassin-tree-analysis.md) | **刺客升华树**（权威），478 行。6 条分支、9 个显著天赋 + 8 个前置小点（点满共需 16 点）+ 4 套配点方案 |
+| [poe2-shadow-1.0-infiltrator-tree-analysis.md](04-reference/poe2-shadow-1.0-infiltrator-tree-analysis.md) | **渗透者升华树**（权威），644 行。4 条分支、三条盗窃路径汇聚 + 4 套配点方案 |
+| [GLOSSARY_zh_terms.md](04-reference/GLOSSARY_zh_terms.md) | **术语对照表**：约 200 个 PoE2 术语的中英对照 + 翻译规则 |
+
+---
+
+## assets · 素材
+
+| 目录 | 内容 |
+|---|---|
+| `assets/images/` | **6 张官方天赋树图**（Knight ×2、Assassin ×2、Infiltrator ×2），3840×2160 PNG |
+| `assets/ocr/` | 上述 4 张暗影图的 OCR 提取文本（`_o2.txt` 为高质量版，`_tsv.tsv` 为带坐标版） |
+| `assets/skills/` | **26 个暗影技能**的 poe2db 抓取数据（含阶级、数值、标签、需求） |
+| `assets/raw/` | `news683.json` —— GGG 官方 API 原始 JSON（440KB，留档） |
+
+> 说明：OCR 的 `*_tsv.png`（放大图，约 30MB）已删除，可用 `magick -resize 200%` 随时重新生成。
+
+---
+
+## 阅读路径建议
+
+| 你想做的事 | 从这里开始 |
+|---|---|
+| 了解 1.0 改了什么 | [中文速览](01-patchnotes/poe2_1.0.0_summary_zh.md) → [完整全译](01-patchnotes/poe2_1.0.0_patchnotes_zh.md) |
+| 选个职业开荒 | [全职业开荒推荐](03-builds/poe2_1.0.0_leveling_builds_zh.md) |
+| 找 1.0 潜力股轮椅 Build | [寻路者爆炸调和](03-builds/poe2_1.0.0_pathfinder_concoction_wheelchair_zh.md) / [战争使者图腾](03-builds/poe2_1.0.0_warbringer_totem_wheelchair_zh.md) / [战术家迫击炮](03-builds/poe2_1.0.0_tactician_mortar_gas_wheelchair_zh.md) / [炼狱师新召唤](03-builds/poe2_1.0.0_infernalist_minion_wheelchair_zh.md) |
+| 玩刺客/暗影 | [暗影总览](02-analysis/poe2_1.0.0_shadow_analysis_zh.md) → [刺客分析](02-analysis/poe2_1.0.0_assassin_analysis_zh.md) → [毒流轮椅开荒](03-builds/poe2_1.0.0_assassin_leveling_wheelchair_zh.md)（[速查卡](03-builds/poe2_1.0.0_assassin_leveling_cheatsheet_zh.md)） / [陷阱竞速开荒](03-builds/poe2_1.0.0_assassin_trap_leveling_zh.md)（[速查卡](03-builds/poe2_1.0.0_assassin_trap_cheatsheet_zh.md)） → [终局转型](03-builds/poe2_1.0.0_assassin_endgame_eclipse_zh.md) |
+| 玩渗透者 | [渗透者分析](02-analysis/poe2_1.0.0_infiltrator_analysis_zh.md) → [渗透者升华树](04-reference/poe2-shadow-1.0-infiltrator-tree-analysis.md) |
+| 查升华树具体配点 | [刺客树](04-reference/poe2-shadow-1.0-assassin-tree-analysis.md) / [渗透者树](04-reference/poe2-shadow-1.0-infiltrator-tree-analysis.md) |
+| 查术语译名 | [术语表](04-reference/GLOSSARY_zh_terms.md) |
+
+---
+
+## 归档文档
+
+以下文档因**信息滞后**已移入 `assets/archive/`，仅供追溯当时的推断过程，**不要作为当前依据**：
+
+| 文件 | 归档原因 |
+|---|---|
+| [poe2-1.0.0-patchnote-解读.md](assets/archive/poe2-1.0.0-patchnote-解读.md) | 基于 poe2db 社区 wiki 的解读；已被官方 PN 全译（01 目录）取代 |
+| [poe2-assassin-league-start-guide.md](assets/archive/poe2-assassin-league-start-guide.md) | 升华部分写于「官方未公布」时期；已被[刺客升华树](04-reference/poe2-shadow-1.0-assassin-tree-analysis.md)与[开荒轮椅指南](03-builds/poe2_1.0.0_assassin_leveling_wheelchair_zh.md)取代 |
+| [poe2-shadow-1.0-build-guide-v2.md](assets/archive/poe2-shadow-1.0-build-guide-v2.md) | 以「机制杠杆」组织、未含具体配点；已被 02 目录三篇分析与 04 目录两棵升华树取代 |
+
+> 这三份文档的**机制分析部分仍然准确**（毒穿盾、双持数学、陷阱物品化等），
+> 但涉及「升华树未知」「配点无法确定」的判断已过时。
+
+---
+
+## 已知信息缺口
+
+> 完整 JSON 落地后的分级执行清单与校验步骤见 **[TODO_1.0_POST_JSON.md](TODO_1.0_POST_JSON.md)**。
+
+| 项目 | 状态 |
+|---|---|
+| 各升华树「小点」的具体数值 | 官方未公布 |
+| Soul Contracts / Prospero's Coins 机制 | 官方仅两句话 |
+| 陷阱占用的装备槽 | 官方未说明 |
+| Act 5-6 天赋树与地图数据 | 官方称「发布前不久提供」 |
+| 暗影 166 个新天赋节点内容 | 官方未公布 |
+| 所有 build 的 PoB2 实测 | **未做**（本地库停留在 0.5.5） |
+
+---
+
+*最后更新：2026-12-08*

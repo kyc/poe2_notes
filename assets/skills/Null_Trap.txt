@@ -1,0 +1,60 @@
+Null Trap
+Attack
+AoE
+,
+Trap
+,
+Trigger
+,
+Chaos
+,
+Duration
+,
+Hazard
+Tier:
+11
+Level:
+20 (Max)
+Cost:
+51 Mana
+Cooldown Time:
+5.00s
+Requires:
+Level 90
+,
+86
+Dex
+,
+86
+Int
+Requires:
+Trap
+Throws a
+Trap
+that rips a hole in space when
+Triggered
+, dealing chaos damage and
+Triggering
+[EngulfInDarkness|Engulf In Darkness] on each target hit.
+Null Trap
+Attack Damage:
+471%
+Converts
+100% of
+Physical
+damage to
+Chaos
+damage
+Explosion radius is 3.2 metres
+Engulf in Darkness
+Attack Damage:
+145%
+Inflicts the [EngulfedInDarkness|Engulfed in Darkness]
+Debuff
+. Explodes, dealing
+Attack
+damage if the target dies, or is
+Immobilised
+while Engulfed. The explosion leaves behind a
+Remnant
+that grants 5

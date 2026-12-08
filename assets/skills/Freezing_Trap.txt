@@ -1,0 +1,60 @@
+Freezing Trap
+Attack
+AoE
+,
+Trap
+,
+Projectile
+,
+Trigger
+,
+Cold
+,
+Hazard
+, [Fragment]
+Tier:
+1
+Level:
+20 (Max)
+Cost:
+47 Mana
+Cooldown Time:
+6.00s (2 uses)
+Requires:
+Level 90
+,
+86
+Dex
+,
+86
+Int
+Requires:
+Trap
+Throw a
+Trap
+that emits an icy burst followed by a series of smaller explosions when
+Triggered
+, with very high potential to
+Freeze
+targets.
+Extracting Impale
+from a target
+Triggers
+an
+Ice Fragment
+to fly out, and explode after a short delay.
+Primary Explosion
+Attack Damage:
+217%
+Converts
+100% of
+Physical
+damage to
+Cold
+damage
+250% more
+Freeze
+Buildup
+Extracts
+an additional
+Impale

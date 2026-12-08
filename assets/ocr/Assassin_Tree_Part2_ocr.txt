@@ -1,0 +1,473 @@
+&
+
+\g@
+
+A
+
+g
+
+7
+
+o
+
+/57"
+
+Vai!
+
+o
+
+i
+
+v
+
+\ )
+
+o
+
+A
+
+i
+
+[ %8N BLOODSTALKER
+
+-
+
+-
+
+opelt
+
+|
+
+|
+
+%
+
+. ¢
+
+)
+
+B AsSASSIN'S MARK
+
+i
+
+B, 7
+
+|
+
+7 /4
+
+.
+
+b Mark
+
+o, !
+
+~ N
+
+A
+
+| :
+
+P
+
+Attack, Trigger, Proiecti-ié, Ao.E, Duration
+
+72
+
+e
+
+¥
+
+/’I
+
+Duration
+
+P
+
+N
+
+LEVEL: 18
+
+i
+
+N
+
+T W
+
+R
+
+¥
+
+C’»\
+
+i 4
+
+T
+
+2@
+
+AN
+
+7
+
+N
+
+ST
+
+T Wy
+
+CosT: 80 MANA
+
+e
+
+LEVEL: 18
+
+Ca\
+
++
+
+L
+
+3
+
+i g
+
+Ty
+
+———
+
+COOLDOWN TIME: 9.00S
+
+N
+
+CosT: 59 MANA
+
+=
+
+kMY
+
+COOLDOWN TIME: 1.00S
+
+CAST TIME: 0.60S
+
+T
+
+USE TIME: 0.50S
+
+REQUIRES: LEVEL 78
+
+REQUIRES: LEVEL 78
+
+REQUIRES: ANY MARTIAL WEAPON, UNARMED
+
+\\
+
+ —————— =
+
+\@
+
+N
+
+i
+
+Single out your prey and close in for the kill, entering Stealth and
+
+.-
+
+—
+
+Mark a target, making them more suéceptible to being Immobilised.
+
+Immobilising the target Activates the Mark, inflicting potent Critical
+
+creating a Shade. A random nearby enemy is chosen as your Prey, and
+
+A
+
+‘~
+
+i/
+
+Weakness and Consuming the Mark.
+
+all other nearby enemies are Deathtouched, reducing their detection
+
+l\
+
+w
+
+Ve
+
+|
+
+g
+
+LIMIT 1 MARKED TARGET
+
+range. Killing your Prey heals you and Triggers a bloodsoaked dagger
+
+that Chains between Deathtouched enemies. This Skill can be used
+
+-
+
+HI1TS AGAINST MARKED TARGET CAUSE 34% INCREASED
+
+while using other Skills to interrupt them.
+
+/ﬁaa@
+
+IMMOBILISATION BUILDUP
+
+o~
+
+BLOODSTALKER
+
+DEATH’S DAGGER
+
+N
+
+&
+
+@®
+
+MARKED TARGET IS FROZEN, ELECTROCUTED, STUNNED OR PINNED
+
+]
+
+7
+
+7
+
+SHADES HAVE 1433 MAXIMUM LIFE
+
+WHEN HIT WHILE PRIMED FOR THE CORRESPONDING DEBUFF
+
+Ii
+
+Yoad
+
+DEATHTOUCH RADIUS IS 10 METRES
+
+ﬁrr"
+
+INFLICT 10 CRITICAL WEAKNESS WITH 42% INCREASED MAGNITUDE ON
+
+10% INCREASED MOVEMENT SPEED WHILE IN STEALTH
+
+DR T
+
+1‘\5 1\
+
+-
+
+i
+
+THE TARGET WHEN ACTIVATED
+
+LG SRl e
+
+(5
+
+‘V
+
+YOUR PREY IS SINGLED OUT FOR 8 SECOND DURATION
+
+NN
+
+&
+
+MARK DURATION 1S 4 SECONDS
+
+y T
+
+™
+
+AN \‘
+
+RECOVER 15% OF MAXIMUM LIFE WHEN YOUR PREY IS SLAIN
+
+Y
+
+KILLING AN ENEMY RESETS THIS SKILL'S COOLDOWN IF IT HAS NO
+
+s\
+
+ADDITIONAL EFFECTS FROM QUALITY:
+
+\
+
+USES AVAILABLE AND YOU ARE NOT IN STEALTH
+
+\l
+
+R\ NG
+
+HITS AGAINST MARKED TARGET CAUSE +0(0-20)% INCREASED
+
+e
+
+N
+
+IMMOBILISATION BUILDUP
+
+ADDITIONAL EFFECTS FROM QUALITY:
+
+lleh';otherhood tdﬁght
+
+|
+
+SKILLS CAN BE MANAGED IN THE SKILLS PANEL.
+
+you the fine art of murder.
+
+0(0-20)% INCREASED COOLDOWN RECOVERY RATE
+
+>
+
+|
+
+o]
+
+Prospero shall have the
+
+SKILLS CAN BE MANAGED IN THE SKILLS PANEL.
+
+souls you owe.
+
+I
+
+.\j
+
+‘\
+
+ST
+
+1
+
+P A7
+
+-4
+
+l
+
+ey
+
+Marked for Death
+
+l \
+
+2
+
+1
+
+-’
+
+m Grants Skill: Assassin’s Mark
+
+——
+
+Ll
+
+Fifst Blroodr
+
+Sl L b
+
+)
+
+P
+
+i
+
+NG
+
+i
+
+The mark is a brand upon your very soul.
+
+@ Grants Skill: Bloodstalker
+
+Once marked, there is no hope for escape.
+
+R
+
+\
+
+M
+
+Prospero makes his choice. Their blood must be spilled.
+
+23
+
+A
+
+g
+
+Who am | to deny his wish?
+
+S o bt
+
+R\
+
+—
+
+-
+
+'3\
+
+DARKNESS
+
+érk Fortune
+
+—
+
+——
+
+. SHADOWCLO/_\K_
+
+w—
+
+=
+
+d D )
+
+Ambushing Aftaék; expend all of your Darkness to deal
+
+Shadowcloal; is a stacking Buff with infinite duration
+
+2% more damage per Darkness expended. By default
+
+Regenerate 3 Darkness per second
+
+you have 30 maximum Darkness, and Darkness only
+
+Each stack of Shadowcloak causes you to take -1
+
+Darkness Remnants you create also grant 5 Shadowcloak
+
+decays if you do not gain any for a long time.
+
+Pre-mitigation Physical Damage from Hits. You lose
+
+stacks equal to the amount of damage that was
+
+Darkness and Rage fight for control of your emotions.
+
+Prospero, lend me your power,
+
+Mitigated.
+
+Gaining Darkness while you have Rage will cause you
+
+and I will fill your Underworld with souls.
+
+to lose Rage if there isn’t space for both, and vice versa.
+
+S
+
+o
+
+N
+
+y~
+
+4

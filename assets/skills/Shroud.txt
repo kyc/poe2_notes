@@ -1,0 +1,60 @@
+Shroud
+Attack
+AoE
+,
+Melee
+,
+Trigger
+,
+Duration
+,
+Travel
+Tier:
+1
+Level:
+20 (Max)
+Cost:
+81 Mana
+Cooldown Time:
+7.00s
+Attack Speed:
+80% of base
+Attack Damage:
+94%
+Requires:
+Level 90
+,
+86
+Dex
+,
+86
+Int
+Requires:
+Dagger
+Cloak yourself in shadow, dash in the target direction and enter
+Stealth
+,
+Triggering
+a
+Shade
+to appear at your previous location. Targets near the
+Shade
+take minor damage and are
+Blinded
+, and
+Unique
+monsters are
+Blinded
+in a much larger radius. This Skill can be used while using other Skills to interrupt them.
+Shroud
+Can't be
+Evaded
+300% more
+Stun
+buildup
+Explosion radius is 2.5 metres
+Blinds
+Unique
+monsters within 8 metre radius
+While not in
+Stealth

@@ -1,0 +1,469 @@
+"\
+
+<
+
+N
+
+7
+
+R
+
+&N
+
+ARy
+
+—
+
+N7 .o
+
+-~
+
+=
+
+=
+
+—_—
+
+Ny
+
+Leave No Trace
+
+Stolen Sight
+
+A
+
+-
+
+e e T
+
+R
+
+Enemies Blinded by you have 30% reduced Critical Hit Chance
+
+Non-Persistent Area Fire Skills are Detonators
+
+You have Stolen Sight while a Blinded enemy is in your Presence
+
+Skills detonated by Detonators deal 20% more Damage
+
+//
+
+NA
+
+2@
+
+i \
+
+They cannot catch what they cannot see
+
+3
+
+LS
+
+Let them search through the ashes. They'll find no answers there
+
+\ o
+
+p——
+
+~O
+
+——
+
+P
+
+&
+
+X
+
+-
+
+=
+
+=
+
+STOLEN SIGHT
+
+o
+
+w——
+
+\\
+
+Vision is a valuable tool of the master thief. The Stolen
+
+.
+
+N
+
+)
+
+Expert Planning
+
+Sight Buff grants
+
+i
+
+iy
+
+20% more Accuracy Rating
+
+sy
+
+r )
+
+\’\ )
+
+'\
+
+30% increased Cooldown Recovery Rat
+
+20% more Evasion Rating
+
+o
+
+//@ n
+
+X
+
+Non-Instant Skills have +1 Cooldown Use
+
+N
+
+30% increased Critical Hit Chance
+
+)
+
+\
+
+N\
+
+N
+
+77N
+
+(\ N
+
+/v A /\.
+
+\’\
+
+A
+
+b
+
+A good thief improvises. A great thief never has to
+
+Modifiers to Magnitude of Blind you inflict also apply
+
+T
+
+to Stolen Sight
+
+N\
+
+i)
+
+)
+
+"‘.}\
+
+©
+
+|
+
+3
+
+/3
+
+e
+
+£
+
+L
+
+£/ 0
+
+g
+
+L it D dnd
+
+X
+
+Y
+
+L
+
+1\
+
+/
+
+“
+
+Wk~
+
+-
+
+) NEUROTOXIN
+
+——
+
+™
+
+|
+
+,‘
+
+&
+
+AN
+
+Certain effects allow Chaos damage from Hits to inflict
+
+]\
+
+I\
+
+Neurotoxin. Neurotoxin accumulates until it reaches
+
+)
+
+‘A |
+
+4
+
+A
+
+Wraeclast holds man
+
+y secrets,
+
+\\:‘
+
+A
+
+100%, then Immobilises the target for 5 seconds
+
+begging to be stole
+
+Perfect Crime
+
+T
+
+*
+
+preventing them from moving or acting. Players instead
+
+AN
+
+=
+
+y
+
+,/
+
+have their movement speed Slowed by 70% and cannot
+
+/
+
+-
+
+i
+
+!
+
+/
+
+act for 3 seconds. In all cases, the target also takes 20%
+
+@| Grants Skill: Scapegoat
+
+LYY
+
+/
+
+increased Chaos damage for the duration
+
+Ry
+
+%.&,
+
+20% of Damage from Hits is taken from your nearest Shade’s Life before you
+
+The base Magnitude of Neurotoxin is 1% for every 5% of
+
+£
+
+the target’s Ailment Threshold dealt as Chaos damage
+
+-
+
+When the blame falls, leave them chasing shadows
+
+be
+
+—0O
+
+Neurotoxin from multiple Hits stacks, but all
+
+accumulated Neurotoxin on a target is lost if they do
+
+—
+
+—
+
+e i\
+
+_—
+
+o
+
+not gain any for 8 seconds
+
+\A
+
+~
+
+VI SCAPEGOAT
+
+RS
+
+g
+
+A target that accumulates 100% Neurotoxin while
+
+Buff
+
+Gl
+
+Nt
+
+2
+
+B,
+
+already Immobilised will maintain 100% Neurotoxin
+
+)
+
+n{,!
+
+o
+
+o
+
+- e
+
+until they gain more while no longer Immobilised
+
+Persistent, Trigger, Duratlon
+
+aa\
+
+Za
+
+e
+
+/y
+
+&
+
+<
+
+LEVEL: 18
+
+A
+
+N
+
+Wy
+
+b ]
+
+o
+
+w
+
+ey
+
+e
+
+Targets are immune to Neurotoxin for 12 seconds after
+
+COOLDOWN TIME: 3.00S
+
+——
+
+N
+
+a4
+
+its effects end
+
+o
+
+e 1
+
+r&h
+
+e
+
+REQUIRES: LEVEL 78
+
+—————
+
+.u
+
+N
+
+When you're caught in a sticky situation, a decoy is the perfect tool to
+
+Target: Maligaro’s Workshop
+
+throw pursuers off the scent. While active, being Hit Trigqgers the
+
+creation of a Shade near you
+
+e e O Q
+
+SPECTRAL |MPALE
+
+——
+
+You discovered Maligaro’s Workshop and stole the Black Venom, granting:
+
+Spectral Impales behave identically to Impale, except
+
+SHADES HAVE 1433 MAXIMUM LIFE
+
+pales inflicted are Spectral
+
+Chaos area damage dealt when Extracting Impales inflicts Neurotoxin
+
+that when Extracted they add Chaos damage instead of
+
+hysical damage, and cause an explosion that deals
+
+ADDITIONAL EFFECTS FROM QUALITY
+
+unscalable Chaos damage equal to 60% of the stored
+
+SHADES HAVE 0(0 20)% INCREASED MAXIMUM LIFE
+
+Inquisitor Maligaro was among the most innovative thaumaturgists of the Eternal Empire. His black
+
+damage to the target and all other targets within 1.5
+
+SKILLS CAN BE MANAGED IN THE SKILLS PANEL
+
+venom was known to cripple with even the smallest of doses
+
+metres
+
+e
+
+£
+
+X
+
+' 4

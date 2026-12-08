@@ -1,0 +1,24 @@
+Detonate
+Detonator
+Tier:
+9
+Level:
+9
+Requires:
+Level 31
+,
+32 Dex
+,
+32 Int
+Requires:
+Trap
+Trigger all of your placed Traps, causing them to detonate in the order in which you placed them with more damage and area of effect. If you use this Skill from
+Stealth
+, all of the detonations count as
+Ambushing
+, and gain damage from your
+Darkness
+.
+Has no Sockets
+Traps Triggered have 26% more area of effect
+Skills can be managed in the Skills Panel.

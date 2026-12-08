@@ -1,0 +1,60 @@
+Blade Vortex
+Attack
+AoE, Sustained, Physical, Duration, Channelling
+Tier:
+11
+Level:
+13
+Cost:
+15.3 Mana per second
+Attack Speed:
+160% of base
+Attack Damage:
+25%
+Requires:
+Level 52
+,
+51 Dex
+,
+51 Int
+Requires:
+Dagger
+Channel to periodically Extract Impales from targets in a large radius around you, creating blades that are pulled into orbit around you. These blades disintegrate after Hitting enemies a fixed number of times, but continue orbiting if you stop Channelling. Your weapon also orbits you as a blade while Channelling, but returns to your hand when you stop.
+Blade Plunge
+Hits one Impaled target per Attack time to create a blade
+Removes an Impale from a Corpse instead if no target was Hit
+Cannot Impale
+40% more attack speed while Dual Wielding
+Other modifiers to Attack speed also affect this Skill's cost
+Extraction radius is 6 metres
+Modifiers to number of Impales Extracted also apply to number of Impales removed from Corpses
+Blades
+Cannot inflict or Extract Impale
+Blade radius is 0.7 metres
+Blade orbit radius is 1.5 metres
+Blades orbit you every 0.67 seconds
+Maximum 50 non-weapon blades
+Non-weapon blades disintegrate after 5 Hits
+Enhanced Blades
+Blades Extracted from Poisoned targets Poison on Hit, with 500% more Magnitude
+Spectral blades Gain 100% of damage as Chaos damage
+Electrified blades Gain 50% of damage as Lightning damage, and their Lightning damage Contributes to Electrocution Buildup
+Blades deal 100% more damage for each additional Impale Extracted to create them
+Skills can be managed in the Skills Panel.
+Blade Vortex
+You have blades in a Blade Vortex around you
+IsShowCount
+1
+BuffGroupsID
+31
+IsBuffDefinition
+1
+BuffMergeModesID
+4
+Blade Vortex
+You have blades in a Blade Vortex around you
+buff_impl_stat
+current_number_of_spinning_blades
+IsInvisible
+1
+IsShowCount

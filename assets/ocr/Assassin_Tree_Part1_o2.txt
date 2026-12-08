@@ -1,0 +1,113 @@
+S
+
+REAPER’'S TOUCH
+
+NECROTIC POISON
+
+Reaper’s Touch Lethal Venom
+
+You can have up to 100 Reaper’s Touch. Necrotic Poison behaves identically to regular Poison,
+
+except that Necrotic Poison does not count towards the
+
+Gain 1 Reaper’s Touch per Power of slain Rare or Unique Enemies
+15% more Damage against Unique enemies
+
+Poisons you inflict deal Damage 30% faster
+Cannot inflict non-Necrotic Poison on targets already inflicted with non-Necrotic Poison
+Non-Necrotic Poison you inflict has 20% chance to be re-inflicted as Necrotic Poison after
+expiring, with an unscalable duration of 20 seconds
+
+You lose 1 Reaper’s Touch if able when Hitting a
+
+maximum number of Poisons that can affect a target.
+
+Normal or Magic target to give that Hit Culling Strike
+and infinite Culling Strike threshold.
+
+This means that any number of Necrotic Poisons can
+
+affect a target at the same time, in addition to regular
+
+A worthy mark holds sway over its lessers. Poisons. Necrotic Poison also cannot be Spread.
+
+All Reaper’s Touch is lost if you go 10 seconds without Cut through that root, and watch the field wither as one.
+
+gaining any. The viper need on[y strike once. A target can only be affected by a single Necrotic
+
+Poison from gas clouds at a time.
+
+Soul Collector i i 0 g
+Gain 1 Killstreak per Power of slain enemies R
+
+The debt is not what drives you. A hunger for death fuels you now, BN
+feeding some dark urge within...
+
+Elusive Shade
+
+!!?{‘ Grants Skill: Into The Shadows
+Deflect all Hits while in Stealth
+
+KILLSTREAK
+
+. I am but a shade, ephemeral and fleeting.
+Killstreak causes you to become stronger the more —
+
+monsters you kill within an area, unlocking bonuses at (7
+the milestones below.
+
+Milestone rewards are permanent within each area. If
+
+you go 8 seconds without killing an enemy, your
+The Silent Brotherhood taught
+
+you the fine art of murder.
+Prospero shall have the
+souls you owe.
+
+Killstreak resets to the highest milestone you've
+
+achieved. Trigger, AoE, Duration
+
+LEVEL: 18
+
+COOLDOWN TIME: 8.00S
+CAST TIME: INSTANT
+
+REQUIRES: LEVEL 78
+
+Milestones:
+- 25:15% More Evasion and Energy Shield
+- 60: Gain 20 Reapers Touch (once per area)
+
+» 100: Gain 5 life on Opening Blow
+
+- 150: Enemies in your Presence are Haunted Your supernaturally enhanced reflexes allow you to turn the tables on
+
+enemies. This Skill is automatically Triggered when you are Hit, causing
+you to enter Stealth, create a Shade, and dull the senses of enemies
+around you, reducing their ability to detect you as if they were Blinded.
+
+- 250: 8% increased Skill Speed
+- 400: Intimidate enemies in your Presence on kill
+-+ 600: Gain 5% increased Critical Hit chance per
+
+second up to 40%, resetting when you Critically Hit
+
+Prospero’s Blade e\ CANNOT BE DETECTED FOR 2 SECONDS AFTER ENTERING STEALTH
+- 800: 50% increased Opening Blow Threshold 4
+
+- 1000: Culling Strike against Unique Enemies, with
+100% increased Culling Strike Threshold
+
+Veil of Night 2 SHADES HAVE 1433 MAXIMUM LIFE
+o DULLS THE SENSES OF ENEMIES WITHIN 10 METRE RADIUS
+
+Unlocks: Soul Contracts —
+Unique Bosses drop Prospero’s Coins when slain "™ Grants Skill: Into The Shadows ENEMY SENSES ARE DULLED FOR 4 SECONDS
+You can equip up to 2 Prospero’s Coins
+
+Deflected Hits do not break Stealth ADDITIONAL EFFECTS FROM QUALITY:
+
+As I lay at death’s door, | reached for the coin. 0(0-20)% INCREASED COOLDOWN RECOVERY RATE
+Prospero’s deal bound my life to his will, for a price. I will remain unseen under the veil of night. SKILLS CAN BE MANAGED IN THE SKILLS PANEL

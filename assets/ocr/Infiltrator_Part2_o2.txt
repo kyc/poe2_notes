@@ -1,0 +1,163 @@
+Srma
+
+— x|
+
+'/y(% MALIGARO’S EXTRACTION /3.5 4, CADIGAN'S MASTERWORK
+oo Attack - i;%ﬁ Buff
+Projectile, AoE, Physical, Channelling R Persistent ke 1 Uty g L
+
+LEVEL: 1 Ky 04 w0 LEVEL: 18 A ,
+COST: 4.7 MANA PER SECOND REQUIRES: LEVEL 78 e
+
+S
+- -
+B,
+o £
+. e v
+»
+N AR\
+
+Target: The Lord’s Labyrinth
+
+ATTACK SPEED: 130% OF BASE You are accompanied by a Masterwork Verisium Sentry that grants you
+
+ATTACK DAMAGE: 10% random Runic Modifiers. The Modifiers granted change randomly
+REQUIRES: ANY MARTIAL WEAPON between areas.
+
+n Grants Skill: Dart Traps
+
+You secretly entered the Lord’s Labyrinth, taking its defences for your own:
+- Trigger Dart Traps when one of your Hazards detonate
+
+Channel Maligaro's Power, extend your arm and rlp the Imgales from 52% CHANCE TO GRANT ONE RUNIC MODIFIER
+targets in front of you, pulling the shards into your grasp. Releasing the
+Skill fires the shards.
+
+EXTRACTION BLADES
+HITS UP TO 4 TARGETS PER ATTACK TIME
+REMOVES IMPALES FROM CORPSES INSTEAD IF NO TARGET WAS HIT
+
+35% CHANCE TO GRANT TWO RUNIC MODIFIERS
+13% CHANCE TO GRANT THREE RUNIC MODIFIERS
+
+Izaro’s imperial heart sought to build the ultimate trial. His trap-laden garden must hold many
+forgotten tools of great challenge.
+
+SKILLS CAN BF MANAGED IN THE SKILLS PANEL.
+
+CANNOT IMPALE | | oot > " § & B lNic ot 8
+MODIFIERS TO ATTACK SPEED ALSO AFFECT THIS SKILL'S COST | ~ e o R . fg’ i Tr g - ,
+- | AL e o 3 LN /39" DART TRAPS
+EXTRACTION RADIUS IS 6 METRES | TRaul | v 54 ] o A Autack
+
+CAN EXTRACT UP TO 50 IMPALES PER USE
+
+Trigger, Projectile, Hazard
+
+ADDITIONAL EFFECTS FROM QUALITY: -. | : : < | / '
+Q AR | | { i ' - ‘ /. COOLDOWN TIME: 0.40S (5 USES)
+HITS UP TO +0(0-2) TARGETS PER ATTACK TIME ikl ATTACK DAMAGE: 120%
+
+piad REQUIRES: LEVEL 78
+
+SKILLS CAN BF MANAGED IN THF SKILLS PANEL.
+
+This skill is Triggered when your Hazards are activated, and fires
+Maiming and Poisoning darts in a cross pattern.
+
+125D ¢
+
+MALIGARO'S PERFECTION
+HITS INFLICT POISON
+
+MAIM ON HIT
+
+m GRANTS SKILL: LEVEL 1 MALIGARO'S EXTRACTION
+IMPLICIT EXTRACT AN ADDITIONAL IMPALE ON HIT |
+
+FIRES 4 PROJECTILES IN A CIRCLE
+AN ARM GROTESQUE, FLESH FILLED WITH AGONY,
+
+YET THE POWER IT WIFLDS IS WORTH THE PRICE.
+ADDITIONAL EFFECTS FROM QUALITY:
+
+0(0-20)% INCREASED EFFECT OF MAIM
+
+Wraeclast holds many secrets,
+
+: ) SKILLS CAN BF MANAGED IN THE SKILLS PANEL.
+begging to be stolen.
+
+/5% 1ZARO'S PROTOTYPE
+
+o $F Totem 5
+AoE, Duration, Nova ’ﬁ:‘ {”"/}’, i
+e { » t @ !
+LEVEL: 18 oy A |
+
+CosT: 78 MANA
+REQUIRES: LEVEL 78
+
+¢ Target: Cadigan’s Forge »)
+
+Raise Izaro’s Prototype Totem, which holds your Hazards in stasis, N 7))
+preventing them from being Triggered by enemies. It periodically
+
+releases a Pulse, detonating and Rearming the Hazards.
+
+You infiltrated the forges of Kalguur, and returned with the secrets of Runeforging:
+- +1 to maximum Runic Ward per 5 Armour and Evasion on Equipped Body Armour
+- +2 to maximum Runic Ward per 5 Energy Shield on Equipped Body Armour
+
+- Chosen Skill has 100% increased Runic Ward Cost Efficiency and no Reservation
+
+TOTEM DURATION IS 10 SECONDS
+LIMIT 1 TOTEM
+TOTEM HAS +55% TO ALL ELEMENTAL RESISTANCES
+
+{ The Grand Heist 3
+
+g
+NS Y
+
+Select one option to allocate
+
+|
+i
+
+TOTEM HAS +25% TO CHAOS RESISTANCE
+
+T{f Grants Skill: Leylines
+
+2 \% Grants Skill: Remnants of Kalguur
+
+Select one option to allocate
+PULSE RADIUS IS 4 METRES
+
+1 Grants Item: Maligaro’s Perfection
+PULSES EVERY 2 SECONDS
+
+2 %, Grants Skill: Izaro’s Prototype
+
+3 4 Grants Skill: Cadigan’s Masterwork
+
+MODIFIERS TO COOLDOWN RECOVERY RATE ALSO
+APPLY TO PULSE FREQUENCY
+
+3 D& Grants Skill: Conductive Runes
+
+4 i Grants Skill: Fragments Of The Past
+
+_ - - - - T
+
+ADDITIONAL EFFECTS FROM QUALITY:
++0(0-2) SECONDS TO TOTEM DURATION
+
+Click to allocate
+
+The King of Kalguur's personal forge is tended by untold hammers. Legends of what they’'ve wrought
+somehow have carried across the sea.
+
+SKILLS CAN BE MANAGED IN THF SKILLS PANEL.
+
+Put your life on the line for the ultimate prize.

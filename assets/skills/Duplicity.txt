@@ -1,0 +1,39 @@
+Duplicity
+Attack
+AoE, Trigger, Duration, Channelling, Remnant
+Tier:
+9
+Level:
+9
+Attack Damage:
+125%
+Requires:
+Level 31
+,
+32 Dex
+,
+32 Int
+Requires:
+Dagger & Parrying Shield, Dual Daggers
+Prepare yourself to bait an attack and take advantage. The next time a nearby enemy would Hit you, Trigger Engulf in
+Darkness
+on them and other enemies in the vicinity, and teleport behind them in
+Stealth
+, leaving a
+Shade
+in your position to take the Hit instead and retaliate. Avoiding damage in this way causes you to accumulate Heavy Stun buildup, and none of this Skill's other effects will occur if the Hit Heavy Stuns you.
+Duplicity
+Can Block Damage from enemies within 2 metres
+Can Block Projectile Damage from enemies within 4 metres
+Shades
+have 327 maximum Life
+Engulf targets within 2.5 metre radius
+Engulf in Darkness
+Attack Damage: 94%
+Applies Engulfed in Darkness, which explodes for Attack damage if the target dies or is Immobilised while Engulfed
+The explosion leaves a Remnant that grants 5 Darkness
+Inflicting Impale on an enemy Engulfed in Darkness also grants 1 Darkness
+Remnant lasts 12 seconds
+Explosion radius is 1.8 metres
+Engulfed in Darkness lasts 6 seconds
+Skills can be managed in the Skills Panel.

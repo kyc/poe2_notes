@@ -1,0 +1,30 @@
+Whispers of the Damned
+Warcry
+AoE, Chaos, Duration, Spread
+Tier:
+5
+Level:
+13
+Cost:
+56 Mana
+Cooldown Time:
+6.00s
+Cast Time:
+0.8s
+Requires:
+Level 52
+,
+51 Dex
+,
+51 Int
+Requires:
+Dagger
+Whisper a malediction that condemns all who hear it to a shared fate. Chaos damage dealt to one linked target causes every other linked targets to Lose Life equal to the Chaos damage dealt. Also Empowers your subsequent Attacks to deal extra Chaos damage. Does not break
+Stealth
+Warcry radius is 6 metres
+Links enemies' fates for 8 seconds
+Empowers 1 Attack for every 10 Power of enemies in range, counting up to 50 Power
+Empowered Attacks gain 42% of their damage as extra Chaos damage
+Additional Effects From Quality:
+Empowered Attacks Gain (0-10)% of Damage as extra Chaos Damage
+Skills can be managed in the Skills Panel.

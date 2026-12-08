@@ -1,0 +1,431 @@
+e —
+
+o
+
+7
+
+ky”
+
+11
+
+’\i
+
+e
+
+o
+
+4
+
+S
+
+o
+
+.-
+
+N
+
+X
+
+NECROTIC POISON
+
+| REAPER'S TOUCH
+
+——
+
+Reaper’s Touch
+
+Lethal Venom
+
+e ——
+
+N
+
+=4
+
+N
+
+=/
+
+You can have up to 100 Reaper’s Touch.
+
+Necrotic Poison -béhaves identically to regular Poison,
+
+except that Necrotic Poison does not count towards the
+
+Gain 1 Reaper’s Touch per Power of slain Rare or Unique Enemies
+
+Poisons you inflict deal Damage 30% faster
+
+You lose 1 Reaper’s Touch if able when Hitting a
+
+maximum number of Poisons that can affect a target.
+
+15% more Damage against Unique enemies
+
+Cannot inflict non-Necrotic Poison on targets already inflicted with non-Necrotic Poison
+
+Normal or Magic target to give that Hit Culling Strike
+
+This means that any number of Necrotic Poisons can
+
+and infinite Culling Strike threshold.
+
+Non-Necrotic Poison you inflict has 20% chance to be re-inflicted as Necrotic Poison after
+
+expiring, with an unscalable duration of 20 seconds
+
+affect a target at the same time, in addition to regular
+
+/
+
+Poisons. Necrotic Poison also cannot be Spread.
+
+A worthy mark holds sway over its lessers.
+
+All Reaper’s Touch is lost if you go 10 seconds without
+
+Cut through that root, and watch the field wither as one.
+
+gaining any.
+
+The viper need only strike once.
+
+A target can only be affected by a single Necrotic
+
+Poison from gas clouds at a time.
+
+43
+
++
+
+o
+
+R '/
+
+J
+
+N
+
+—6
+
+W
+
+p—
+
+p—
+
+p—
+
+S_qul Follggtor
+
+p—
+
+p—
+
+p—
+
+=
+
+it/
+
+Gain 1 Killstreak per Power of slain enemies
+
+&
+
+e ——————
+
+N
+
+\\
+
+G 3
+
+‘~
+
+|
+
+M A
+
+| ™~
+
+The debt is not what drives you. A hunger for death fuels you now,
+
+Elusive Shade
+
+et p—
+
+¥4
+
+feeding some dark urge within...
+
+Bd
+
+-
+
+a—
+
+——
+
+! \
+
+i.
+
+A
+
+—
+
+e '
+
+Q Grants Skill: Into The Shadows
+
+\‘\ ,(‘» /
+
+i
+
+—
+
+)
+
+Deflect all Hits while in Stealth
+
+N\
+
+ey
+
+b B
+
+KILLSTREAK
+
+&32)
+
+»
+
+e ——————————
+
+)
+
+R
+
+R
+
+NN
+
+I am but a shade, ephemeral and fleeting.
+
+Killstreak causes you to become stronger the more
+
+&‘w‘
+
+N
+
+// [/
+
+monsters you kill within an area, unlocking bonuses at
+
+z/§
+
+[\
+
+the milestones below.
+
+4%
+
+>
+
+e
+
+N
+
+Milestone rewards are permanent within each area. If
+
+AN
+
+T
+
+//
+
+X
+
+you go 8 seconds without killing an enemy, your
+
+A\
+
+/
+
+Y-
+
+7
+
+INTO THE SHADOWS
+
+The Silé}it rotherhood f;aght
+
+Spell
+
+P
+
+Killstreak resets to the highest milestone you've
+
+A
+
+achieved.
+
+™
+
+you the fine art of murder.
+
+et
+
+Prospero shall have the
+
+®
+
+Trigger, A;F_, Duration
+
+'9’;
+
+souls you owe.
+
+!
+
+W
+
+74
+
+SE
+
+T Wy
+
+®
+
+LEVEL: 18
+
+T
+
+Milestones:
+
+b
+
+ey
+
+———
+
+i d
+
+COoOLDOWN TIME: 8.00S
+
+25: 15% More Evasion and Energy Shield
+
+CAST TIME: INSTANT
+
+X
+
+P,
+
+- 60: Gain 20 Reapers Touch (once per area)
+
+K/
+
+)
+
+i
+
+REQUIRES: LEVEL 78
+
+100: Gain 5 life on Opening Blow
+
+N
+
+s
+
+Al
+
+150: Enemies in your Presence are Haunted
+
+S
+
+!
+
+Your supernaturally enhanced reflexes allow you to turn the tables on
+
+. ¢
+
+250: 8% increased Skill Speed
+
+s
+
+J"
+
+2
+
+ke
+
+IR
+
+enemies. This Skill is automatically Triggered when you are Hit, causing
+
+b
+
+you to enter Stealth, create a Shade, and dull the senses of enemies
+
+- 400: Intimidate enemies in your Presence on kill
+
+O
+
+&
+
+B \%
+
+¥,
+
+around you, reducing their ability to detect you as if they were Blinded.
+
++ 600: Gain 5% increased Critical Hit chance per
+
+.r
+
+second up to 40%, resetting when you Critically Hit
+
+CANNOT BE DETECTED FOR 2 SECONDS AFTER ENTERING STEALTH
+
+Prospero’s Blade
+
+- 800: 50% increased Opening Blow Threshold
+
+Veil of Night
+
+SHADES HAVE 1433 MAXIMUM LIFE
+
+N
+
+1000: Culling Strike against Unique Enemies, with
+
+DULLS THE SENSES OF ENEMIES WITHIN 10 METRE RADIUS
+
+Unlocks: Soul Contracts
+
+100% increased Culling Strike Threshold
+
+Unique Bosses drop Prospero’s Coins when slain
+
+Q Grants Skill: Into The Shadows
+
+ENEMY SENSES ARE DULLED FOR 4 SECONDS
+
+You can equip up to 2 Prospero’s Coins
+
+Deflected Hits do not break Stealth
+
+ADDITIONAL EFFECTS FROM QUALITY:
+
+As | lay at death’s door, | reached for the coin.
+
+0(0-20)% INCREASED COOLDOWN RECOVERY RATE
+
+SKILLS CAN BE MANAGED IN THE SKILLS PANEL.
+
+Prospero’s deal bound my life to his will, for a price.
+
+I will remain unseen under the veil of night.
+
+=

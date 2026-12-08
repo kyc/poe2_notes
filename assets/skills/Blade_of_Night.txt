@@ -1,0 +1,43 @@
+Blade of Night
+Attack
+AoE, Melee, Strike, Trigger, Duration, Remnant
+Tier:
+3
+Level:
+13
+Cost:
+23 Mana
+Attack Speed:
+80% of base
+Attack Damage:
+144%
+Requires:
+Level 52
+,
+51 Dex
+,
+51 Int
+Requires:
+Dagger
+Cleave with your dagger, Trigger Engulf in
+Darkness
+on enemies Hit. When
+Ambushing
+, dash to your target and Hit all enemies within a wide swathe.
+Normal Strikes
++0.5 metres to Melee Strike Range
+30% more attack speed while Dual Wielding
+Ambushing
+40% more Attack Speed
++0.5 metres to Melee Strike Range
+While Dual Wielding, both weapons Hit separately, with 35% less Damage
+Engulf in Darkness
+Attack Damage:
+94%
+Inflicts the Engulfed in Darkness Debuff. Explodes, dealing Attack damage if the target dies, or is Immobilised while Engulfed. The explosion leaves behind a Remnant that grants 5 Darkness when collected. Impaling an Engulfed enemy also grants 1 Darkness.
+Remnant lasts 12 seconds
+Explosion radius is 1.8 metres
+Engulfed in
+Darkness
+lasts 6 seconds
+Skills can be managed in the Skills Panel.

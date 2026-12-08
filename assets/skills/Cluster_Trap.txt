@@ -1,0 +1,46 @@
+Cluster Trap
+Attack
+AoE
+,
+Trap
+, Projectile, Trigger, Physical, Hazard
+Tier:
+13
+Level:
+13
+Cost:
+60 Mana
+Cooldown Time:
+8.00s
+Requires:
+Level 52
+,
+51
+Dex
+,
+51
+Int
+Requires:
+Trap
+Throw a
+Trap
+that fires a mass of small bomb Projectiles when Triggered. The bombs explode after a delay, or when Detonated. Both the Trap and the bombs Impale enemies with shrapnel when they explode.
+Cluster Trap
+Attack Damage:
+199%
+250% more Impale Magnitude
+Impales 3 times on Hit
+Explosion radius is 2.4 metres
+Projectiles
+Attack Damage:
+94%
+Detonation time is 2 seconds
+Number of Projectiles cannot be modified
+Fires 15 projectiles
+250% more Impale Magnitude
+Impale on Hit
+Projectiles cannot Fork
+Fires Projectiles in a circle
+Explosion radius is 1.2 metres
+Throw
+Skills can be managed in the Skills Panel.

@@ -1,0 +1,60 @@
+Whirling Blades
+Attack
+Projectile, Physical
+Tier:
+7
+Level:
+13
+Cost:
+40 Mana
+Added Attack Time:
++0.60s
+Attack Damage:
+65%
+Requires:
+Level 52
+,
+51 Dex
+,
+51 Int
+Requires:
+Dagger
+Spin forward and throw a volley of knives in a spiral around you, Impaling targets Hit. Multiple knives can hit the same target. When
+Ambushing
+, throws additional knives based on the amount of
+Darkness
+expended.
+Fires 20 projectiles
+Fires 1 additional projectile for each Darkness spent when Ambushing
+Fires 35% more projectiles while Dual Wielding
+250% more magnitude of Impale
+Inflicts Impale on Hit
+Skills can be managed in the Skills Panel.
+Whirling Blades
+" data-category="ActiveSkills">
+Whirling Blades
+Level:
+(1
+—
+2)
+Dive through enemies, dealing weapon damage. Only works with daggers, claws and one handed swords. Cannot be supported by Multistrike.
+Deals
+(0
+—
+50)
+% more damage
+50
+% reduced
+Attack
+Speed
+cast time overrides attack duration [1]
+ignores proximity shield [1]
+monster flurry [1]
+skill sound variation [1]
+Level Effect /2
+Level
+Deals
+50
+% more damage
+1
+50

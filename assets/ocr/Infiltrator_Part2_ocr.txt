@@ -1,0 +1,567 @@
+—
+
+N
+
+N
+
+R
+
+V( MALIGARO S EXTRACTION
+
+s
+
+CADIGAN’S MASTERWORK
+
+Attack
+
+Buff
+
+ARy
+
+\
+
+e
+
+" P A
+
+—
+
+=
+
+.
+
+7 Bunt
+
+g
+
+o
+
+\ 4
+
+o
+
+Projectile, AoE, Physwal Channelling
+
+W
+
+Persistent
+
+.\1
+
+¥
+
+—
+
+—_—
+
+W
+
+72
+
+N Ve
+
+o
+
+-
+
+e e
+
+LEVEL: 1
+
+L
+
+¥ s
+
+Can Wy
+
+LEVEL: 18
+
+¥ s
+
+W
+
+g
+
+T
+
+"'V
+
+Target: The Lord’s Labyrinth
+
+COST: 4.7 MANA PER SECOND
+
+—
+
+REQUIRES: LEVEL 78
+
+e
+
+e e e R O
+
+ATTACK SPEED: 130% OF BASE
+
+You are accompanied by a Masterwork Verisium Sentry that grants you
+
+ATTACK DAMAGE: 10%
+
+u Grants Skill: Dart Trap
+
+random Runic Modifiers. The Modifiers granted change randomly
+
+REQUIRES: ANY MARTIAL WEAPON
+
+between areas
+
+You secretly entered the Lord’s Labyrinth, taking its defences for your own
+
+Channel Maligaro’s Power, extend your arm and np the Impales from
+
+52% CHANCE TO GRANT ONE RUNIC MODIFIER
+
+Trigger Dart Traps when one of your Hazards detonate
+
+targets in front of you, pulling the shards into your grasp. Releasing the
+
+35% CHANCE TO GRANT TWO RUNIC MODIFIERS
+
+Skill fires the shards
+
+13% CHANCE TO GRANT THREE RUNIC MODIFIERS
+
+EXTRACTION
+
+BLADES
+
+Izaro’s imperial heart sought to build the ultimate trial. His trap-laden garden must hold many
+
+SKILLS CAN BE MANAGED IN THE SKILLS PANEL
+
+forgotten tools of great challenge
+
+HITS UP TO 4 TARGETS PER ATTACK TIME
+
+REMOVES IMPALES FROM CORPSES INSTEAD IF NO TARGET WAS HIT
+
+.
+
+| &
+
+2@
+
+CANNOT IMPALE
+
+3
+
+MODIFIERS TO ATTACK SPEED ALSO AFFECT THIS SKILL'S COST
+
+—
+
+~
+
+7
+
+DART TRAPS
+
+EXTRACTION RADIUS IS 6 METRES
+
+o
+
+2t
+
+Attack
+
+S |
+
+CAN EXTRACT UP TO 50 IMPALES PER USE
+
+.
+
+Y
+
+\
+
+NN
+
+rigg rojectile, Hazard
+
+o
+
+N
+
+¥
+
+N
+
+P
+
+\\
+
+72
+
+N Ve
+
+T Sapied
+
+(\ N
+
+LEVEL: 18
+
+L
+
+LY s
+
+T Wy
+
+ADDITIONAL EFFECTS FROM QUALITY
+
+Rt
+
+e
+
+N\
+
+iy
+
+COOLDOWN TIME: 0.40S (5 USES)
+
+——
+
+HITS UP TO +0(0 2) TARGETS PER ATTACK TIME
+
+sy
+
+ATTACK DAMAGE: 120%
+
+SKILLS CAN BE MANAGED IN THE SKILLS PANEL
+
+r )
+
+’k
+
+/3
+
+//@
+
+yl
+
+REQUIRES: LEVEL 78
+
+N
+
+»)\
+
+)
+
+\
+
+This skill is Triggered when your Hazards are activated, and fires
+
+77N
+
+/v A /\
+
+SR
+
+Maiming and Poisoning darts in a cross pattern
+
+A
+
+\Y
+
+ALIGARO'S PERFECTION
+
+7)
+
+l{ 7> 34
+
+>
+
+(R
+
+| 1R
+
+\
+
+HITS INFLICT POISON
+
+S
+
+ﬂ GRANTS SKILL: LEVEL 1 MALIGARO'S EXTRACTION
+
+,
+
+"~ oadth ¢
+
+)
+
+MAIM ON HIT
+
+IMPLICIT
+
+EXTRACT AN ADDITIONAL IMPALE ON HIT
+
+|
+
+| o
+
+"‘.}\
+
+/3
+
+/1
+
+©
+
+3
+
+1
+
+1
+
+e
+
+£
+
+£/ 0
+
+g
+
+FIRES 4 PROJECTILES IN A CIRCLE
+
+AN ARM GROTESQUE, FLESH FILLED WITH AGONY,
+
+L
+
+I »
+
+YET THE POWER IT WIELDS IS WORTH THE PRICE.
+
+L
+
+1\
+
+|
+
+™
+
+o |
+
+ADDITIONAL EFFECTS FROM QUALITY
+
+]\
+
+‘A |
+
+4
+
+Wraeclast holds man
+
+y secrets,
+
+I IZARO'S PROTOTYPE
+
+begging to be stole
+
+Y -
+
+4
+
+-+
+
+TREERN
+
+*
+
+S
+
+)
+
+Totem
+
+SA"(
+
+y
+
+o
+
+L O
+
+AoE Duration, Nova
+
+N,
+
+D
+
+¥
+
+|
+
+72
+
+e
+
+fL:
+
+LEVEL: 18
+
+&
+
+N =
+
+T W
+
+LYY
+
+/,
+
+\-’!'
+
+i,
+
+v
+
+')
+
+CoST: 78 MANA
+
+e
+
+™
+
+o
+
+&
+
+REQUIRES: LEVEL 78
+
+&
+
+»%&vi
+
+y X
+
+Target: Cadigan’s Forge
+
+Raise Izaro’s Prototype Totem, which holds your Hazards in stasis
+
+)
+
+B
+
+AN
+
+2
+
+‘\a
+
+\t,"
+
+preventing them from being Triggered by enemies. It periodically
+
+(R )
+
+be
+
+NS
+
+releases a Pulse, detonating and Rearming the Hazards
+
+b}
+
+N
+
+—
+
+—
+
+e i\
+
+3
+
+o
+
+You infiltrated the forges of Kalguur, and returned with the secrets of Runeforging:
+
+—
+
+Y
+
+s
+
++1 to maximum Runic Ward per 5 Armour and Evasion on Equipped Body Armour
+
+TOTEM DURATION IS 10 SECONDS
+
+b o
+
+—
+
+—~
+
+- +2 to maximum Runic Ward per 5 Energy Shield on Equipped Body Armour
+
+LIMIT 1 TOTEM
+
+i
+
+—_—_
+
+Nt
+
+- Chosen Skill has 100% increased Runic Ward Cost Efficiency and no Reservation
+
+TOTEM HAS +55% TO ALL ELEMENTAL RESISTANCES
+
+The Grand Heist
+
+l \
+
+Select one option to allocate
+
+TOTEM HAS +25% TO CHAOS RESISTANCE
+
+Select one option to allocate
+
+mz Grants Skill: Leyline
+
+PULSE RADIUS IS 4 METRES
+
+1 Grants Item: Maligaro’s Perfection
+
+2 @ Grants Skill: Remnants of Kalguu
+
+PULSES EVERY 2 SECONDS
+
+MODIFIERS TO COOLDOWN RECOVERY RATE ALSO
+
+2 "%fg Grants Skill: Izaro’s Prototyp
+
+3 .} Grants Skill: Conductive Runes
+
+APPLY TO PULSE FREQUENCY
+
+3 ‘g‘ Grants Skill: Cadigan’s Masterwork
+
+4 ﬁv Grants Skill: Fragments Of The Pas
+
+ADDITIONAL EFFECTS FROM QUALITY
+
+Click to allocate
+
++0(0-2) SECONDS TO TOTEM DURATION
+
+The King of Kalguur's personal forge is tended by untold hammers. Legends of what they’ve wrought
+
+somehow have carried across the sea
+
+SKILLS CAN BE MANAGED IN THE SKILLS PANEL
+
+Put your life on the line for the ultimate prize
+
+£
+
+5
+
+X
+
+'y

@@ -1,0 +1,28 @@
+Grim Bargain
+Buff
+Persistent
+Tier:
+8
+Level:
+8
+Reservation:
+60 Spirit
+Requires:
+Level 26
+,
+28 Dex
+,
+28 Int
+You've made a dark deal with Prospero. While active, you gain
+Darkness
+on Critical Hit and your
+Darkness
+is more powerful.
+Gain 5
+Darkness
+on Critical Hit
+Skills that consume
+Darkness
+coount as consuming 10% increased amount of
+Darkness
+Skills can be managed in the Skills Panel.

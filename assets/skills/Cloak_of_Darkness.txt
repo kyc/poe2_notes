@@ -1,0 +1,19 @@
+Cloak of Darkness
+Buff
+Persistent
+Tier:
+14
+Level:
+14
+Reservation:
+60 Spirit
+Requires:
+Level 58
+,
+Dex 57
+,
+Int 57
+Coalesce the shadows around you to protect you from harm While active, any Darkness that you consume will be converted into Guard.
+Gain 10 Guard per Darkness consumed
+Guard duration is 4 seconds
+Skills can be managed in the Skills Panel.

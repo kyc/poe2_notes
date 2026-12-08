@@ -1,0 +1,60 @@
+Cobra Lash
+" data-category="ActiveSkills">
+Cobra Lash
+Fires a poisonous projectile based on your weapon that will chain between enemies.
+BaseType
+Cobra Lash
+TargetTypes
+Ground, Enemy
+Type
+Attack, RangedAttack, Projectile, ProjectilesFromUser, Damage, Triggerable, Chaos, AttackInPlace
+ActiveSkillsCode
+cobra_lash
+Supported By /229
+Active Type: Attack, RangedAttack, Projectile, ProjectilesFromUser, Damage, Triggerable, Chaos, AttackInPlace
+Fire Attunement
+Supports any skill that deals damage, causing them to
+Gain
+Fire
+Damage but deal less
+Cold
+and
+Lightning
+Damage.
+Efficiency I
+Supports any skill, making it cost less to use. Cannot support skills which reserve
+Spirit
+.
+Efficiency II
+Supports any skill, making it cost less to use. Cannot support skills which reserve
+Spirit
+.
+Knockback
+Supports any skill that
+Hits
+enemies, causing it to
+Knock Back
+enemies.
+Life Leech I
+Supports
+Attacks
+, causing their
+Physical
+damage to
+Leech
+Life.
+Life Leech II
+Supports
+Attacks
+, causing their
+Physical
+damage to
+Leech
+Life.
+Life Leech III
+Supports
+Attacks
+, causing their
+Physical
+damage to
+Leech

@@ -1,0 +1,22 @@
+Scrap Collector
+Buff
+Persistent, Remnant
+Tier:
+4
+Level:
+12
+Reservation:
+30 Spirit
+Requires:
+Level 46
+,
+46 Dex
+,
+46 Int
+Scavenge the battlefield for scrap parts to use as explosives. While active, your Traps and Grenades leave behind Scrap Remnants when they detonate. Collecting Scraps will let you gain Ordnance which allow extra uses of your Trap and Grenade cooldowns.
+58% Surpassing Chance to spawn a Scrap Part Remnant when one of your Grenades or Traps Detonates
+Scrap Remnants last for 8 seconds
+Gain an Ordnance after collecting 4 Scrap Parts
+Ordnance can be used to bypass the cooldown of Grenade and Trap Skills
+Maximum 3 Ordnance
+Skills can be managed in the Skills Panel.

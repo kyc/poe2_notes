@@ -1,0 +1,60 @@
+Shrapnel Trap
+Attack
+AoE
+,
+Trap
+,
+Trigger
+, Hazard
+Level:
+1
+Cost:
+0 Mana
+Cooldown Time:
+3.00s (4 uses)
+Requires:
+Trap
+Throw a
+Trap
+that sprays shards of metal when Triggered, damaging and impaling nearby enemies.
+Shrapnel Trap
+Attack Damage:
+50%
+200% more Impale Magnitude
+Impales 3 times on Hit
+Explosion radius is 1.8 metres
+Throw
+Skills can be managed in the Skills Panel.
+FourTrap3
+">
+Shrapnel Trap
+Traps
+Throw Time:
+0.80 Sec
+Detonation Type:
+Manual
+Requires:
+Level 10
+DropLevel
+10
+BaseType
+Shrapnel Trap
+Class
+Traps
+Flags
+CanHaveInfluence
+,
+CanBeCorrupted
+,
+CanBeDoubleCorrupted
+,
+CanHaveIncubators
+,
+CanHaveAspects
+,
+CanScourge
+Type
+Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap3
+Tags
+trap, twohand
+Icon

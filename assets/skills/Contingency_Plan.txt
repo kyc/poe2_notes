@@ -1,0 +1,22 @@
+Contingency Plan
+Buff
+Tier:
+11
+Level:
+13
+Cost:
+57 Mana
+Cooldown Time:
+50.00s
+Requires:
+Level 52
+,
+51 Dex
+,
+51 Int
+Requires:
+Dagger
+Refresh all your Traps' cooldowns, and Empower the next few Traps you throw to deal more damage. Does not break Stealth.
+36% increased Cooldown Recovery Speed
+Empowered Traps deal 22% increased Damage
+Skills can be managed in the Skills Panel.

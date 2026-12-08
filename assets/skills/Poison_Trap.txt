@@ -1,0 +1,36 @@
+Poison Trap
+Attack
+AoE
+,
+Trap
+,
+Trigger
+,
+Fire
+, Chaos, Detonator, Hazard
+Tier:
+7
+Level:
+13
+Cost:
+24 Mana
+Cooldown Time:
+3.00s (3 uses)
+Requires:
+Level 52
+Requires:
+Trap
+Throw a
+Trap
+that spews Poisonous gas when Triggered. The cloud will detonate if hit by a Detonator skill or Ignited Ground, creating a fiery explosion.
+Fire Trap
+Attack Damage:
+474%
+Does not Hit, but inflicts
+Necrotic Poison
+on targets as though Hitting them
+Gains 10% more radius per second, up to a maximum of 40%
+Cloud radius is 1.6 metres
+Cloud duration is 8 seconds
+Throw
+Skills can be managed in the Skills Panel.

@@ -1,0 +1,37 @@
+Pestilent Volley
+Attack
+AoE, Projectile, Chaos, Duration, Payoff
+Tier:
+3
+Level:
+13
+Cost:
+38 Mana
+Attack Speed:
+75% of base
+Attack Damage:
+44%
+Requires:
+Level 52
+,
+51 Dex
+,
+51 Int
+Requires:
+Dagger
+Jump back and throw multiple knives, which stick into their target or terrain and explode after a short delay. Knives lodged in a Poisoned enemy create a Gas Cloud in the same area, Spreading the largest active Poison affecting the enemy the knife lodged in. The cloud will detonate if hit by a Detonator skill or Ignited Ground, creating a fiery explosion.
+Projectiles
+Detonation Time is 0.6 seconds
+Fires 6 Projectiles
+Cannot Chain
+Explosion radius is 0.6 metres, +1 metre if lodged in a Poisoned target
+Gas Cloud
+Cannot Chain
+Does not Hit, but inflicts Gaseous Poison on targets as though Hitting them
+Radius grows by 20% every second, up to 80%
+Explosion
+Attack Damage:
+548%
+Converts 100% of Physical damage to Fire
+Cannot Chain
+Skills can be managed in the Skills Panel.

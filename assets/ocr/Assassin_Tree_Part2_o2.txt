@@ -1,0 +1,106 @@
+/3| BN BLOODSTALKER %
+
+A Spell
+
+'/;[@ ASSASSIN'S MARK
+
+Attack, Trigger, Projectile, AoE, Duration ,&‘ ‘f'ﬁi’gf‘;j, . ) —
+w} =% ’!’ Duration
+
+LEVEL: 18
+
+CoST: 59 MANA
+COOLDOWN TIME: 1.00S
+USE TIME: 0.50S
+
+REQUIRES: LEVEL 78
+
+CosT: 80 MANA
+COOLDOWN TIME: 9.00S
+CAST TIME: 0.60S
+
+REQUIRES: LEVEL 78
+REQUIRES: ANY MARTIAL WEAPON, UNARMED
+
+Mark a target, making them more susceptible to being Immobilised.
+Immobilising the target Activates the Mark, inflicting potent Critical
+Weakness and Consuming the Mark.
+
+Single out your prey and close in for the kill, entering Stealth and
+creating a Shade. A random nearby enemy is chosen as your Prey, and
+all other nearby enemies are Deathtouched, reducing their detection
+range. Killing your Prey heals you and Triggers a bloodsoaked dagger
+
+that Chains between Deathtouched enemies. This Skill can be used
+
+while using other Skills to interrupt them.
+BLOODSTALKER ~ DEATH'S DAGGER
+SHADES HAVE 1433 MAXIMUM LIFE
+
+LIMIT 1 MARKED TARGET
+
+HITS AGAINST MARKED TARGET CAUSE 34% INCREASED
+IMMOBILISATION BUILDUP
+
+MARKED TARGET IS FROZEN, ELECTROCUTED, STUNNED OR PINNED
+WHEN HIT WHILE PRIMED FOR THE CORRESPONDING DEBUFF
+
+DEATHTOUCH RADIUS IS 10 METRES INFLICT 10 CRITICAL WEAKNESS WITH 42% INCREASED MAGNITUDE ON
+
+THE TARGET WHEN ACTIVATED
+MARK DURATION 1S 4 SECONDS
+
+10% INCREASED MOVEMENT SPEED WHILE IN STEALTH
+YOUR PREY IS SINGLED OUT FOR 8 SECOND DURATION
+
+RECOVER 15% OF MAXIMUM LIFE WHEN YOUR PREY IS SLAIN
+ADDITIONAL EFFECTS FROM QUALITY:
+
+HITS AGAINST MARKED TARGET CAUSE +0(0-20)% INCREASED
+IMMOBILISATION BUILDUP
+
+KILLING AN ENEMY RESETS THIS SKILL'S COOLDOWN IF IT HAS NO
+USES AVAILABLE AND YOU ARE NOT IN STEALTH
+
+ADDITIONAL EFFECTS FROM QUALITY:
+0(0-20)% INCREASED COOLDOWN RECOVERY RATE
+
+p?5ilent Brotherhood taught SKILLS CAN BE MANAGED IN THE SKILLS PANEL.
+you the fine art of murder.
+Prospero shall have the
+
+SKILLS CAN BE MANAGED IN THE SKILLS PANEL. souls you owe.
+
+1 — - .
+
+‘" Marked for Death )
+
+@ Grants Skill: Assassin’s Mark
+
+First Blood
+
+The mark is a brand upon your very soul.
+
+-7 Grants Skill: Bloodstalker Once marked, there is no hope for escape.
+
+Prospero makes his choice. Their blood must be spilled.
+Who am | to deny his wish?
+
+\ X
+Dark Fortune Y DARKNESS
+1 Ambushing Attacks expend all of your Darkness to deal Shadowcloak is a stacking Buff with infinite duration.
+2% more damage per Darkness expended. By default
+you have 30 maximum Darkness, and Darkness only Each stack of Shadowcloak causes you to take -1
+decays if you do not gain any for a long time. Pre-mitigation Physical Damage from Hits. You lose
+stacks equal to the amount of damage that was
+
+Prospero, lend me your power Darkness and Rage fight for control of your emotions. Mitigated.
+
+and I will fill your Underworld with souls. Gaining Darkness while you have Rage will cause you
+to lose Rage if there isn’t space for both, and vice versa.
+
+SHADOWCLOAK
+
+Regenerate 3 Darkness per second
+Darkness Remnants you create also grant 5 Shadowcloak
+
