@@ -37,10 +37,10 @@
 
 | 分支 | 节点路径（含前置小点） | 点数 | 核心机制与实战定位 |
 | :--- | :--- | :--- | :--- |
-| **印记 / 黑暗**<br>*(必点核心)* | `(小点)` → **`Marked for Death`** → `(小点)` → **`Dark Fortune`** | **4 点** | • **`Marked for Death`**：赋予 `Assassin's Mark`，定身目标后一次性施加 **10 层暴击弱点 × 1.42 幅度 ≈ +14.2% 总暴击率**（1.0 最稀缺的暴击率乘区）。<br>• **`Dark Fortune`**：每秒自然回复 **1 点 Darkness**；伏击消耗全部 Darkness 每点造成 **2% more 伤害**（默认 50 上限 = **`+100% more`**）；黑暗残响（Darkness Remnant）额外赋予 **+5 层 `Shadowcloak`** 点减伤。 |
-| **潜行 / 偏斜**<br>*(必点生存)* | `(小点)` → **`Elusive Shade`** | **2 点** | • 赋予受击自动触发技能 **`Into The Shadows`**：受击瞬发进潜行 + 生成 1 个 1433 生命 Shade + 10 米致盲，且潜行期间偏斜所有命中（**40% 全伤害减免**，独立于闪避且对法术与攻击同时生效）。 |
-| **路线 I：混合毒爆**<br>*(推荐首转，保留开荒分支)* | `(小点)` → **`Lethal Venom`** | **2 点** | **平滑度最高**：无需洗掉开荒升华，继续以 `Viper Strike` 作为主力伏击技能，同时吃满高额击中直伤 + 快 30% 中毒 + 20% 概率转化 20 秒不可缩放的坏死性中毒（Necrotic Poison）。 |
-| **路线 II：纯直伤攻坚**<br>*(后期极限毕业可选)* | `(小点)` → **`Reaper's Touch`** | **2 点** | 放弃中毒转化，换取**对传奇（Unique）Boss 不依赖任何资源的常驻 `15% more` 伤害**，以及刷图击杀稀有怪后对普通/魔法怪的无限阈值终结（处决）。 |
+| **印记 / 黑暗**；*(必点核心)* | `(小点)` → **`Marked for Death`** → `(小点)` → **`Dark Fortune`** | **4 点** | • **`Marked for Death`**：赋予 `Assassin's Mark`，定身目标后一次性施加 **10 层暴击弱点 × 1.42 幅度 ≈ +14.2% 总暴击率**（1.0 最稀缺的暴击率乘区）。• **`Dark Fortune`**：每秒自然回复 **1 点 Darkness**；伏击消耗全部 Darkness 每点造成 **2% more 伤害**（默认 50 上限 = **`+100% more`**）；黑暗残响（Darkness Remnant）额外赋予 **+5 层 `Shadowcloak`** 点减伤。 |
+| **潜行 / 偏斜**；*(必点生存)* | `(小点)` → **`Elusive Shade`** | **2 点** | • 赋予受击自动触发技能 **`Into The Shadows`**：受击瞬发进潜行 + 生成 1 个 1433 生命 Shade + 10 米致盲，且潜行期间偏斜所有命中（**40% 全伤害减免**，独立于闪避且对法术与攻击同时生效）。 |
+| **路线 I：混合毒爆**；*(推荐首转，保留开荒分支)* | `(小点)` → **`Lethal Venom`** | **2 点** | **平滑度最高**：无需洗掉开荒升华，继续以 `Viper Strike` 作为主力伏击技能，同时吃满高额击中直伤 + 快 30% 中毒 + 20% 概率转化 20 秒不可缩放的坏死性中毒（Necrotic Poison）。 |
+| **路线 II：纯直伤攻坚**；*(后期极限毕业可选)* | `(小点)` → **`Reaper's Touch`** | **2 点** | 放弃中毒转化，换取**对传奇（Unique）Boss 不依赖任何资源的常驻 `15% more` 伤害**，以及刷图击杀稀有怪后对普通/魔法怪的无限阈值终结（处决）。 |
 
 ---
 
@@ -52,9 +52,9 @@
 
 | 装备部位 | 开荒旧配置（淘汰） | 终局转型目标（新购 / 重铸） | 1.0 关键词缀优先级与镶嵌物细节 |
 | :--- | :--- | :--- | :--- |
-| **主 / 副手匕首** | 纯物理 / 毒幅度匕首（无暴击词缀） | 双持 **`Cinquedea`**（65 级最高物理底子 `21–62`）或 **`Kris Knife`**（49 级 `1.65 APS` 高速底子） | • **前缀**：`物理伤害 %` + `点伤物理`（+ `点伤混沌`）。<br>• **后缀（核心）**：**本地暴击率 `+(4.41–5)%`**（将匕首 15% 基础暴击率拉升至 `19.4%–20%`）+ `暴击伤害加成` + `攻击速度` / `+近战技能等级`。<br>• **镶嵌**：主手插 `Iron Rune`（14–20% 武器物理伤）或 1.0 重做的 `Celestial Alloy`（5–8% 武器暴击率）；副手可留 1 颗 `Mind Rune`（5–8% 物理吸蓝）或 `Body Rune`（5–8% 物理吸血）。 |
+| **主 / 副手匕首** | 纯物理 / 毒幅度匕首（无暴击词缀） | 双持 **`Cinquedea`**（65 级最高物理底子 `21–62`）或 **`Kris Knife`**（49 级 `1.65 APS` 高速底子） | • **前缀**：`物理伤害 %` + `点伤物理`（+ `点伤混沌`）。• **后缀（核心）**：**本地暴击率 `+(4.41–5)%`**（将匕首 15% 基础暴击率拉升至 `19.4%–20%`）+ `暴击伤害加成` + `攻击速度` / `+近战技能等级`。• **镶嵌**：主手插 `Iron Rune`（14–20% 武器物理伤）或 1.0 重做的 `Celestial Alloy`（5–8% 武器暴击率）；副手可留 1 颗 `Mind Rune`（5–8% 物理吸蓝）或 `Body Rune`（5–8% 物理吸血）。 |
 | **手套** | 生命 + 攻速 + 抗性 | 高闪避或闪避/ES 复合底子（`Dex` / `Dex+Int`） | **1.0 核心红利**：手套不再出暴伤，**后缀必须洗出「暴击率（Critical Hit Chance）」** + `攻击速度` + 抗性；前缀找 `最大生命` + `攻击点伤物理`。 |
-| **胸甲 / 护符**<br>*(精神池决定上限)* | 纯生命 / 抗性装（仅靠剧情 60 精神） | **`Solar Amulet`**（自带精神基底）+ 高闪避/ES 胸甲 | 尽量在护符与胸甲凑出 **+30 至 +60 精神（Spirit）**，将总精神池推至 **90–120 点**，解锁双 60 精神完全体光环。 |
+| **胸甲 / 护符**；*(精神池决定上限)* | 纯生命 / 抗性装（仅靠剧情 60 精神） | **`Solar Amulet`**（自带精神基底）+ 高闪避/ES 胸甲 | 尽量在护符与胸甲凑出 **+30 至 +60 精神（Spirit）**，将总精神池推至 **90–120 点**，解锁双 60 精神完全体光环。 |
 | **头盔 / 鞋子 / 腰带** | 常规开荒抗性装 | 高闪避/ES 底子；鞋子 **25%–35% 移动速度** | 保证三系元素抗性 75% 满抗 + 混沌抗性正向；**6 个护符（Charm）槽保持全满**（解冻、止血、解毒、灭火、接地、防眩晕）。 |
 | **珠宝** | 毒幅度 / 持续伤害珠宝 | 稀有普通珠宝（避开半径类珠宝，1.0 范围已削弱 30%） | 1.0 珠宝已删除暴击率词缀，全孔锁定 **`最大生命 + 暴击伤害加成 + 攻击速度 / 技能速度`**。 |
 
@@ -82,20 +82,20 @@
 
 | 总精神池 | 保留组合 | 实战机制收益 |
 | :--- | :--- | :--- |
-| **60 Spirit**<br>*(转型起步标配)* | **`Grim Bargain`**（8 阶，60 Spirit） | **核心引擎**：暴击时 **`+5 Darkness`**（大幅加速攒满 100 Glory 开 `Eclipse`），且消耗黑暗视作提高 10%（50 点算 55 点 → `Dark Fortune` 伏击增伤从 `100% more` 提至 **`110% more`**）。 |
-| **90 Spirit**<br>*(过渡进阶)* | **`Grim Bargain`**（60）+ **`Ghost Dance`**（30）或 **`Herald of Plague`**（30） | 兼顾黑暗回流与防猝死 ES 瞬回（路线 I 混合毒爆刷图可用 `Herald of Plague`）。 |
-| **120 Spirit**<br>*(终局完全体)* | **`Grim Bargain`**（60）+ **`Cloak of Darkness`**（14 阶，60 Spirit） | **攻防闭环（⚠️ 需开服实测）**：激活 `Cloak of Darkness` 后每实际消耗 1 点 Darkness 转化 **10 点守护（Guard，持续 4 秒）**；若 `Eclipse` 窗口内「视为消耗满额 55 Darkness（`count as expending`）」能触发 `Cloak of Darkness`（`Darkness that you consume`），则每次挥刀均可刷新 **550 点全伤守护盾**。**风险提示**：按 GGG 词条惯例，「视为消耗」存在不触发「实际消耗」衍生事件的可能，若实测不联动，120 Spirit 可改开 `Ghost Dance` + 其他防御/功能光环。 |
+| **60 Spirit**；*(转型起步标配)* | **`Grim Bargain`**（8 阶，60 Spirit） | **核心引擎**：暴击时 **`+5 Darkness`**（大幅加速攒满 100 Glory 开 `Eclipse`），且消耗黑暗视作提高 10%（50 点算 55 点 → `Dark Fortune` 伏击增伤从 `100% more` 提至 **`110% more`**）。 |
+| **90 Spirit**；*(过渡进阶)* | **`Grim Bargain`**（60）+ **`Ghost Dance`**（30）或 **`Herald of Plague`**（30） | 兼顾黑暗回流与防猝死 ES 瞬回（路线 I 混合毒爆刷图可用 `Herald of Plague`）。 |
+| **120 Spirit**；*(终局完全体)* | **`Grim Bargain`**（60）+ **`Cloak of Darkness`**（14 阶，60 Spirit） | **攻防闭环（⚠️ 需开服实测）**：激活 `Cloak of Darkness` 后每实际消耗 1 点 Darkness 转化 **10 点守护（Guard，持续 4 秒）**；若 `Eclipse` 窗口内「视为消耗满额 55 Darkness（`count as expending`）」能触发 `Cloak of Darkness`（`Darkness that you consume`），则每次挥刀均可刷新 **550 点全伤守护盾**。**风险提示**：按 GGG 词条惯例，「视为消耗」存在不触发「实际消耗」衍生事件的可能，若实测不联动，120 Spirit 可改开 `Ghost Dance` + 其他防御/功能光环。 |
 
 ### 4.2 主动技能与辅助宝石连线表（按 1.0 改动校验）
 
 | 技能定位 | 技能名称（阶级） | 推荐辅助宝石连线（4–6 孔） | 核心作用与 1.0 联动细节 |
 | :--- | :--- | :--- | :--- |
-| **主力输出**<br>*(路线 I · 混合毒爆)* | **`Viper Strike`**（1 阶） | `Close Combat II`（近战 II）<br>+ `Rapid Attacks II`（1.0 改 20% 攻速）<br>+ `Supercritical`（1.0 给 +75% 暴伤）<br>+ `Swift Affliction II`（1.0 给 30% more 毒幅度）<br>+ `Deadly Poison II`（6 孔补） | `Eclipse` 期间每次攻击都算**伏击（Ambush）**，不仅享受 3 个 Shade 复制（`2.5x`）× `Dark Fortune`（`2.1x`），还会持续刷新「伏击后接下来 3 次近战攻击首次命中触发 `Virulent Burst`」，实现全自动连环毒爆。 |
-| **主力输出**<br>*(路线 II · 纯直伤)* | **`Shadow Assault`**（5 阶） | `Close Combat II` + `Rapid Attacks II` + `Supercritical` + `Concentrated Area`（范围集中）+ `Execute III`（处决 III） | 非潜行时三连击第三击造 Shade 并**将场上所有其他 Shade 全部传送到 Boss 位置重复冲刺（177% 伤害）**；潜行 / `Eclipse` 期间直接使用则跳过前两击，**直接瞬移打出终结打击**。 |
+| **主力输出**；*(路线 I · 混合毒爆)* | **`Viper Strike`**（1 阶） | `Close Combat II`（近战 II）；+ `Rapid Attacks II`（1.0 改 20% 攻速）；+ `Supercritical`（1.0 给 +75% 暴伤）；+ `Swift Affliction II`（1.0 给 30% more 毒幅度）；+ `Deadly Poison II`（6 孔补） | `Eclipse` 期间每次攻击都算**伏击（Ambush）**，不仅享受 3 个 Shade 复制（`2.5x`）× `Dark Fortune`（`2.1x`），还会持续刷新「伏击后接下来 3 次近战攻击首次命中触发 `Virulent Burst`」，实现全自动连环毒爆。 |
+| **主力输出**；*(路线 II · 纯直伤)* | **`Shadow Assault`**（5 阶） | `Close Combat II` + `Rapid Attacks II` + `Supercritical` + `Concentrated Area`（范围集中）+ `Execute III`（处决 III） | 非潜行时三连击第三击造 Shade 并**将场上所有其他 Shade 全部传送到 Boss 位置重复冲刺（177% 伤害）**；潜行 / `Eclipse` 期间直接使用则跳过前两击，**直接瞬移打出终结打击**。 |
 | **黑暗制造器** | **`Blade of Night`**（3 阶） | `Rapid Attacks I/II` + `Pin`（1.0 改名，叠加定身累积）+ `Prolonged Duration II`（延长 `Engulf` 持续） | 命中施加 `Engulfed in Darkness`（被定身或死亡时爆炸掉落 **+5 Darkness 黑暗残响**并叠加 `Shadowcloak`），同时作为下一步抽取高血量 Shade 的前置。 |
 | **高血量 Shade 制造** | **`Shadow Extraction`**（7 阶） | `Close Combat I` + `Supercritical` + `Rapid Attacks I` | 命中被 `Engulfed in Darkness` 的敌人时消耗减益，生成一个 **64% 角色最大生命的高血量 Shade** 并背刺（177% 伤害），Boss 战不易被范围技能瞬间清掉。 |
 | **位移与一键聚怪** | **`Shroud`**（1 阶） | `Cooldown Recovery I/II`（冷却回复）+ `Blind`（致盲） | 7 秒瞬发位移打断攻击后摇，在起点留下 Shade 并进潜行；随后打一发 `Shadow Assault` 第三击即可将所有散落 Shade 一键拉到 Boss 脸上。 |
-| **暴击弱点触发器** | **`Assassin's Mark`**（升华 Lv.18）<br>+ 副手 **`Freezing Trap`**（1 阶） | 印记连 `Prolonged Duration I/II` + `Cooldown Recovery I`；副手陷阱连 `Magnified Area I` | 利用 1.0「冻结 / 钉刺可多次消耗（稀有 2 次 / 传奇 3 次）」机制，用带 `Pin` 的 `Blade of Night` 或副手 `Freezing Trap`（250% more 冰冻累积）快速定身 Boss，反复引爆印记拿满 **10 层暴击弱点（+14.2% 总暴击率）**。 |
+| **暴击弱点触发器** | **`Assassin's Mark`**（升华 Lv.18）；+ 副手 **`Freezing Trap`**（1 阶） | 印记连 `Prolonged Duration I/II` + `Cooldown Recovery I`；副手陷阱连 `Magnified Area I` | 利用 1.0「冻结 / 钉刺可多次消耗（稀有 2 次 / 传奇 3 次）」机制，用带 `Pin` 的 `Blade of Night` 或副手 `Freezing Trap`（250% more 冰冻累积）快速定身 Boss，反复引爆印记拿满 **10 层暴击弱点（+14.2% 总暴击率）**。 |
 | **终极爆发开关** | **`Eclipse`**（13 阶） | `Cooldown Recovery I/II`（如适用） | 需 **100 Glory**（通过获取 Darkness 积累）。开启后前 4 秒不扣黑暗，第 5 秒起按 `6/s` 且每秒递增 40% 加速流失（默认 50 Darkness 不计回复约 **8.3 秒**耗尽，叠加 `Dark Fortune` / `Grim Bargain` 暴击回黑暗后更长），期间提供「全攻击视为满额 Darkness 伏击 + Shade 持续时间暂停」爆发窗口。 |
 
 ---

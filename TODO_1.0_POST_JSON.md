@@ -49,7 +49,7 @@
 - [ ] **补全 20+ 新匕首基底表**：检索 1.0 新增匕首基底的掉落等级、基础攻速（APS）、物理白字与基底词缀，更新：
   - `03-builds/poe2_1.0.0_assassin_leveling_wheelchair_zh.md`（第 7.2 节过渡匕首表）
   - `03-builds/poe2_1.0.0_assassin_leveling_cheatsheet_zh.md`（第 4.1 节匕首避坑表）
-  - `03-builds/poe2_1.0.0_assassin_poison_leveling.filter`（将优选新匕首基底加入模块 2 高亮列表）
+  - `05-filters/poe2_1.0.0_assassin_poison_leveling.filter`（将优选新匕首基底加入模块 2 高亮列表）
 - [ ] **核查辅助宝石数值**：确认 `Deadly Poison I / II` 在 1.0 的真实基础数值（消除 `0.5.5` 数据库中 `Quality:` 前缀歧义），并排查 70 个新辅助宝石（如 `Dismember`、`Impaling Blade` 等）是否有更优连线替换。
 
 ---
@@ -75,7 +75,7 @@
   - 提取 Act 5–6 新增 24 个区域、18 个 Unique Boss 及新增永久任务奖励（武器套天赋点 / 抗性 / 精神），补全 `03-builds/poe2_1.0.0_assassin_leveling_wheelchair_zh.md` 第十节与 `03-builds/poe2_1.0.0_assassin_leveling_cheatsheet_zh.md` 第二节。
 - [ ] **P2-2：重做后的 75 点核心图鉴天赋树（Core Atlas Tree）与征服者挂机策略**
   - 解析 75 点图鉴树拓扑，规划刺客开荒进异界后的图鉴加点路线，以及 `Conquerors of Wraeclast`（招募部队 / 委派指挥官挂机清图）资源循环。
-- [x] **P2-3：生成终局 `Eclipse + 3 Shade` 爆发流专属物品过滤器**（已于 2026-12-08 生成并校验通过 `03-builds/poe2_1.0.0_assassin_endgame_eclipse.filter`）
-  - 基于 `03-builds/poe2_1.0.0_assassin_endgame_eclipse_zh.md`，生成 `03-builds/poe2_1.0.0_assassin_endgame_eclipse.filter`（突出高本地暴击 `Cinquedea / Kris Knife`、暴击率手套、暴伤珠宝、精神护符与终局高阶通货）。
+- [x] **P2-3：生成终局 `Eclipse + 3 Shade` 爆发流专属物品过滤器**（已于 2026-12-08 生成并校验通过 `05-filters/poe2_1.0.0_assassin_endgame_eclipse.filter`）
+  - 基于 `03-builds/poe2_1.0.0_assassin_endgame_eclipse_zh.md`，生成 `05-filters/poe2_1.0.0_assassin_endgame_eclipse.filter`（突出高本地暴击 `Cinquedea / Kris Knife`、暴击率手套、暴伤珠宝、精神护符与终局高阶通货）。
 - [ ] **P2-4：更新全职业开荒横向评级表**
   - 结合 1.0 实测数据复核 `03-builds/poe2_1.0.0_leveling_builds_zh.md` 中暗影刺客的评级（当前为 `B（首发）`）及与其他 5 个开荒方案的横向对比。

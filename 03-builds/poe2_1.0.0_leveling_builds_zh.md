@@ -418,7 +418,7 @@
 - **完整配套实战文档导航**：
   - 📘 详细原理与 Act 1–6 路线：[刺客开荒轮椅指南](poe2_1.0.0_assassin_leveling_wheelchair_zh.md)
   - 📋 开服双屏一页流对照：[1–65 级开荒技能与装备速查卡](poe2_1.0.0_assassin_leveling_cheatsheet_zh.md)
-  - 🔍 开荒专属高亮过滤器：[poe2_1.0.0_assassin_poison_leveling.filter](poe2_1.0.0_assassin_poison_leveling.filter)
+  - 🔍 开荒专属高亮过滤器：[poe2_1.0.0_assassin_poison_leveling.filter](../05-filters/poe2_1.0.0_assassin_poison_leveling.filter)
   - ⚡ 通关 Act 6 后洗点转爆发：[终局 `Eclipse + 3 Shade` 爆发流转型指南](poe2_1.0.0_assassin_endgame_eclipse_zh.md)
 
 ---

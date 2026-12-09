@@ -6,7 +6,7 @@
 >
 > 📌 **暗影四象限导航**：
 > - **全路线横向对比与分流决策**：见 **[暗影开荒四象限决策指南](poe2_1.0.0_shadow_leveling_matrix_zh.md)**。
-> - **追求绝对单键、零额外按键**：选 **[刺客毒蛇打击开荒轮椅指南](poe2_1.0.0_assassin_leveling_wheelchair_zh.md)**（[速查卡](poe2_1.0.0_assassin_leveling_cheatsheet_zh.md) ｜ [开荒过滤器](poe2_1.0.0_assassin_poison_leveling.filter)，本指南完全复用该过滤器）。
+> - **追求绝对单键、零额外按键**：选 **[刺客毒蛇打击开荒轮椅指南](poe2_1.0.0_assassin_leveling_wheelchair_zh.md)**（[速查卡](poe2_1.0.0_assassin_leveling_cheatsheet_zh.md) ｜ [开荒过滤器](../05-filters/poe2_1.0.0_assassin_poison_leveling.filter)，本指南完全复用该过滤器）。
 > - **终局切回刺客衔接**：见 **[刺客终局转型指南：`Eclipse + 3 Shade` 爆发流](poe2_1.0.0_assassin_endgame_eclipse_zh.md)** 与 **[刺客分析第 9.4 节：0.01s 瞬逝毒](../02-analysis/poe2_1.0.0_assassin_analysis_zh.md)**（跨升华切换的实际入口与金币成本开服待核）。
 > - **渗透者升华权威数据**：见 **[渗透者独立分析](../02-analysis/poe2_1.0.0_infiltrator_analysis_zh.md)** 与 **[渗透者升华树权威解析](../04-reference/poe2-shadow-1.0-infiltrator-tree-analysis.md)**。
 
@@ -286,7 +286,7 @@ poe2db 页面上 `Tier`（宝石阶级）与 `Level`（展示用宝石等级需�
 *   **核心过渡底子**：`Lv.1 Glass Shank` → `Lv.6 Crone Knife`（副手 4% 物理吸蓝神器）→ `Lv.16 Skinning Knife`（1.65 APS）→ `Lv.27 Engraved Knife` → `Lv.33 Obsidian Dagger` → `Lv.45 Mail Breaker` → `Lv.49 Kris Knife`（1.65 APS 毕业过渡）→ `Lv.65 Cinquedea`。
 *   **严格避坑**：跳过 `Lv.20 Moon Dagger`（冰伤底子）与 `Lv.39 Bloodletting Dagger`（1.50 APS 法术底子）。
 *   **1.0 符文白嫖**：Act 1–3 双刀插 **`Mind Rune` + `Body Rune`** 实现双吸永动；Act 4+ 主手换插 **`The Idol of Thruldana`**（+1 毒层上限）。
-*   **物品过滤器**：直接复用仓库已校验的 **[刺客毒流 1.0 开荒物品过滤器](poe2_1.0.0_assassin_poison_leveling.filter)**（高亮需求 100% 相同）。
+*   **物品过滤器**：直接复用仓库已校验的 **[刺客毒流 1.0 开荒物品过滤器](../05-filters/poe2_1.0.0_assassin_poison_leveling.filter)**（高亮需求 100% 相同）。
 
 ---
 
@@ -364,7 +364,7 @@ poe2db 页面上 `Tier`（宝石阶级）与 `Level`（展示用宝石等级需�
 
 | 终局路线 | 何时切换 / 核心门槛 | 升华与换装成本 |
 |---|---|---|
-| **路线 A · 切回刺客 `Eclipse + 3 Shade` 爆发流**（主推攻坚）；见 [刺客终局转型指南](poe2_1.0.0_assassin_endgame_eclipse_zh.md) ｜ [终局过滤器](poe2_1.0.0_assassin_endgame_eclipse.filter) | Lv.75+，攒齐双持高本地暴击 `Cinquedea / Kris Knife` + 暴击率手套 + 精神护符（120 Spirit 双开 `Grim Bargain`（60）+ `Cloak of Darkness`（60，联动待测）） | 跨升华切回刺客 8 点（入口与金币成本开服待核；`Marked for Death → Dark Fortune` + `Elusive Shade` + `Lethal Venom / Reaper's Touch`）；普通天赋洗向暴伤/暗影；获 **5.0~5.25 倍**爆发乘区 |
+| **路线 A · 切回刺客 `Eclipse + 3 Shade` 爆发流**（主推攻坚）；见 [刺客终局转型指南](poe2_1.0.0_assassin_endgame_eclipse_zh.md) ｜ [终局过滤器](../05-filters/poe2_1.0.0_assassin_endgame_eclipse.filter) | Lv.75+，攒齐双持高本地暴击 `Cinquedea / Kris Knife` + 暴击率手套 + 精神护符（120 Spirit 双开 `Grim Bargain`（60）+ `Cloak of Darkness`（60，联动待测）） | 跨升华切回刺客 8 点（入口与金币成本开服待核；`Marked for Death → Dark Fortune` + `Elusive Shade` + `Lethal Venom / Reaper's Touch`）；普通天赋洗向暴伤/暗影；获 **5.0~5.25 倍**爆发乘区 |
 | **路线 B · 切回刺客「0.01s 瞬逝毒」永动机**（高造价纯毒天花板）；见 [刺客分析第 9.4 节](../02-analysis/poe2_1.0.0_assassin_analysis_zh.md) | 终局高通货，确认 1.0 新树珠宝孔可用并买齐永恒珠宝 **`Undying Hate`（征服 Amanamu，洗多 `Fast Rot`）** + 血脉辅助 **`Cadi's Ire`** | 跨升华切回刺客点 **`Lethal Venom`**（入口与金币成本开服待核）；将普通毒持续压至 **0.01–0.18 秒**，实现每秒高频抽 20% 概率无限叠 20 秒坏死毒；其余毒系防具与敏智底子几乎全套沿用 |
 | **路线 C · 留守渗透者（混沌穿刺 + 毒双修终局）**；见 [渗透者分析](../02-analysis/poe2_1.0.0_infiltrator_analysis_zh.md) | 非常喜欢 5 秒定身 + 20% 减伤的安逸手感，不想折腾 `Eclipse` 窗口或天价珠宝 | **零洗升华**；四试炼补 `Maligaro's Perfection`（击中额外抽 1 层穿刺 + `Maligaro's Extraction`）或 `Expert Planning`，持续升级高物理双匕首即可稳刷终局 |
 

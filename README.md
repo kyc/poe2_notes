@@ -17,8 +17,9 @@ poe2_notes/
 ├── TODO_1.0_POST_JSON.md    ← 1.0 完整 JSON 落地后的后续工作清单（P0–P2）
 ├── 01-patchnotes/  (3)      官方补丁说明（原文 / 全译 / 速览）
 ├── 02-analysis/    (4)      职业与升华深度分析 + 传奇物品速览
-├── 03-builds/     (16)      开荒与构筑指南（暗影四象限决策 / 全职业推荐 / 刺客与渗透者毒流、陷阱开荒、速查卡、终局 + 过滤器 / 4 套 1.0 潜力股轮椅构筑）
+├── 03-builds/     (14)      开荒与构筑指南（暗影四象限决策 / 全职业推荐 / 刺客与渗透者毒流、陷阱开荒、速查卡、终局 / 4 套 1.0 潜力股轮椅构筑）
 ├── 04-reference/   (3)      升华树权威数据 + 术语表
+├── 05-filters/     (2)      物品过滤器（可直接导入游戏）
 └── assets/                  素材
     ├── images/     (6)      官方天赋树图
     ├── ocr/       (13)      OCR 提取文本
@@ -86,14 +87,12 @@ poe2_notes/
 | [poe2_1.0.0_shadow_leveling_matrix_zh.md](03-builds/poe2_1.0.0_shadow_leveling_matrix_zh.md) | **暗影开荒四象限决策指南**：横向拆解「刺客 / 渗透者 × 毒匕首 / 陷阱」四条路线、六维评分、开服实测分流决策树与终局洗点衔接（跨升华切换成本待核） |
 | [poe2_1.0.0_assassin_leveling_wheelchair_zh.md](03-builds/poe2_1.0.0_assassin_leveling_wheelchair_zh.md) | **刺客开荒轮椅指南**：Viper Strike 3→5 孔演进、Act 1–6 完整路线、双武器套分工与符文/基底避坑 |
 | [poe2_1.0.0_assassin_leveling_cheatsheet_zh.md](03-builds/poe2_1.0.0_assassin_leveling_cheatsheet_zh.md) | **刺客开荒技能与装备速查卡**：1–65 级里程碑总表、Act 1–4 永久奖励勾选表、商店检索正则（Regex）与十大避坑清单 |
-| [poe2_1.0.0_assassin_poison_leveling.filter](03-builds/poe2_1.0.0_assassin_poison_leveling.filter) | **刺客毒流 1.0 开荒物品过滤器**：可直接导入游戏，突出高物理匕首、跑速鞋、6 槽护符、毒/混沌精华与符文（已通过语法与零误报校验） |
 | [poe2_1.0.0_assassin_trap_leveling_zh.md](03-builds/poe2_1.0.0_assassin_trap_leveling_zh.md) | **刺客陷阱开荒指南（冰冻震荡爆发流）**：基于 Fubgun 1.0 框架并按正式 PN 勘误，单把双手陷阱物/元通吃，Act 3 起 `Detonate` 潜行 4 连碎冰秒 Boss，8 点升华零洗点直通终局 `Eclipse`；含第十一节高抗 Boss 三层保底与 12.3 毒匕首第三路线（均待验证） |
 | [poe2_1.0.0_assassin_trap_cheatsheet_zh.md](03-builds/poe2_1.0.0_assassin_trap_cheatsheet_zh.md) | **刺客陷阱开荒一页速查卡**：1–65 级里程碑总表、Act 1–4 永久奖励勾选表、商店检索正则（双手陷阱/跑速鞋/终局暴击底子）、Boss 三步秒杀轴与十大避坑速查 |
 | [poe2_1.0.0_infiltrator_trap_leveling_zh.md](03-builds/poe2_1.0.0_infiltrator_trap_leveling_zh.md) | **渗透者陷阱开荒指南（冰冻震荡 × 塔防连爆流）**：零切武器潜行猴戏，靠 `Expert Planning`（+1 充能/30% CDR）原生 4 发震荡碎冰 + `Dart Traps` 飞镖雨 + `Izaro's Prototype` 自动重装引爆图腾打造最稳远程塔防轮椅 |
 | [poe2_1.0.0_infiltrator_trap_cheatsheet_zh.md](03-builds/poe2_1.0.0_infiltrator_trap_cheatsheet_zh.md) | **渗透者陷阱开荒一页速查卡**：1–65 级里程碑总表、Act 1–4 永久奖励勾选表、商店检索正则（双手陷阱/跑速鞋/冷却魔力）、升华双方案与图腾塔防 Boss 轴及十大避坑速查 |
 | [poe2_1.0.0_infiltrator_poison_leveling_zh.md](03-builds/poe2_1.0.0_infiltrator_poison_leveling_zh.md) | **渗透者毒匕首开荒指南（稳健跳板 · 后期切回刺客）**：刷图单键 `Viper Strike` 平推，Boss 战穿插潜行 `Ethereal Knives` 触发 `Maligaro's Workshop`（5 秒定身 + 20% 混沌易伤）与 `Perfect Crime`（20% 伤害分摊），装备 100% 复用，终局目标刺客时需跨升华切换（成本待核） |
 | [poe2_1.0.0_assassin_endgame_eclipse_zh.md](03-builds/poe2_1.0.0_assassin_endgame_eclipse_zh.md) | **刺客终局转型指南**：从 Viper Strike 开荒无缝转型 `Eclipse + 3 Shade` 爆发流（硬性门槛、8 点洗点、1.0 暴击换装、精神配置与 `Eclipse` 爆发操作轴） |
-| [poe2_1.0.0_assassin_endgame_eclipse.filter](03-builds/poe2_1.0.0_assassin_endgame_eclipse.filter) | **刺客终局 `Eclipse + 3 Shade` 物品过滤器**：严格档位，突出本地暴击/高物理 `Cinquedea / Kris Knife`、暴击率/攻速手套、精神护符、暴伤珠宝与终局通货（已通过语法与零误报校验） |
 | [poe2_1.0.0_warbringer_totem_wheelchair_zh.md](03-builds/poe2_1.0.0_warbringer_totem_wheelchair_zh.md) | **1.0 潜力轮椅 · 战争使者木墙震荡/先祖图腾**（A+ / ★★★★★）：30% 木墙分摊 + 75% 格挡 15% 承伤 + 护甲爆炸 365% + 图腾魔耗大减的纯物理脱手轮椅 |
 | [poe2_1.0.0_tactician_mortar_gas_wheelchair_zh.md](03-builds/poe2_1.0.0_tactician_mortar_gas_wheelchair_zh.md) | **1.0 潜力轮椅 · 战术家迫击炮毒气手雷**（A+ / ★★★★★）：迫击炮降耗修 Bug + 毒气手雷 6 充能坏死毒云 + 全屏钉刺控场的纯塔防洗地轮椅 |
 | [poe2_1.0.0_infernalist_minion_wheelchair_zh.md](03-builds/poe2_1.0.0_infernalist_minion_wheelchair_zh.md) | **1.0 潜力轮椅 · 炼狱师三犬+恶魔法师+永久虫群**（A / ★★★★★）：绕开幽魂削弱雷区，靠 3 永生犬 + 自动施法恶魔法师 + 永久贪婪虫群打造全自动召唤大军 |
@@ -119,6 +118,15 @@ poe2_notes/
 | [poe2-shadow-1.0-assassin-tree-analysis.md](04-reference/poe2-shadow-1.0-assassin-tree-analysis.md) | **刺客升华树**（权威），478 行。6 条分支、9 个显著天赋 + 8 个前置小点（点满共需 16 点）+ 4 套配点方案 |
 | [poe2-shadow-1.0-infiltrator-tree-analysis.md](04-reference/poe2-shadow-1.0-infiltrator-tree-analysis.md) | **渗透者升华树**（权威），644 行。4 条分支、三条盗窃路径汇聚 + 4 套配点方案 |
 | [GLOSSARY_zh_terms.md](04-reference/GLOSSARY_zh_terms.md) | **术语对照表**：约 200 个 PoE2 术语的中英对照 + 翻译规则 |
+
+---
+
+## 05 · 物品过滤器
+
+| 文件 | 说明 |
+|---|---|
+| [poe2_1.0.0_assassin_poison_leveling.filter](05-filters/poe2_1.0.0_assassin_poison_leveling.filter) | **刺客毒流 1.0 开荒物品过滤器**：可直接导入游戏，突出高物理匕首、跑速鞋、6 槽护符、毒/混沌精华与符文（已通过语法与零误报校验） |
+| [poe2_1.0.0_assassin_endgame_eclipse.filter](05-filters/poe2_1.0.0_assassin_endgame_eclipse.filter) | **刺客终局 `Eclipse + 3 Shade` 物品过滤器**：严格档位，突出本地暴击/高物理 `Cinquedea / Kris Knife`、暴击率/攻速手套、精神护符、暴伤珠宝与终局通货（已通过语法与零误报校验） |
 
 ---
 

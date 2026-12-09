@@ -44,7 +44,7 @@
 * **核心短板与风险**：
   * 1.0 基础毒持续从 2 秒翻倍至 4 秒，点出 `Lethal Venom` 后单层普通毒仍持续 ~3.08 秒，存在**锁毒与潜在锁死双持副手 / `Virulent Burst` 的风险**（若开服实测卡手，一试炼立刻改点 `Reaper's Touch` 兜底）。
   * 双持匕首每 10 级需成对更新物理白字；缺乏硬控，脆皮怕连续重击。
-* **配套文档**：[刺客轮椅开荒指南](poe2_1.0.0_assassin_leveling_wheelchair_zh.md) ｜ [毒流一页速查卡](poe2_1.0.0_assassin_leveling_cheatsheet_zh.md) ｜ [开荒过滤器](poe2_1.0.0_assassin_poison_leveling.filter)
+* **配套文档**：[刺客轮椅开荒指南](poe2_1.0.0_assassin_leveling_wheelchair_zh.md) ｜ [毒流一页速查卡](poe2_1.0.0_assassin_leveling_cheatsheet_zh.md) ｜ [开荒过滤器](../05-filters/poe2_1.0.0_assassin_poison_leveling.filter)
 
 ---
 
@@ -58,7 +58,7 @@
 * **核心短板与风险**：
   * 1.0 天赋树移除了全部穿刺来源，`Viper Strike` 本身不带穿刺，Boss 战**必须双键循环**（EK + 毒蛇），按键轮椅度不如①。
   * Neurotoxin 按目标异常状态阈值累积（每 5% 阈值混沌伤 = 1%，8 秒未续清零，解除后 12 秒免疫），打高血量 Boss 仍依赖高白字物理匕首撑起穿刺储存伤害。
-* **配套文档**：[渗透者毒匕首开荒指南](poe2_1.0.0_infiltrator_poison_leveling_zh.md) ｜ [开荒过滤器](poe2_1.0.0_assassin_poison_leveling.filter) ｜ [渗透者独立分析](../02-analysis/poe2_1.0.0_infiltrator_analysis_zh.md) ｜ [渗透者升华树权威解析](../04-reference/poe2-shadow-1.0-infiltrator-tree-analysis.md)
+* **配套文档**：[渗透者毒匕首开荒指南](poe2_1.0.0_infiltrator_poison_leveling_zh.md) ｜ [开荒过滤器](../05-filters/poe2_1.0.0_assassin_poison_leveling.filter) ｜ [渗透者独立分析](../02-analysis/poe2_1.0.0_infiltrator_analysis_zh.md) ｜ [渗透者升华树权威解析](../04-reference/poe2-shadow-1.0-infiltrator-tree-analysis.md)
 
 ---
 
@@ -128,7 +128,7 @@
 
 | 终局目标构筑 | 推荐开荒跳板 | 洗升华需求 | 换装与洗天赋成本 |
 |---|---|---|---|
-| **刺客 `Eclipse + 3 Shade` 爆发流**；（[终局转型指南](poe2_1.0.0_assassin_endgame_eclipse_zh.md) ｜ [终局过滤器](poe2_1.0.0_assassin_endgame_eclipse.filter)） | ① 刺客毒匕首 / ③ 刺客陷阱 / ② 渗透者毒匕首 | ①、③ 零洗升华；② 需跨升华切换（成本待核） | 毒匕首线（①/②）保留双匕首底子思维，转高本地暴击 `Cinquedea` + 暴击手套 + 120 Spirit 双开 `Grim Bargain`（60）与 `Cloak of Darkness`（60，联动待测）；陷阱线（③）需将武器替换为双匕首 |
+| **刺客 `Eclipse + 3 Shade` 爆发流**；（[终局转型指南](poe2_1.0.0_assassin_endgame_eclipse_zh.md) ｜ [终局过滤器](../05-filters/poe2_1.0.0_assassin_endgame_eclipse.filter)） | ① 刺客毒匕首 / ③ 刺客陷阱 / ② 渗透者毒匕首 | ①、③ 零洗升华；② 需跨升华切换（成本待核） | 毒匕首线（①/②）保留双匕首底子思维，转高本地暴击 `Cinquedea` + 暴击手套 + 120 Spirit 双开 `Grim Bargain`（60）与 `Cloak of Darkness`（60，联动待测）；陷阱线（③）需将武器替换为双匕首 |
 | **刺客「0.01s 瞬逝毒」坏死毒永动机（推算/待验证）**；（详见 [刺客分析第 9.4 节](../02-analysis/poe2_1.0.0_assassin_analysis_zh.md)） | ② 渗透者毒匕首（最稳跳板） / ① 刺客毒匕首 | ① 零洗升华；② 集齐核心后再跨升华切换（成本待核） | 装备与敏智属性基本沿用；核心新增永恒珠宝 `Undying Hate`（征服 Amanamu，洗多 `Fast Rot`）+ 血脉辅助 `Cadi's Ire`（高造价，视 1.0 新树珠宝孔实测而定） |
 | **渗透者正统图腾陷阱 / 幽魂穿刺流**；（详见 [渗透者分析](../02-analysis/poe2_1.0.0_infiltrator_analysis_zh.md)） | ④ 渗透者陷阱 / ② 渗透者毒匕首 | 零洗升华 | 直接沿用开荒底子，补齐 `Izaro's Prototype`（陷阱）或 `Maligaro's Perfection`（穿刺抽取）与 `Perfect Crime` 防御体系 |
 
