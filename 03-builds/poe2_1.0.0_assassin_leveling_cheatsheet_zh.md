@@ -9,7 +9,7 @@
 
 | 等级段 | 章节 | 主技能连线（按孔数演进） | 辅助 / 光环（60 Spirit 分配） | 升华与武器套天赋 | 武器基底与符文 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **1–5** | Act 1 前段 | **3 孔**：`Viper Strike` — `Deadly Poison I` + `Escalating Poison` | 无（`Shroud` 1 级可备作紧急位移） | 过路天赋**敏/智对半点** | 凑**两把 `Glass Shank`（1 级）**立刻双持（+50% 总伤，+1 毒层） |
+| **1–5** | Act 1 前段 | **3 孔**：`Viper Strike` — `Deadly Poison I` + `Escalating Poison` | `Shroud`（1 级位移/进潜行）；可选 **`Ethereal Knives`**（1 阶，仅作 Boss 潜行补穿刺爆发插件） | 过路天赋**敏/智对半点** | 凑**两把 `Glass Shank`（1 级）**立刻双持（+50% 总伤，+1 毒层）；**海滩白嫖技巧**：捡第一把匕首后先不装备，点「在检查点复活」可再领一把直接双持 |
 | **6–15** | Act 1 后段 | **3 孔**：同上（6 级可选 `Blade of Night` 补前期 AoE） | **10 级**：开 `Plague Bearer`（4 阶，**不占 Spirit**） | 过路天赋继续**敏/智对半点**；拿 `Crowbell` + `Una's Lute`（4 点武器套） | **6 级**副手换 `Crone Knife`（**4% 物理吸蓝**基底解决蓝耗） |
 | **16–25** | Act 2 前段 | **4 孔（25 级质变）**：`Viper Strike` — `Deadly Poison II` + `Escalating Poison` + **`Swift Affliction II`**（1.0 新增 30% more 毒幅度） | `Plague Bearer` 常驻存毒；`Poison Trap`（22 级，**仅限第二武器套装备陷阱时可选**） | **~22 级一试炼（塞克玛）**：直接拿 **2 点升华**，点出【小点】+ **`Lethal Venom`**；武器套 I 点中毒幅度/攻速 | **16 级**换双 `Skinning Knife`（`1.65 APS` 高攻速）；避开 `Moon Dagger` |
 | **26–35** | Act 2 后段 → Act 3 | **4 孔**：刷图可把 `Swift Affliction II` 换 `Bursting Plague`（尸爆） | **26 级**：开 **`Herald of Plague`**（30 Spirit，全毒扩散质变）；**31 级**：装 **`Despair`**（-25% 混沌抗） | **二试炼（2 点，可选）**：潜行分支【小点】→ **`Elusive Shade`**（受击进潜行，单次偏斜 40% 减免）；武器套 II 点诅咒范围/效果 | **27 级**换 `Engraved Knife` → **33 级**换 `Obsidian Dagger`；插 **`Mind Rune`**（5–8% 吸蓝）+ **`Body Rune`**（5–8% 吸血） |
@@ -76,7 +76,7 @@
 
 | 推荐过渡匕首（高物理 / 高攻速 / 实用基底） | 必须避开的无效基底 |
 | :--- | :--- |
-| **Lv.1** `Glass Shank`（开局凑两把双持）<br>**Lv.6** `Crone Knife`（**4% 物理吸蓝**基底，前期回蓝神器）<br>**Lv.12** `Simple Dagger`（纯物理过渡）<br>**Lv.16** `Skinning Knife`（**1.65 APS** 高速底子）<br>**Lv.27** `Engraved Knife`（填补 20–33 级物理断档）<br>**Lv.33** `Obsidian Dagger` → **Lv.45** `Mail Breaker`<br>**Lv.49** `Kris Knife`（**1.65 APS** 高速底子）<br>**Lv.52** `Parrying Dagger` → **Lv.56** `Arcane Dirk` → **Lv.65** `Cinquedea` | ❌ **Lv.20 `Moon Dagger`**：基底为冰霜点伤，毒完全吃不到。<br>❌ **Lv.39 `Bloodletting Dagger`**：基底为法术魔力转生命消耗，对攻击流无用且基础攻速慢（`1.50 APS`）。 |
+| **Lv.1** `Glass Shank`（海滩捡第一把先不装备，检查点复活再领一把直接 1 级双持）<br>**Lv.6** `Crone Knife`（**4% 物理吸蓝**基底，前期回蓝神器）<br>**Lv.12** `Simple Dagger`（纯物理过渡）<br>**Lv.16** `Skinning Knife`（**1.65 APS** 高速底子）<br>**Lv.27** `Engraved Knife`（填补 20–33 级物理断档）<br>**Lv.33** `Obsidian Dagger` → **Lv.45** `Mail Breaker`<br>**Lv.49** `Kris Knife`（**1.65 APS** 高速底子）<br>**Lv.52** `Parrying Dagger` → **Lv.56** `Arcane Dirk` → **Lv.65** `Cinquedea` | ❌ **Lv.20 `Moon Dagger`**：基底为冰霜点伤，毒完全吃不到。<br>❌ **Lv.39 `Bloodletting Dagger`**：基底为法术魔力转生命消耗，对攻击流无用且基础攻速慢（`1.50 APS`）。 |
 
 ### 4.2 全身词缀优先级与硬性属性门槛
 
@@ -105,7 +105,8 @@
 2. **Boss 战四步节奏（切忌贪刀）**：
    * **起手**：先丢 `Despair`（等 1 秒诅咒生效，降 25% 混沌抗）→ 远距离点 Boss 冲刺起手，连打 2–3 下叠满毒层。
    * **维持**：撤开走位等毒烧，**每 4 秒内至少补 1 刀**即可不断毒。
-   * **白赚爆发与保命**：Boss 抬手放大招时按 **`Shroud`**（1 级瞬发打断后摇 + 致盲 Boss），躲开后立刻接 `Viper Strike` 触发**伏击（Ambush）**，接下来 3 次近战攻击全部额外引爆 `Virulent Burst`。
+   * **白赚爆发与保命**：Boss 抬手放大招时按 **`Shroud`**（1 级瞬发打断后摇 + 致盲 Boss + 进潜行），躲开后立刻接 `Viper Strike` 触发**伏击（Ambush）**，接下来 3 次近战攻击全部额外引爆 `Virulent Burst`。
+   * **可选进阶爆发插件（Boss 已中毒时）**：在 **`Shroud`** 进潜行后、接 `Viper Strike` 前，中间穿插 **1–2 发 `Ethereal Knives`（虚空之刃）**——它是唯一潜行释放**不打破潜行**的技能（双持多 35% 投射物，自带高额穿刺幅度，潜行形态挂幽魂穿刺）；随后立刻按 **`Viper Strike`** 破隐伏击，一刀同时触发 **Shade 复制 + 3 次 `Virulent Burst` 赋能 + 1.0 中毒目标抽穿刺 1.5m 二次爆炸**。纯零天赋投资白嫖，高血量 Boss 嫌手忙可直接跳过。
    * **收尾**：Boss 硬直或换阶段时开启攒满的 **`Plague Bearer`**（释放 6% 存储毒伤并附加一层不占上限的坏死性中毒）；Boss 血量低于 20% 时补满毒层后拉开距离，防止死前自爆。
 
 ---
@@ -116,11 +117,11 @@
 | :--- | :--- | :--- | :--- |
 | **1** | 走上去贴脸按 `Viper Strike` | 少触发 `Virulent Burst`（少 200% more 强毒与 AoE） | 始终点击**近战范围外稍远**的目标触发冲刺 |
 | **2** | 买高火焰/冰霜/闪电点伤的匕首 | 元素点伤对中毒伤害贡献为 **0** | 只看武器**物理伤害**与混沌点伤 |
-| **3** | 单持匕首，或一快一慢混搭双持 | 少 1 层毒上限、少 50% 伤害；慢刀拖垮平均攻速 | 1 级起凑两把双持，换刀尽量**两把一起换** |
+| **3** | 单持匕首，或一快一慢混搭双持 | 少 1 层毒上限、少 50% 伤害；慢刀拖垮平均攻速 | 1 级海滩捡刀先不装备、检查点复活白嫖第二把直接双持，换刀尽量**两把一起换** |
 | **4** | 22 级直接装 `Poison Trap` 却按不出来 | 陷阱技能要求装备 `Trap` 武器，且坏死毒不扩散 | 轮椅流跳过，或仅在第二武器套放陷阱用于 Boss 补毒 |
 | **5** | 剩下 30 Spirit 开 `Herald of Ash` | 毒流没有火焰过量击杀，完全浪费精神 | 36 级双开 `Herald of Plague` + `Withering Presence` / `Ghost Dance` |
 | **6** | 天赋树全点敏捷，忽略智力 | 后期 `Viper Strike` 升不动级（满级需 86 敏 86 智） | 过路属性点**敏智对半点** |
-| **7** | 开荒期投资暴击率 / 穿刺 / Spectre | 1.0 天赋树删光暴击率、穿刺砍至 20 层、法术幽魂 -55% | 全程放弃暴击与穿刺，专注生命、抗性、毒幅度、攻速 |
+| **7** | 开荒期投资暴击率 / 穿刺 / Spectre | 1.0 天赋树删光暴击率、穿刺砍至 20 层、法术幽魂 -55% | 天赋与词缀全程不投资暴击和穿刺（Boss 战仅可零投资白嫖 `Ethereal Knives` 穿刺插件），专注生命、抗性、毒幅度、攻速 |
 | **8** | 用元素暴露（Exposure）辅助毒流 | 暴露仅降元素抗，对混沌毒完全无效 | 31 级准时装备 `Despair` 诅咒降混沌抗 |
 | **9** | 开荒期点 `Killstreak` / `Eclipse` 升华 | 8 秒断档衰减且 Boss 战 0 层，52 级前不可用 | 战役期只走 **`Lethal Venom`**（2 点），余点补 `Elusive Shade` 与 `Reaper's Touch` |
 | **10** | 忽视抗性与 6 护符槽 | 1.0 暴露改 `-30%` 元素抗，怪物降抗极痛 | Act 1–4 三系永久抗性必拿，6 个护符槽全部填满 |
