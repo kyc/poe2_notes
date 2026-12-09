@@ -4,7 +4,9 @@
 > 你要的不是「玩刺客」，而是「用刺客的底子打一个最简单的东西」。
 > 那个东西叫 **Viper Strike（毒蛇打击）**。
 >
-> 📌 **配套速查表**：开服双屏/打印对照一页流见 **[刺客 1.0 开荒技能与装备速查卡](poe2_1.0.0_assassin_leveling_cheatsheet_zh.md)**（含 1–65 级里程碑、商店检索正则与十大避坑表）。
+> 📌 **配套速查表与四象限导航**：
+> - **一页速查卡**：开服双屏/打印对照一页流见 **[刺客 1.0 开荒技能与装备速查卡](poe2_1.0.0_assassin_leveling_cheatsheet_zh.md)**（含 1–65 级里程碑、商店检索正则与十大避坑表）。
+> - **暗影四象限总控台**：横向对比「刺客 / 渗透者 × 毒匕首 / 陷阱」及开服分流决策见 **[暗影开荒四象限决策指南](poe2_1.0.0_shadow_leveling_matrix_zh.md)**。
 
 ---
 
@@ -164,10 +166,10 @@ Viper Strike
 
 | 等级 | 区域 | 来源 | 选项 | **刺客推荐** |
 |---|---|---|---|---|
-| **26** | Valley of the Titans | Medallion | ①+1 护符槽 + 30% 护符充能<br>②+1 护符槽 + 30% 护符效果持续 | **①护符充能**（1.0 有 6 槽，充能更重要） |
-| **35** | Venom Crypts | Venom Draught | ①25% 眩晕阈值<br>②30% 异常状态阈值<br>③25% 魔力再生 | **②异常阈值**（毒流怕被自己毒死/被异常打断） |
-| **51** | Eye of Hinekora | Tribal Medicine | ①30% 护甲闪避护盾<br>②偏斜值 + ES 充能 | **②偏斜**（刺客是敏捷基底） |
-| **51** | Abandoned Prison | Goddess of Justice | ①30% 生命药剂回复<br>②30% 魔力药剂回复 | **①生命药剂**（刺客生命薄） |
+| **26** | Valley of the Titans | Medallion | ①+1 护符槽 + 30% 护符充能；②+1 护符槽 + 30% 护符效果持续 | **①护符充能**（1.0 有 6 槽，充能更重要） |
+| **35** | Venom Crypts | Venom Draught | ①25% 眩晕阈值；②30% 异常状态阈值；③25% 魔力再生 | **②异常阈值**（毒流怕被自己毒死/被异常打断） |
+| **51** | Eye of Hinekora | Tribal Medicine | ①30% 护甲闪避护盾；②偏斜值 + ES 充能 | **②偏斜**（刺客是敏捷基底） |
+| **51** | Abandoned Prison | Goddess of Justice | ①30% 生命药剂回复；②30% 魔力药剂回复 | **①生命药剂**（刺客生命薄） |
 | **52** | Halls Of The Dead | Tawhoa's Test | ①+5 敏捷 ②+5% 闪电抗 | **①敏捷**（匕首需求敏捷） |
 | **52** | Halls Of The Dead | Tasalio's Test | ①+5 智力 ②+5% 冰霜抗 | **①智力**（Viper Strike 需 51 智） |
 | **52** | Halls Of The Dead | Ngamahu's Test | ①+5 力量 ②+5% 火焰抗 | **②火焰抗**（力量对刺客无用） |
@@ -332,9 +334,9 @@ Root ──▶ (小点) ──▶ Lethal Venom
 | 45-50 | **Kingsmarch 外围** | 推进 Act 4 主线 |
 | 51 | **Isle Of Kin** | 打 **Blind Beast**，领 **+2 武器套天赋点** |
 | 51 | **Trial Of The Ancestors** | 完成 **Hinekora** 试炼，领 **+2 武器套天赋点** |
-| 51 | **Eye of Hinekora** | **Silent Hall** → 5% 最大魔力<br>**Tribal Medicine** → 选 **②偏斜值 + ES 充能** |
+| 51 | **Eye of Hinekora** | **Silent Hall** → 5% 最大魔力；**Tribal Medicine** → 选 **②偏斜值 + ES 充能** |
 | 51 | **Abandoned Prison** | **Goddess of Justice** → 选 **①30% 生命药剂回复** |
-| 52 | **Halls Of The Dead** | 三个试炼：<br>Tawhoa → **①+5 敏捷**<br>Tasalio → **①+5 智力**<br>Ngamahu → **②+5% 火焰抗** |
+| 52 | **Halls Of The Dead** | 三个试炼：Tawhoa → **①+5 敏捷**；Tasalio → **①+5 智力**；Ngamahu → **②+5% 火焰抗** |
 | 52 | **Kingsmarch** | 打 Act 4 主线 Boss |
 
 #### Act 4 重点
@@ -714,9 +716,9 @@ PoE2 的毒是 **Chaos DoT**，关键特性：
 |---|---|---|
 | **刺客 Lethal Venom** | 毒快 30% + 20% 转坏死性 | ✅ **直接收益，被动生效** |
 | 刺客其他节点 | 需要 Killstreak / Darkness / Shade 运转 | ❌ 太复杂 |
-| **渗透者** | Spectral Impale（穿刺转混沌）、Neurotoxin（混沌定身） | ❌ 与毒流不搭，且需要穿刺/混沌命中体系 |
+| **渗透者** | `Maligaro's Workshop`（幽魂穿刺混沌爆 + 5 秒定身 + 20% 混沌易伤）+ `Perfect Crime`（20% 分摊减伤） | ⚠️ **非单键轮椅，但是最稳生存跳板**（Boss 战需穿插 `Ethereal Knives`，详见 **[渗透者毒匕首开荒指南](poe2_1.0.0_infiltrator_poison_leveling_zh.md)**） |
 
-**刺客 = 毒；渗透者 = 穿刺/混沌/陷阱。** 你要玩毒，只能选刺客。
+**纯单键轮椅 = 刺客；稳健控杀生存跳板 = 渗透者。** 你若只认一根手指按到底、零额外按键，选刺客。
 
 ### 升华加点顺序（每次试炼给 2 点，含前置小点）
 
@@ -737,7 +739,7 @@ PoE2 的毒是 **Chaos DoT**，关键特性：
 > 1. **为何前期可能是“坑（Bait）”**：1.0 中毒基础持续从 2 秒翻倍至 **4 秒**，就算有 `Lethal Venom` 加速 30%，单层普通毒仍持续 **~3.08 秒**。期间由于互斥规则无法再上普通毒，Boss 战每 ~3 秒才抽一次 20% 概率转坏死毒；更重要的是 `Viper Strike` 技能原文标注双持为「**两把武器分别命中**」，若引擎按先后结算，主手上毒后副手与 `Virulent Burst` 可能直接被锁死，白亏双持自带的 `+1 最大中毒层数`——**开服拿一试炼后务必第一时间对着木桩/Boss 实测**。
 > 2. **若实测锁死/手感变差，两条即刻止损路线**：
 >    - **刺客内延后点**：一试炼先点 `Reaper's Touch`（对传奇常驻 **15% more** + 刷图无限终结白/蓝怪）或 `Elusive Shade`（受击潜行偏斜保命），等后期有减持续手段后再点 `Lethal Venom`。
->    - **同职业渗透者开荒再洗点**：直接转**渗透者（Infiltrator）**拿 **`Maligaro's Workshop`**（穿刺转混沌范围爆，与毒共享混沌增伤 + 神经毒素 **5 秒冰冻级定身**，完美解决 DoT 出伤慢挨打的痛点）+ **`Perfect Crime`**（受击出 Shade + 20% 硬减伤）稳健通完战役，终局再洗回刺客。
+>    - **同职业渗透者开荒跳板**：改走 **[渗透者毒匕首开荒指南](poe2_1.0.0_infiltrator_poison_leveling_zh.md)**——拿 **`Maligaro's Workshop`**（穿刺转混沌范围爆，与毒共享混沌增伤 + 神经毒素 **5 秒冰冻级定身**，完美解决 DoT 出伤慢挨打的痛点）+ **`Perfect Crime`**（受击出 Shade + 20% 硬减伤）稳健通完战役，终局目标刺客时再跨升华切换（实际入口与金币成本开服待核）。
 > 3. **终局天花板提示**：`Lethal Venom` 的真正质变在终局高造价「**0.01s 瞬逝毒**」黑科技——靠永恒珠宝 `Undying Hate`（征服 Amanamu）洗多 `Fast Rot` + 血脉辅助 `Cadi's Ire` 把普通毒持续压到 **0.01–0.18 秒**，实现每秒高频无限叠 20 秒坏死毒（详见 `02-analysis/poe2_1.0.0_assassin_analysis_zh.md` 第 9.4 节）。
 
 ---
@@ -1012,7 +1014,7 @@ Viper Strike 的冲刺不只是攻击，**也是位移**：
 | Nightmare 解锁阶级（52 级） | poe2db 1.0 暂无独立页面，按同批技能推断 | **低** |
 | 升华树连线与小天赋数值 | 未公开 | **低** |
 
-⚠️ 仍未经 PoB2 实测（本地数据停在 0.5.5，查不到暗影新技能）。冲刺距离、Burst 触发判定等细节需上线后微调。
+⚠️ 仍未经 PoB2 真实数值表实测（本地 `poe2brain` 已同步 1.0.0 数据集，但 PoB2 引擎树仍为 0.5 版并以 1.0 overlay 补齐）。冲刺距离、Burst 触发判定等细节需上线后微调。
 
 > **本文件已于 2026-12-08 复核**，修正项：
 > - `Herald of Plague` 从「Act 2 开头」改为「**26 级**」（原文误标为早期可用）
