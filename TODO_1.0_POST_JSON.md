@@ -18,7 +18,8 @@
 
 ### P0-1：暗影 166 个新天赋节点解析与开荒/终局加点路线
 - [ ] **节点池提取**：从 `passive_tree_1.0.0.json` 中筛选暗影/武僧区新增的 **166 个暗影主题天赋**，重点统计：
-  - 中毒幅度（Poison Magnitude）、中毒速度（Damaging Ailments deal damage faster）与**额外中毒层数上限（+Max Poisons）**节点；
+  - 中毒幅度（Poison Magnitude）、中毒速度（Damaging Ailments deal damage faster）、**减少中毒持续时间**与**额外中毒层数上限（+Max Poisons）**节点；
+  - **终局「0.01s 瞬逝毒」新树珠宝孔核查（参考 Moxsy）**：1.0 移除主干道珠宝孔改为 63 个显著后置孔位，核查新树上永恒珠宝 `Undying Hate`（征服 Amanamu）能否圈出 2~3 个可叠加的 **`Fast Rot`**（每 10 Tribute 提供 2% 幅度 + 1% 减异常持续）并堆高 Tribute，配合血脉辅助 `Cadi's Ire`（每怒气毒快 2%）实现普通毒 0.01–0.18s 瞬逝高频转 20s 坏死毒；
   - 持续伤害（DoT）、混沌伤害与药剂回复/充能（1.0 加强至 ×2~2.5）集群位置；
   - 偏斜值（Deflection Rating）、闪避/ES 复合防御与暴击伤害加成节点位置；
   - **陷阱开荒关键节点核查**：定位暗影起手区的 **`+1 冰冻消耗（+1 Freeze Consumption）`** 节点、陷阱冷却/投掷速度轮盘，以及周边元素曝露效果与诅咒幅度节点（同步回填至 `03-builds/poe2_1.0.0_assassin_trap_leveling_zh.md`）；
@@ -29,7 +30,8 @@
 ### P0-2：PoB2 无头实测与「挤水分」审计（`poe2_pob_*` 工具链）
 - [ ] **实测模型 A（Lv.52 Act 4 结束 · 轮椅开荒盘）**：
   - 配置：双持 49 级 `Kris Knife` / 52 级 `Parrying Dagger` + 升华 `Lethal Venom` + 4/5 孔 `Viper Strike` + `Herald of Plague` + `Withering Presence` / `Ghost Dance`。
-  - 核查项：真实中毒 DPS、单目标最大叠毒层数、单次重击 EHP（`poe2_pob_hc_audit`）以及 `51 敏 / 51 智`（满级 `86 敏 / 86 智`）属性缺口。
+  - 核查项：真实中毒 DPS、单目标最大叠毒层数、单次重击 EHP（`poe2_pob_hc_audit`）以及 `51 敏 / 51 智`（满级 `86 敏 / 86 智`）属性缺口；
+  - **核心机制实测（开服必验 · Moxsy 预警）**：实测 1.0 基础 4 秒毒下，点出 `Lethal Venom` 后是否会因「双持两把武器分别命中」锁死 `Viper Strike` 副手命中与 `Virulent Burst` 的叠毒；横向对比「22 级直点 `Lethal Venom`」「延后点 `Lethal Venom`（一试炼先点 `Reaper's Touch`）」「渗透者 `Maligaro's Workshop` 开荒后期洗回刺客」三条路线的真实 DPS 与手感，并单独建立终局「0.01s 瞬逝毒（`Undying Hate` + `Fast Rot` + `Cadi's Ire`）」PoB2 验算模型。
 - [ ] **实测模型 C（Lv.31–65 刺客冰冻震荡陷阱开荒盘 · `poe2_1.0.0_assassin_trap_leveling_zh.md`）**：
   - **核心机制实测（开服必验）**：`Shroud` 标注 `Requires: Dagger` 而陷阱技能标注 `Requires: Trap`，开服第一时间实测「武器套 II 切匕首按 `Shroud` 进潜行 → 切回武器套 I 丢 4 发 `Concussive Trap` 并按 `Detonate`」是否会因切换武器打断潜行或破坏全员 `Ambush` 判定；
   - **升华技能等级缩放核查**：确认二升华（Act 3）点出 `Marked for Death` 后，赋予的 `Assassin's Mark` 在低角色等级时的实际可用等级与暴击弱点幅度缩放；
