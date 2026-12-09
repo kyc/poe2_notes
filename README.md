@@ -16,10 +16,11 @@ poe2_notes/
 ├── README.md                ← 本索引
 ├── TODO_1.0_POST_JSON.md    ← 1.0 完整 JSON 落地后的后续工作清单（P0–P2）
 ├── 01-patchnotes/  (3)      官方补丁说明（原文 / 全译 / 速览）
-├── 02-analysis/    (4)      职业与升华深度分析 + 传奇物品速览
+├── 02-analysis/    (5)      职业/升华/机制分析 + 传奇物品速览
 ├── 03-builds/     (14)      开荒与构筑指南（暗影四象限决策 / 全职业推荐 / 刺客与渗透者毒流、陷阱开荒、速查卡、终局 / 4 套 1.0 潜力股轮椅构筑）
 ├── 04-reference/   (3)      升华树权威数据 + 术语表
 ├── 05-filters/     (2)      物品过滤器（可直接导入游戏）
+├── 06-day1/        (3)      Xbox 暗影 Day 1 实战总控手册 + 审查报告 + 匕首/陷阱双修开荒过滤器
 └── assets/                  素材
     ├── images/     (6)      官方天赋树图
     ├── ocr/       (13)      OCR 提取文本
@@ -48,6 +49,7 @@ poe2_notes/
 | [poe2_1.0.0_assassin_analysis_zh.md](02-analysis/poe2_1.0.0_assassin_analysis_zh.md) | **刺客（Assassin）独立分析**：Shade 复制体系、Darkness/Eclipse 经济、Killstreak 里程碑 |
 | [poe2_1.0.0_infiltrator_analysis_zh.md](02-analysis/poe2_1.0.0_infiltrator_analysis_zh.md) | **渗透者（Infiltrator）独立分析**：危险物状态机、Spectral Impale、Neurotoxin、Runic Ward 引擎 |
 | [poe2_1.0.0_uniques_watchlist_zh.md](02-analysis/poe2_1.0.0_uniques_watchlist_zh.md) | **1.0 新增/修改传奇物品速览（刺客相关筛选，待验证）**：群魔殿/致命一击/悉妮蔻拉之眼等重做条目、版本分化口径、毒系转向与陷阱专属传奇缺位（追逐点在稀有词缀池） |
+| [poe2_1.0.0_trap_cooldown_charges_zh.md](02-analysis/poe2_1.0.0_trap_cooldown_charges_zh.md) | **陷阱充能机制解析**，306 行：陷阱=双手武器（TrapTool）、13 基底仅 Incense 带充能隐性、CDR 公式换算、+1充能 vs CDR 取舍、Second Wind 辅助 |
 
 ### 刺客升华树（6 条分支）
 
@@ -84,7 +86,7 @@ poe2_notes/
 | 文件 | 说明 |
 |---|---|
 | [poe2_1.0.0_leveling_builds_zh.md](03-builds/poe2_1.0.0_leveling_builds_zh.md) | **全职业开荒推荐**：6 个方案 + 1.0 加强/削弱对照 + 横向评级 |
-| [poe2_1.0.0_shadow_leveling_matrix_zh.md](03-builds/poe2_1.0.0_shadow_leveling_matrix_zh.md) | **暗影开荒四象限决策指南**：横向拆解「刺客 / 渗透者 × 毒匕首 / 陷阱」四条路线、六维评分、开服实测分流决策树与终局洗点衔接（跨升华切换成本待核） |
+| [poe2_1.0.0_shadow_leveling_matrix_zh.md](03-builds/poe2_1.0.0_shadow_leveling_matrix_zh.md) | **暗影开荒四象限决策指南**：横向拆解「刺客 / 渗透者 × 毒匕首 / 陷阱」四条路线、分阶段（前期/成型）多维评分、Lv.1–31 开服实测分流决策树、设备/模式过滤与终局重构成本（跨升华切换成本待核） |
 | [poe2_1.0.0_assassin_leveling_wheelchair_zh.md](03-builds/poe2_1.0.0_assassin_leveling_wheelchair_zh.md) | **刺客开荒轮椅指南**：Viper Strike 3→5 孔演进、Act 1–6 完整路线、双武器套分工与符文/基底避坑 |
 | [poe2_1.0.0_assassin_leveling_cheatsheet_zh.md](03-builds/poe2_1.0.0_assassin_leveling_cheatsheet_zh.md) | **刺客开荒技能与装备速查卡**：1–65 级里程碑总表、Act 1–4 永久奖励勾选表、商店检索正则（Regex）与十大避坑清单 |
 | [poe2_1.0.0_assassin_trap_leveling_zh.md](03-builds/poe2_1.0.0_assassin_trap_leveling_zh.md) | **刺客陷阱开荒指南（冰冻震荡爆发流）**：基于 Fubgun 1.0 框架并按正式 PN 勘误，单把双手陷阱物/元通吃，Act 3 起 `Detonate` 潜行 4 连碎冰秒 Boss，8 点升华零洗点直通终局 `Eclipse`；含第十一节高抗 Boss 三层保底与 12.3 毒匕首第三路线（均待验证） |
@@ -130,6 +132,16 @@ poe2_notes/
 
 ---
 
+## 06 · Day 1 实战手册（Xbox 暗影开荒）
+
+| 文件 | 说明 |
+|---|---|
+| [06-day1/README.md](06-day1/README.md) | **Xbox 暗影 Day 1 实战总控手册**：开服前 T-1h 云同步清单、手柄键位与 0ms 自动切套设置、Lv.1–21 匕首/陷阱双修试玩表、主机端 ≤93 字符商店短正则、Lv.22 试炼三选一拍板与 Act 1–4 奖励勾选 |
+| [poe2_1.0.0_day1_audit_report_zh.md](06-day1/poe2_1.0.0_day1_audit_report_zh.md) | **Day 1 就绪度审查报告（Xbox 专项）**：仓库文件/过滤器/正则/开服必测项审查闭环与时间轴核验清单 |
+| [poe2_1.0.0_xbox_shadow_day1_leveling.filter](06-day1/poe2_1.0.0_xbox_shadow_day1_leveling.filter) | **Xbox 暗影 Day 1 双修开荒物品过滤器**：同步高亮匕首（绿菱形）与双手陷阱武器/`Incense Trap`（青蓝菱形），可上传 PoE 官网云同步至 Xbox（已通过 `poe2_filter_validate` 校验） |
+
+---
+
 ## assets · 素材
 
 | 目录 | 内容 |
@@ -147,11 +159,13 @@ poe2_notes/
 
 | 你想做的事 | 从这里开始 |
 |---|---|
+| Xbox 手柄 Day 1 实战开服 | **[Xbox 暗影 Day 1 总控手册](06-day1/README.md)**（配套 [双修开荒过滤器](06-day1/poe2_1.0.0_xbox_shadow_day1_leveling.filter)） |
 | 了解 1.0 改了什么 | [中文速览](01-patchnotes/poe2_1.0.0_summary_zh.md) → [完整全译](01-patchnotes/poe2_1.0.0_patchnotes_zh.md) |
 | 选个职业开荒 | [全职业开荒推荐](03-builds/poe2_1.0.0_leveling_builds_zh.md) |
 | 找 1.0 潜力股轮椅 Build | [寻路者爆炸调和](03-builds/poe2_1.0.0_pathfinder_concoction_wheelchair_zh.md) / [战争使者图腾](03-builds/poe2_1.0.0_warbringer_totem_wheelchair_zh.md) / [战术家迫击炮](03-builds/poe2_1.0.0_tactician_mortar_gas_wheelchair_zh.md) / [炼狱师新召唤](03-builds/poe2_1.0.0_infernalist_minion_wheelchair_zh.md) |
 | 玩刺客/暗影 | [暗影四象限决策](03-builds/poe2_1.0.0_shadow_leveling_matrix_zh.md) → [暗影总览](02-analysis/poe2_1.0.0_shadow_analysis_zh.md) → [刺客分析](02-analysis/poe2_1.0.0_assassin_analysis_zh.md) → [毒流轮椅开荒](03-builds/poe2_1.0.0_assassin_leveling_wheelchair_zh.md)（[速查卡](03-builds/poe2_1.0.0_assassin_leveling_cheatsheet_zh.md)） / [陷阱竞速开荒](03-builds/poe2_1.0.0_assassin_trap_leveling_zh.md)（[速查卡](03-builds/poe2_1.0.0_assassin_trap_cheatsheet_zh.md)） → [终局转型](03-builds/poe2_1.0.0_assassin_endgame_eclipse_zh.md) → [传奇物品速览](02-analysis/poe2_1.0.0_uniques_watchlist_zh.md) |
 | 玩渗透者 | [暗影四象限决策](03-builds/poe2_1.0.0_shadow_leveling_matrix_zh.md) → [渗透者分析](02-analysis/poe2_1.0.0_infiltrator_analysis_zh.md) → [渗透者陷阱开荒](03-builds/poe2_1.0.0_infiltrator_trap_leveling_zh.md)（[速查卡](03-builds/poe2_1.0.0_infiltrator_trap_cheatsheet_zh.md)） / [渗透者毒匕首开荒](03-builds/poe2_1.0.0_infiltrator_poison_leveling_zh.md) → [渗透者升华树](04-reference/poe2-shadow-1.0-infiltrator-tree-analysis.md) |
+| 查陷阱充能/冷却机制 | [陷阱充能解析](02-analysis/poe2_1.0.0_trap_cooldown_charges_zh.md)（双手武器槽 / 13 基底 / CDR 公式 / +1 充能来源） |
 | 查升华树具体配点 | [刺客树](04-reference/poe2-shadow-1.0-assassin-tree-analysis.md) / [渗透者树](04-reference/poe2-shadow-1.0-infiltrator-tree-analysis.md) |
 | 查术语译名 | [术语表](04-reference/GLOSSARY_zh_terms.md) |
 

@@ -1,0 +1,43 @@
+# PoE2 1.0.0 仓库 Day 1 实战就绪度审查报告（Xbox 暗影方向）
+
+> **审查日期**：2026-12-09
+> **审查基线**：`poe2_notes/` 全库（`README.md`、`02-analysis/`、`03-builds/`、`05-filters/`、`TODO_1.0_POST_JSON.md`）+ `poe2brain` `1.0.0` 规则数据库（`Conquerors of Wraeclast`）。
+> **目标画像**：Xbox 主机手柄玩家、暗影（Shadow）开局、已排除高操作切换负担的 ③ 刺客陷阱，采用「**Lv.1–21 双持匕首 + 双手陷阱双修试玩 → Lv.22 一试炼三选一拍板（④ 渗透者陷阱 / ① 刺客毒匕首 / ② 渗透者毒匕首）**」零沉没成本路线。
+
+---
+
+## 一、全库就绪度审查总览
+
+| 审查维度 | 对应目录 / 文件 | 审查状态 | 发现的问题与缺口 | 本次修复与落盘动作 |
+| :--- | :--- | :--- | :--- | :--- |
+| **1. 决策与分流框架** | `03-builds/poe2_1.0.0_shadow_leveling_matrix_zh.md` | ✅ **已就绪** | 已明确将手柄 / Steam Deck 玩家导向 **① 刺客毒匕首** 或 **④ 渗透者陷阱**，并直接排除 ③ 刺客陷阱；但缺少 Xbox 主机端实操适配（官网云同步过滤器、远程键盘短正则）。 | 在 `06-day1/README.md` 中落地 Xbox 专属操作与键位映射规范。 |
+| **2. 物品过滤器覆盖与 1.0 语法合规** | `05-filters/poe2_1.0.0_assassin_poison_leveling.filter` | ⚠️ **高风险缺口** | ① 现有开荒过滤器仅针对匕首编写，**完全没有 `Class == "Traps"` 高亮规则**；<br>② 继承自 `0.5.5` 模板的 `Class "Shields"`（1.0 已拆分为 `Tower Shields / Crest Shields / Targes`）及已移除的 `Vision Rune` / 4 种 `Omen of Chaotic *` 会导致 **PoE2 1.0 客户端加载报错**。 | 新建双修开荒过滤器 [poe2_1.0.0_xbox_shadow_day1_leveling.filter](poe2_1.0.0_xbox_shadow_day1_leveling.filter)，新增全部 13 种双手陷阱与 `Incense Trap` 高亮，剔除已移除物品并修正盾牌分类，已通过 `poe2_filter_validate`（`valid: true`, `0 errors`, `0 warnings`；`05-filters/` 下两份旧过滤器亦已同步完成 1.0 规则修复并通过校验）。 |
+| **3. 商店检索正则** | `03-builds/*cheatsheet_zh.md` | ⚠️ **主机端偏长** | 现有速查卡的陷阱检索正则长达 130+ 字符，匕首正则长达 118 字符，Xbox 手柄直接输入成本过高。 | 调用 `poe2_regex`（`1.0.0`）压缩出 **4 条 28–93 字符短正则**（跑速鞋 46 字符、匕首 33 字符、生命抗性 28 字符、双手陷阱 93 字符），均通过零漏判校验。 |
+| **4. 战前双修属性与技能对齐** | `03-builds/poe2_1.0.0_assassin_leveling_wheelchair_zh.md`<br>`03-builds/poe2_1.0.0_infiltrator_trap_leveling_zh.md` | ✅ **完全兼容** | 暗影初始属性 `7 力 / 11 敏 / 11 智`，`Viper Strike` 与 `Freezing Trap` / `Concussive Trap` 20 级满级均需 **86 敏 / 86 智**（13 级需 `51 敏 / 51 智`），前 21 级**敏智对半点** 100% 通用，零洗点切换。 | 已写入 Day 1 手册第三节双修执行表。 |
+| **5. 1.0 未知数与开服首测项** | `TODO_1.0_POST_JSON.md` | ⚠️ **开服必测 2 项** | ① **① 刺客毒匕首**：22 级点出 `Lethal Venom` 后，在 1.0 基础毒 4 秒（加速后 ~3.08 秒）规则下是否锁死双持副手 / `Virulent Burst`；<br>② **跨升华切换（刺客 ↔ 渗透者）**：官方 1.0.0 PN 未写明具体入口 NPC 与金币消耗，若从渗透者过渡后再转刺客终局，需在 Act 2–3 确认切换成本。 | 已在 Day 1 手册第五节给出即时止损预案（若 `Lethal Venom` 锁层变慢，当场改点 `Reaper's Touch` 或切渗透者）。 |
+
+---
+
+## 二、Xbox 商店短正则校验明细（`poe2brain` `1.0.0` 实测）
+
+| 用途 | 正则字符串 | 字符数 | 校验结果 |
+| :--- | :--- | :--- | :--- |
+| **跑速鞋** | `"item class: boots" "increased movement speed"` | 46 | `within_client_limit: true`, `false_negatives: 0`, `false_positives: 0` |
+| **物理/攻速匕首** | `"class: daggers" "hysi\|d ph\|peed"` | 33 | `within_client_limit: true`, `false_negatives: 0`（覆盖 `Adds Physical` / `increased Physical` / `Attack Speed`） |
+| **双手陷阱武器** | `"class: traps" "adds physical damage\|adds cold damage\|adds fire damage\|adds lightning damage"` | 93 | `within_client_limit: true`, `false_negatives: 0`, `false_positives: 0` |
+| **生命与抗性防具** | `"to maximum life\|resistance"` | 28 | `within_client_limit: true`, `false_negatives: 0`, `false_positives: 0` |
+
+---
+
+## 三、开服后（Day 1 → Day 2）闭环动作清单
+
+1. **Pre-Launch（`12-11 15:00 CST` 预下载后）**
+   - [ ] 将 [poe2_1.0.0_xbox_shadow_day1_leveling.filter](poe2_1.0.0_xbox_shadow_day1_leveling.filter) 上传至 PoE 官网个人主页并设为绑定同步。
+   - [ ] 若 1.0 完整 JSON 解包放出 20+ 新增匕首/陷阱基底名称，可按需追加至过滤器模块 2 / 模块 2T 高亮列表（当前模块 4 与模块 2T-B 已内置全基底兜底高亮，不更新也不漏掉）。
+2. **Lv.1–21（Act 1 实战验证）**
+   - [ ] 测试海滩 1 级捡刀不装备 → 检查点复活白嫖双 `Glass Shank`。
+   - [ ] 6 级拿到 `Concussive Trap` 后，对比 Xbox 手柄下「双持 `Viper Strike` 自动冲刺」与「`Freezing Trap` + `Concussive Trap` 丢雷碎冰」的真实操作舒适度。
+3. **Lv.22（Act 2 第一次塞克玛试炼）**
+   - [ ] 选 **④ 渗透者陷阱**：点 `周密计划（Expert Planning）`，验证震荡陷阱直接变为 4 次充能并卸下 `第二口气（Second Wind）`。
+   - [ ] 选 **① 刺客毒匕首**：点 `剧毒（Lethal Venom）` 后立刻对稀有怪打一轮双持 `Viper Strike`，观察状态栏中毒层数是否被锁死为 1 层；若输出节奏明显变慢，立即改点 `收割者之触（Reaper's Touch）`。
+   - [ ] 顺路确认试炼/城镇内**跨升华切换**的实际条件与金币费用，回填至 `03-builds/poe2_1.0.0_shadow_leveling_matrix_zh.md`。
