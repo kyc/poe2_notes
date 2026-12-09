@@ -1,0 +1,68 @@
+site_name: PoE2 1.0 Notes
+site_url: https://kyc.github.io/poe2_notes/
+repo_url: https://github.com/kyc/poe2_notes
+repo_name: kyc/poe2_notes
+
+docs_dir: docs
+site_dir: site
+
+exclude_docs: |
+  .git/
+  .github/
+  .stfolder/
+  .stignore
+  _site/
+  site/
+  mkdocs.yml
+  ACTIVE_SESSIONS.md
+  assets/ocr/
+  assets/raw/
+  assets/skills/
+  assets/archive/
+  *.sync-conflict-*
+
+theme:
+  name: material
+  language: zh
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: 切换暗色模式
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: 切换亮色模式
+  features:
+    - navigation.top
+    - navigation.tracking
+    - navigation.indexes
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+plugins:
+  - search:
+      lang:
+        - zh
+        - en
+
+markdown_extensions:
+  - tables
+  - admonition
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.mark
