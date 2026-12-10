@@ -19,9 +19,10 @@
 ### P0-1：暗影 166 个新天赋节点解析与开荒/终局加点路线
 - [ ] **节点池提取**：从 `passive_tree_1.0.0.json` 中筛选暗影/武僧区新增的 **166 个暗影主题天赋**，重点统计：
   - 中毒幅度（Poison Magnitude）、中毒速度（Damaging Ailments deal damage faster）、**减少中毒持续时间**与**额外中毒层数上限（+Max Poisons）**节点；
-  - **终局「0.01s 瞬逝毒」新树珠宝孔核查（参考 Moxsy）**：1.0 移除主干道珠宝孔改为 63 个显著后置孔位，核查新树上永恒珠宝 `Undying Hate`（征服 Amanamu）能否圈出 2~3 个可叠加的 **`Fast Rot`**（每 10 Tribute 提供 2% 幅度 + 1% 减异常持续）并堆高 Tribute，配合血脉辅助 `Cadi's Ire`（每怒气毒快 2%）实现普通毒 0.01–0.18s 瞬逝高频转 20s 坏死毒；
+  - **终局「0.01s 瞬逝毒」新树珠宝孔与镶嵌物核查（参考 Moxsy / Lolcohol）**：1.0 移除主干道珠宝孔改为 63 个显著后置孔位，核查新树上永恒珠宝 `Undying Hate`（征服 Amanamu）能否圈出 2~3 个可叠加的 **`Fast Rot`**（每 10 Tribute 提供 2% 幅度 + 1% 减异常持续）并堆高 Tribute，配合血脉辅助 `Cadi's Ire`（每怒气毒快 2%）与手套镶嵌物 **`Catla's Gloom`**（`14–20%` 伤害型异常造成伤害加快）实现普通毒 0.01–0.18s 瞬逝高频转 20s 坏死毒（同步对比 `Viper Strike` 与 `Blade Vortex` 500% more 毒幅度触发器）；
   - 持续伤害（DoT）、混沌伤害与药剂回复/充能（1.0 加强至 ×2~2.5）集群位置；
   - 偏斜值（Deflection Rating）、闪避/ES 复合防御与暴击伤害加成节点位置；
+  - **开荒早期增伤节点与新技能核查（参考 Lazy Exile）**：定位暗影起手区的 **`Weak Points`** 集群（抽取穿刺 `+20%` 增伤 + 伤害型异常状态 `+20%` 增伤，合计 `40%` 增伤），并核查 `Nightmare`（15 秒恶魔分身复制技能）的具体数值与适用场景；
   - **陷阱开荒关键节点核查**：定位暗影起手区的 **`+1 冰冻消耗（+1 Freeze Consumption）`** 节点、陷阱冷却/投掷速度轮盘，以及周边元素曝露效果与诅咒幅度节点（同步回填至 `03-builds/poe2_1.0.0_assassin_trap_leveling_zh.md`）；
   - **关键未知数核查**：检索全树与暗影专精中是否存在 **`+Maximum Darkness`（最大黑暗上限）** 词缀（直接决定 `Eclipse` 窗口长度与 `Dark Fortune` 爆发上限，补齐 `02-analysis/poe2_1.0.0_assassin_analysis_zh.md` 第 506 行缺口）。
 - [ ] **新增路线文档**：新建 `03-builds/poe2_1.0.0_assassin_passive_tree_zh.md`，给出 **1–65 级开荒加点优先级（含敏/智属性分配节点）** 与 **75+ 级终局洗点最短路径**。
@@ -43,6 +44,7 @@
     - 去掉虚高配置后的真实暴击率与基础约 **8.3 秒** `Eclipse` 窗口峰值 DPS（同步评估 `100 Glory` 启动周期与窗口外常态 DPS 基线）；
     - **`Cloak of Darkness` 联动判定**：开服/PoB2 实测 `Eclipse` 的「视为消耗满额 Darkness（`count as expending`）」是否真正触发 `Cloak of Darkness` 的「实际消耗转化守护（`Darkness that you consume`）」，核算守护盾真实覆盖率；
     - **路线 I 混合毒爆乘区审计**：对比去掉 `Escalating Poison` / `Despair` / 枯萎后，`Lethal Venom` + `Swift Affliction II` + `Deadly Poison II`（降击中伤害）与 `Supercritical` 暴击直伤之间的收益权衡；
+    - **新暗金与匕首基底上限核查（参考 Lazy Exile）**：核实 49 级 **`Kris Knife`** 基底是否自带 **`+1 Shade`** 词缀（双持是否可叠加至 `+2 Shade`），并锁定官方预览**破潜幸运暴击头盔（赋予技能 `Curtain Call`）**的装备本体名称与完整词缀，评估其替换稀有头盔的收益；
     - **终局连招蓝耗压力**：核算 `Shroud`（20 级 81 Mana）+ `Eclipse`（57 Mana / 0.75s 施法）+ 高攻速连招下，单靠副手 `Mind Rune` 物理吸蓝在转阶段/无法吸取词缀下的续航缺口。
 
 ### P0-3：1.0 新增 20+ 匕首基底与新辅助宝石数据补全

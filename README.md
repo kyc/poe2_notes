@@ -21,7 +21,7 @@ poe2_notes/
 ├── 04-reference/   (3)      升华树权威数据 + 术语表
 ├── 05-filters/     (2)      物品过滤器（可直接导入游戏）
 ├── 06-day1/        (3)      Xbox 暗影 Day 1 实战总控手册 + 审查报告 + 匕首/陷阱双修开荒过滤器
-├── 07-tracked-builds/ (6)   外部玩家 BD 追踪与蒸馏缓冲池（隔离存放、定期提纯回流）
+├── 07-tracked-builds/ (9)   外部玩家 BD 追踪与蒸馏缓冲池（隔离存放、定期提纯回流）
 └── assets/                  素材
     ├── images/     (6)      官方天赋树图
     ├── ocr/       (13)      OCR 提取文本
@@ -153,6 +153,9 @@ poe2_notes/
 | [poe2_1.0.0_jungroan_cluster_trap_zh.md](07-tracked-builds/poe2_1.0.0_jungroan_cluster_trap_zh.md) | **Jungroan（正荣）集束陷阱核爆追踪**：记录 12-09 推演的 20 级 `Cluster Trap` 单发 `15,069%` 三重穿刺引爆算式（契合渗透者 `Spectral Impale`），等待次日完整攻略 |
 | [poe2_1.0.0_moxsy_instant_poison_zh.md](07-tracked-builds/poe2_1.0.0_moxsy_instant_poison_zh.md) | **Moxsy 0.01s 瞬逝毒与四升华横评追踪**：记录 12-09 长视频中的 `Undying Hate` + `Cadi's Ire` 瞬逝毒机制、刺客/渗透者/夏乌拉横评与渗透者开荒转刺客策略 |
 | [poe2_1.0.0_moxsy_chayula_deathsplosion_zh.md](07-tracked-builds/poe2_1.0.0_moxsy_chayula_deathsplosion_zh.md) | **Moxsy 夏乌拉侍僧凋零引爆追踪**：记录 12-09 开荒指南中的 `Herald of Chayula` + `Blade Vortex` 250 击中混沌核爆、混沌感冰连爆与 `Pestilent Volley` 叠毒思路 |
+| [poe2_1.0.0_lolcohol_poison_blade_vortex_zh.md](07-tracked-builds/poe2_1.0.0_lolcohol_poison_blade_vortex_zh.md) | **Lolcohol 刺客剧毒飞刃风暴追踪**：记录 12-09 构筑概念中的 `Lethal Venom` 短毒转坏死毒、`Catla's Gloom` 手套镶嵌物与 52 级 `Blade Vortex` 抽刺核爆思路 |
+| [poe2_1.0.0_darthmicrotransaction_assassin_viper_strike_zh.md](07-tracked-builds/poe2_1.0.0_darthmicrotransaction_assassin_viper_strike_zh.md) | **DarthMicrotransaction 刺客全升华与毒蛇打击首发追踪**：记录 12-09 视频中的刺客 6 分支拆解、`Viper Strike + Lethal Venom` 减毒持续首发计划及与渗透者强度对比 |
+| [poe2_1.0.0_lazyexile_shades_eclipse_assassin_zh.md](07-tracked-builds/poe2_1.0.0_lazyexile_shades_eclipse_assassin_zh.md) | **Lazy Exile 双持匕首永续 Eclipse 刺客追踪**：记录 12-10 完整指南中的零陷阱双匕首直通 `Perma-Eclipse`、`Weak Points` 40% 增伤节点、Lv.5/Lv.16 做装与 `Curtain Call` 头盔联动 |
 
 ---
 
