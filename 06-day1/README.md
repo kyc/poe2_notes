@@ -70,6 +70,7 @@
 1. **1 级海滩双持技巧**：捡到第一把 `Glass Shank` 后**先不要装备**，暂停点击「在检查点复活」，原地再领一把直接双持（+50% 总伤、+1 中毒层数上限）。
 2. **宝石拿取**：优先拿 Tier 1 **`Viper Strike（毒蛇打击）`**、**`Shroud（裹尸布）`**、**`Freezing Trap（冰霜陷阱）`**、**`Ethereal Knives（虚空之刃）`**，以及 Tier 1 辅助宝石。
 3. **打法**：1–5 级先用双持 `Viper Strike` 冲刺推图，遇危险按 `Shroud` 瞬发位移打断后摇；商店顺手买一把最高白字的双手陷阱武器（Lv.2 `Clay Trap`）放背包备用。
+4. **Lv.5 传奇彩蛋掉落提醒（`Nightwalker / 夜行者`，基底 `Frayed Shoes`）**：1.0 新暗金鞋，**5 级即可穿戴**（自带 `10% 移速` + 潜行时额外 `10% 移速`、闪避/护盾与 **`+2 Shade（暗影分身）上限`**），**26 级**解锁赋予技能 `Level 8 Shadowstep`（0 耗蓝，将翻滚替换为 4.3 米瞬移并在原地留 1 个 Shade，潜行下 +53% CDR）。同目录过滤器已将其加入 **S+ 顶级红星光柱高亮**（普通 `Frayed Shoes` 亦标为机会石白底）；开荒期一旦掉落或淘到，无论当时试玩哪套武器都先直接穿上。
 
 ### 阶段 2：Lv.6–21（双武器手感对照与最优 3 孔连线）
 
@@ -119,6 +120,8 @@
 | **丢雷碎冰更舒服、不想贴身躲技能**<br>（Xbox 综合首选） | **④ 渗透者 × 陷阱** | **`周密计划（Expert Planning）`**<br>（全非瞬发 +1 充能 + 30% CDR，震荡原生 4 发省下 `第二口气` 孔位） | 31 级装 `Detonate` 一键 4 连碎冰 → 二试炼 `飞镖陷阱` → 三试炼 `伊泽洛原型` 图腾每 ~1.54s 自动重装连爆，单摇杆绕圈走位即可 | [渗透者陷阱指南](../03-builds/poe2_1.0.0_infiltrator_trap_leveling_zh.md)<br>[一页速查卡](../03-builds/poe2_1.0.0_infiltrator_trap_cheatsheet_zh.md) |
 | **匕首冲刺砍毒很爽，想要极限单键省事** | **① 刺客 × 毒匕首** | **`剧毒（Lethal Venom）`**<br>（⚠️ 点完立刻实测双持叠毒层数；若因 4s→3.08s 锁毒变慢，原地改点 **`收割者之触`**） | 26 级开 `Herald of Plague` 全毒传染清屏 → 31 级补 `Despair` → 36 级双光环平推至终局 `Eclipse` 或瞬逝毒 | [刺客毒流指南](../03-builds/poe2_1.0.0_assassin_leveling_wheelchair_zh.md)<br>[一页速查卡](../03-builds/poe2_1.0.0_assassin_leveling_cheatsheet_zh.md) |
 | **喜欢匕首近战，但觉得偏脆需要硬控保命** | **② 渗透者 × 毒匕首** | **`Target: Maligaro's Workshop`**<br>（零负面词缀，幽魂穿刺混沌范围爆） | Boss 战 `Shroud` 进潜行 → 1–2 发 `Ethereal Knives`（不破潜）→ `Viper Strike` 抽取触发 **5 秒定身 + 20% 混沌易伤**，三试炼拿 20% 伤害分摊 | [渗透者毒匕首指南](../03-builds/poe2_1.0.0_infiltrator_poison_leveling_zh.md) |
+
+> **天胡变轨提示**：若 Lv.5–21 期间提前入手 **5 级传奇鞋 `Nightwalker（夜行者）`**，建议直接锁定 **① 刺客（毒匕首）**——`+2 Shade 上限` 可将终局 `Eclipse` 暗影复制从 3 分身（250%）拉高至 **5 分身（350%）**，且 `Shadowstep` 翻滚自动留分身大幅简化铺场。
 
 ---
 

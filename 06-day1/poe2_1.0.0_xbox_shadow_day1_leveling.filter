@@ -248,7 +248,7 @@ Show # $type->uniques $tier->vaal_or_twice_corrupted
 
 Show # $type->uniques $tier->s_plus
 	Rarity Unique
-	BaseType == "Aberrant Sledge" "Armoured Cap" "Chain Tiara" "Crucible Tower Shield" "Gargantuan Mana Flask" "Garment" "Glacial Fortress" "Glass Shank" "Golden Charm" "Grand Manchettes" "Grand Regalia" "Grand Spear" "Heartwood Shortbow" "Incense Relic" "Ornate Gauntlets" "Primed Quiver" "Ring" "Ruby" "Runic Fork" "Sacred Focus" "Sapphire" "Shortsword" "Shrine Sceptre" "Silver Charm" "Time-Lost Diamond" "Unset Ring" "Vase Relic"
+	BaseType == "Aberrant Sledge" "Armoured Cap" "Chain Tiara" "Crucible Tower Shield" "Frayed Shoes" "Gargantuan Mana Flask" "Garment" "Glacial Fortress" "Glass Shank" "Golden Charm" "Grand Manchettes" "Grand Regalia" "Grand Spear" "Heartwood Shortbow" "Incense Relic" "Ornate Gauntlets" "Primed Quiver" "Ring" "Ruby" "Runic Fork" "Sacred Focus" "Sapphire" "Shortsword" "Shrine Sceptre" "Silver Charm" "Time-Lost Diamond" "Unset Ring" "Vase Relic"
 	SetFontSize 45
 	SetTextColor 25 8 31 255
 	SetBorderColor 255 46 99 255
@@ -368,7 +368,7 @@ Show # $type->jewels_relics $tier->endgame
 # Orb of Chance Jackpot White Bases
 Show # $type->chancing $tier->chance_bases
 	Rarity Normal
-	BaseType == "Emerald Ring" "Gold Ring" "Heavy Belt" "Sapphire Ring" "Solar Amulet" "Stellar Amulet"
+	BaseType == "Emerald Ring" "Frayed Shoes" "Gold Ring" "Heavy Belt" "Sapphire Ring" "Solar Amulet" "Stellar Amulet"
 	SetFontSize 38
 	SetTextColor 110 231 183 255
 	SetBorderColor 16 185 129 255

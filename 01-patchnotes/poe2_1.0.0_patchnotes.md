@@ -3,8 +3,9 @@
 - 原文: https://pathofexile2.com/news/683
 - 作者: Stacey_GGG#0000
 - 发布时间: 2026-12-08 01:14 UTC / 2026-12-08 10:14 JST
+- 增量更新: 2026-12-10 (NZT) · https://pathofexile2.com/community/post/683#updated-patch-notes
 - 标签: Patch Notes
-- 说明: 英文原文完整抓取（GGG 官方内部 API JSON 转 Markdown），未做删改
+- 说明: 英文原文完整抓取（GGG 官方内部 API JSON 转 Markdown），已同步官方 10/12/26 (NZT) 增量更新并在文末附更新记录
 
 ---
 
@@ -145,6 +146,7 @@ Making unique items better has been a significant focus of 1.0. Not only did we 
 - New Unique item: Abyssus.
 - New Unique item: Aegis Aurora.
 - New Unique item: Agnar.
+- (NEW — 10/12/26 NZT) New Unique item: Ako's Answer.
 - New Unique item: Ancestral Commander.
 - New Unique item: Ashcaller.
 - New Unique item: Belmund's Bandolier.
@@ -171,7 +173,7 @@ Making unique items better has been a significant focus of 1.0. Not only did we 
 - New Unique item: Hand of Weeping Black.
 - New Unique item: Hiltless.
 - New Unique item: Hinekora's Will.
-- New Unique item: Iter Exilium.
+- New Unique item: Echo of Kalandra. (previously Iter Exilium — updated 10/12/26 NZT)
 - New Unique item: Kaom's Roots.
 - New Unique item: Keepers' Oblation.
 - New Unique item: Makoto.
@@ -1134,8 +1136,9 @@ We will be continuing to redesign and rebalance underperforming existing uniques
 - Essence Drain: Damage over time deals 16.5-454.8 Chaos Damage per second from levels 3-20 (previously 19.3-443.5). This continues to scale stronger with higher levels, for example at level 30 it now deals 2368.1 Chaos Damage per second (previously 1955.8).
 - New Skill: Soul Extraction. Tear the souls of enemies in front of you, dealing Chaos Damage. Removes Decay on the enemy to do massively increased Damage.
 - New Skill: Soul Rend, available on a new base item Rending Staff. This skill removes Decay on targets to deal massively increased damage similarly to Soul Extraction.
+- (NEW — 10/12/26 NZT) Acidic Concoction: No longer Consumes poison to create an acidic burst. Instead, hitting a poisoned enemy transforms all poison on it into necrotic poison and refreshes its duration.
 - Bind Spectre: The Spirit required to summon spectres has been reduced by up to 35% for monsters with lower life and damage, scaling to no change for monsters with very high life and damage.
-- Bone Offering: The Explosion now correctly scales with Area modifiers.
+- Bone Offering: The Explosion now inflicts 3 Impales and correctly scales with Area modifiers. (updated 10/12/26 NZT)
 - Bone Offering: Shielded Minions absorb the first Hit dealing over 5% of their Maximum Life (previously 25%), with the goal of making it much easier to trigger the effect. Shielded Minions also now take 30% less Damage for 1 second after the shield is lost.
 - Contagion: Now spreads each Poison affecting the killed target to one enemy in range, rather than spreading each of them to all enemies. The poisons will each be spread to a different enemy if possible. Now has Inflicts 1-47 Decay per second at Gem levels 1 to 20.
 - Enfeeble: Now has a Duration of 8-9 seconds at Gem levels 3-20 (previously 6.2-7.4).
@@ -2037,6 +2040,7 @@ We will be continuing to redesign and rebalance underperforming existing uniques
 - Fixed a bug where the Currency Exchange rate text could become misaligned when the rate was a decimal number or a large integer.
 - Fixed a bug where the "Output Dialogue To Chat" setting wasn't being respected.
 - Fixed a bug where the 2D icons above maps on the Endgame World Map did not darken when performing a search if they did not match the criteria.
+- (NEW — 10/12/26 NZT) Fixed a bug where Revealed Weaknesses from effects such as the Amazon's Predatory Instinct Ascendancy Passive Skill could sometimes fail to properly display on monsters with many appendages.
 
 #### Bug Fixes — Microtransactions
 
@@ -2068,3 +2072,16 @@ We will be continuing to redesign and rebalance underperforming existing uniques
 - Fixed a bug where dropped items could replay their drop sounds if you walked away and came back.
 
 We really hope you enjoy the Full Release of Path of Exile 2. Thank you for your continued support!
+
+---
+
+### Updated Patch Notes
+
+#### Updates for 10/12/26 (NZT)
+
+- (NEW) **Unique Items:** New Unique item: Ako's Answer.
+- **Unique Items:** New Unique item: Echo of Kalandra. (previously Iter Exilium)
+- (NEW) **Occult Skill Changes:** Acidic Concoction: No longer Consumes poison to create an acidic burst. Instead, hitting a poisoned enemy transforms all poison on it into necrotic poison and refreshes its duration.
+- **Occult Skill Changes:** Bone Offering: The Explosion now inflicts 3 Impales and correctly scales with Area modifiers.
+- **Occult Skill Changes:** Added Raging Spirits to the new Undead minion type list (Minion Skills in the Undead monster category: Raise Zombie, Raging Spirits, Soul Crystal, Summon Skeleton Arsonist, Summon Skeleton Brute, Summon Skeleton Cleric, etc.).
+- (NEW) **Bug Fixes — User Interface:** Fixed a bug where Revealed Weaknesses from effects such as the Amazon's Predatory Instinct Ascendancy Passive Skill could sometimes fail to properly display on monsters with many appendages.

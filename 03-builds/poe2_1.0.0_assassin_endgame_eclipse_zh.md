@@ -1,6 +1,6 @@
 # 刺客（Assassin）1.0 终局转型指南：Viper Strike 开荒 → `Eclipse + 3 Shade` 爆发流
 
-> **文档定位**：本指南承接 [刺客开荒轮椅指南](poe2_1.0.0_assassin_leveling_wheelchair_zh.md) 与 [开荒速查卡](poe2_1.0.0_assassin_leveling_cheatsheet_zh.md)，详解通关 Act 6 进入异界图鉴（Endgame）后，如何从「非暴击持续毒伤（DoT）」平滑转型为「**高暴击 + 满额 Darkness 伏击 + 3 暗影分身（Shade）同频复制**」的高上限爆发体系。
+> **文档定位**：本指南承接 [刺客开荒轮椅指南](poe2_1.0.0_assassin_leveling_wheelchair_zh.md) 与 [开荒速查卡](poe2_1.0.0_assassin_leveling_cheatsheet_zh.md)，详解通关 Act 6 进入异界图鉴（Endgame）后，如何从「非暴击持续毒伤（DoT）」平滑转型为「**高暴击 + 满额 Darkness 伏击 + 3–5 暗影分身（Shade）同频复制**」的高上限爆发体系（装备 1.0 新传奇鞋 **`Nightwalker（夜行者）`** 可从 3 分身扩至 **5 分身**）。
 >
 > **理论依据与置信度**：
 > - 机制与乘区拆解见 [刺客深度分析](../02-analysis/poe2_1.0.0_assassin_analysis_zh.md) 与 [刺客升华树](../04-reference/poe2-shadow-1.0-assassin-tree-analysis.md)
@@ -55,7 +55,8 @@
 | **主 / 副手匕首** | 纯物理 / 毒幅度匕首（无暴击词缀） | 双持 **`Cinquedea`**（65 级最高物理底子 `21–62`）或 **`Kris Knife`**（49 级 `1.65 APS` 高速底子） | • **前缀**：`物理伤害 %` + `点伤物理`（+ `点伤混沌`）。• **后缀（核心）**：**本地暴击率 `+(4.41–5)%`**（将匕首 15% 基础暴击率拉升至 `19.4%–20%`）+ `暴击伤害加成` + `攻击速度` / `+近战技能等级`。• **镶嵌**：主手插 `Iron Rune`（14–20% 武器物理伤）或 1.0 重做的 `Celestial Alloy`（5–8% 武器暴击率）；副手可留 1 颗 `Mind Rune`（5–8% 物理吸蓝）或 `Body Rune`（5–8% 物理吸血）。 |
 | **手套** | 生命 + 攻速 + 抗性 | 高闪避或闪避/ES 复合底子（`Dex` / `Dex+Int`） | **1.0 核心红利**：手套不再出暴伤，**后缀必须洗出「暴击率（Critical Hit Chance）」** + `攻击速度` + 抗性；前缀找 `最大生命` + `攻击点伤物理`。 |
 | **胸甲 / 护符**；*(精神池决定上限)* | 纯生命 / 抗性装（仅靠剧情 60 精神） | **`Solar Amulet`**（自带精神基底）+ 高闪避/ES 胸甲 | 尽量在护符与胸甲凑出 **+30 至 +60 精神（Spirit）**，将总精神池推至 **90–120 点**，解锁双 60 精神完全体光环。 |
-| **头盔 / 鞋子 / 腰带** | 常规开荒抗性装 | 高闪避/ES 底子；鞋子 **25%–35% 移动速度** | 保证三系元素抗性 75% 满抗 + 混沌抗性正向；**6 个护符（Charm）槽保持全满**（解冻、止血、解毒、灭火、接地、防眩晕）。 |
+| **鞋子** | 常规开荒移速鞋 | **进攻毕业首选：`Nightwalker（夜行者）`**（5 级新传奇鞋，基底 `Frayed Shoes`）<br>*（抗性不足时过渡：高闪避/ES 稀有鞋 `25%–35% 移速 + 生命 + 抗性`）* | • **核心上限突破**：提供 **`+2 to Shade Limit`**（分身上限 3 → **5 个**，伏击复制倍率从 `250%` 跃升至 **`350%`**，等效独立 `+40% more` 总伤）+ `10% 移速`（潜行 `20%`）+ 26 级解锁 `Level 8 Shadowstep`（0 耗蓝，翻滚替换为 `4.3m` 瞬移并在原位留 1 个 Shade，潜行 CD `~3.40s`）。• **配装代价**：鞋位无生命与元素/混沌抗性，需在头/胸/手/戒指拉满 75% 三系抗性。 |
+| **头盔 / 腰带** | 常规开荒抗性装 | 高闪避/ES 头盔 + 高生命/双抗腰带 | 补齐 75% 三系元素抗性 + 混沌抗性正向；**6 个护符（Charm）槽保持全满**（解冻、止血、解毒、灭火、接地、防眩晕）。 |
 | **珠宝** | 毒幅度 / 持续伤害珠宝 | 稀有普通珠宝（避开半径类珠宝，1.0 范围已削弱 30%） | 1.0 珠宝已删除暴击率词缀，全孔锁定 **`最大生命 + 暴击伤害加成 + 攻击速度 / 技能速度`**。 |
 
 ### 3.2 终局转型仓库 / 市集检索正则（已通过 `poe2brain` 校验）
@@ -94,7 +95,7 @@
 | **主力输出**；*(路线 II · 纯直伤)* | **`Shadow Assault`**（5 阶） | `Close Combat II` + `Rapid Attacks II` + `Supercritical` + `Concentrated Area`（范围集中）+ `Execute III`（处决 III） | 非潜行时三连击第三击造 Shade 并**将场上所有其他 Shade 全部传送到 Boss 位置重复冲刺（177% 伤害）**；潜行 / `Eclipse` 期间直接使用则跳过前两击，**直接瞬移打出终结打击**。 |
 | **黑暗制造器** | **`Blade of Night`**（3 阶） | `Rapid Attacks I/II` + `Pin`（1.0 改名，叠加定身累积）+ `Prolonged Duration II`（延长 `Engulf` 持续） | 命中施加 `Engulfed in Darkness`（被定身或死亡时爆炸掉落 **+5 Darkness 黑暗残响**并叠加 `Shadowcloak`），同时作为下一步抽取高血量 Shade 的前置。 |
 | **高血量 Shade 制造** | **`Shadow Extraction`**（7 阶） | `Close Combat I` + `Supercritical` + `Rapid Attacks I` | 命中被 `Engulfed in Darkness` 的敌人时消耗减益，生成一个 **64% 角色最大生命的高血量 Shade** 并背刺（177% 伤害），Boss 战不易被范围技能瞬间清掉。 |
-| **位移与一键聚怪** | **`Shroud`**（1 阶） | `Cooldown Recovery I/II`（冷却回复）+ `Blind`（致盲） | 7 秒瞬发位移打断攻击后摇，在起点留下 Shade 并进潜行；随后打一发 `Shadow Assault` 第三击即可将所有散落 Shade 一键拉到 Boss 脸上。 |
+| **位移与一键聚怪** | **`Shroud`**（1 阶）+ **`Shadowstep`**（8 级，传奇鞋 `Nightwalker` 赋予） | `Shroud` 连 `Cooldown Recovery I/II` + `Blind`；`Shadowstep` 0 耗蓝替换翻滚（无需额外孔位） | `Shroud` 7 秒瞬发位移打断后摇并在起点留 Shade 进潜行；配合 `Nightwalker` 的 `Shadowstep`（翻滚即 `4.3m` 瞬移并原位留 1 个 Shade，潜行 CD `~3.40s`）快速铺满 5 个 Shade，再打一发 `Shadow Assault` 第三击一键全部拉到 Boss 脸上。 |
 | **暴击弱点触发器** | **`Assassin's Mark`**（升华 Lv.18）；+ 副手 **`Freezing Trap`**（1 阶） | 印记连 `Prolonged Duration I/II` + `Cooldown Recovery I`；副手陷阱连 `Magnified Area I` | 利用 1.0「冻结 / 钉刺可多次消耗（稀有 2 次 / 传奇 3 次）」机制，用带 `Pin` 的 `Blade of Night` 或副手 `Freezing Trap`（250% more 冰冻累积）快速定身 Boss，反复引爆印记拿满 **10 层暴击弱点（+14.2% 总暴击率）**。 |
 | **终极爆发开关** | **`Eclipse`**（13 阶） | `Cooldown Recovery I/II`（如适用） | 需 **100 Glory**（通过获取 Darkness 积累）。开启后前 4 秒不扣黑暗，第 5 秒起按 `6/s` 且每秒递增 40% 加速流失（默认 50 Darkness 不计回复约 **8.3 秒**耗尽，叠加 `Dark Fortune` / `Grim Bargain` 暴击回黑暗后更长），期间提供「全攻击视为满额 Darkness 伏击 + Shade 持续时间暂停」爆发窗口。 |
 
@@ -107,12 +108,12 @@
   ├─ 对 Boss 挂 Assassin's Mark
   ├─ 打 Blade of Night 挂 Engulfed in Darkness + 触发定身（拿满 10 层暴击弱点 ≈ +14.2% 总暴击）
   ├─ 接 Shadow Extraction 消耗减益，生成 64% 最大生命的高血量 Shade
-  ├─ 释放 Shroud 位移造第 2 个 Shade → 打一发 Shadow Assault 第三击（造第 3 个 Shade 并把场上所有 Shade 一键吸到 Boss 脸上）
+  ├─ 释放 Shroud 位移 + Shadowstep（Nightwalker 翻滚留分身）快速铺满 3–5 个 Shade → 打一发 Shadow Assault 第三击把场上所有 Shade 一键吸到 Boss 脸上
   └─ 靠暴击（Grim Bargain +5）与黑暗残响（+5）攒满 50 Darkness 与 100 Glory
 
 [阶段 2 · 开启 Eclipse（前 4 秒免扣 + 第 5 秒起加速流失，基础约 8.3 秒）]
-  ├─ 按下 Eclipse → 场上 3 个 Shade 持续时间冻结，每次近战攻击全部视为满额 Darkness 伏击
-  ├─ 单次挥刀乘区 = 2.5x（3 Shade 复制）× 2.1x（50 Darkness 含 Grim Bargain）= 5.25 倍理论爆发乘区
+  ├─ 按下 Eclipse → 场上 3–5 个 Shade 持续时间冻结，每次近战攻击全部视为满额 Darkness 伏击
+  ├─ 单次挥刀理论乘区 = 默认 3 Shade 2.5x × 2.1x = 5.25 倍；装备 Nightwalker（5 Shade）3.5x × 2.1x = 7.35 倍
   └─ 若已开 Cloak of Darkness（120 Spirit）且实测「视为消耗」可触发转化，每刀同步刷新 550 点全伤守护（Guard）护盾
 
 [阶段 3 · 窗口收尾]
@@ -136,6 +137,7 @@
 | 数据项 | 来源 | 置信度 |
 | :--- | :--- | :--- |
 | `Eclipse` / `Grim Bargain` / `Cloak of Darkness` / `Shadow Assault` / `Shadow Extraction` 技能数值 | poe2db 1.0.0 抓取数据（`assets/skills/`） | **高** |
+| 新传奇鞋 `Nightwalker（夜行者）` 及赋予技能 `Level 8 Shadowstep` 数值 | 官方 1.0 倒计时预览图（2026-12-10） | **高（已核实）** |
 | 升华分支结构与 `Dark Fortune` / `Marked for Death` / `Elusive Shade` 数值 | 官方 1.0 升华树原图 + 人工校对 | **高** |
 | 1.0 暴击词缀改版（武器本地暴击、手套暴击、珠宝删暴击）与冻结/钉刺多次消耗 | 1.0.0 官方 Patch Notes（news/683） | **高** |
 | 各升华前小点具体数值、Soul Contracts 机制及暗影 166 新天赋节点 | 官方尚未公布，未纳入强制依赖 | **待确认** |

@@ -21,6 +21,7 @@ poe2_notes/
 ├── 04-reference/   (3)      升华树权威数据 + 术语表
 ├── 05-filters/     (2)      物品过滤器（可直接导入游戏）
 ├── 06-day1/        (3)      Xbox 暗影 Day 1 实战总控手册 + 审查报告 + 匕首/陷阱双修开荒过滤器
+├── 07-tracked-builds/ (6)   外部玩家 BD 追踪与蒸馏缓冲池（隔离存放、定期提纯回流）
 └── assets/                  素材
     ├── images/     (6)      官方天赋树图
     ├── ocr/       (13)      OCR 提取文本
@@ -142,6 +143,19 @@ poe2_notes/
 
 ---
 
+## 07 · 外部参考 BD 追踪池
+
+| 文件 | 说明 |
+|---|---|
+| [07-tracked-builds/README.md](07-tracked-builds/README.md) | **外部 BD 追踪看板与蒸馏规范**：隔离存放社区玩家构筑快照、变更日志与待蒸馏清单，经 1.0 核验或实机验证后再提纯回流至主体构筑 |
+| [poe2_1.0.0_guythatdies_shadow_daggers_zh.md](07-tracked-builds/poe2_1.0.0_guythatdies_shadow_daggers_zh.md) | **GuyThatDies（Mobalytics）刺客匕首开荒追踪**：记录 12-09 更新的 6 级 `Blade of Night` + 闪电之捷清图、`Brutality I` 1.0 改动与待蒸馏评估项 |
+| [poe2_1.0.0_fubgun_shadow_traps_zh.md](07-tracked-builds/poe2_1.0.0_fubgun_shadow_traps_zh.md) | **Fubgun 渗透者陷阱开荒追踪**：记录 12-09 完整 1.0 方案（确定走渗透者升华、Act 2 `Lv.16` 武器做装节点、52 级 `Cluster Trap + Living Lightning` 自动抽穿刺） |
+| [poe2_1.0.0_jungroan_cluster_trap_zh.md](07-tracked-builds/poe2_1.0.0_jungroan_cluster_trap_zh.md) | **Jungroan（正荣）集束陷阱核爆追踪**：记录 12-09 推演的 20 级 `Cluster Trap` 单发 `15,069%` 三重穿刺引爆算式（契合渗透者 `Spectral Impale`），等待次日完整攻略 |
+| [poe2_1.0.0_moxsy_instant_poison_zh.md](07-tracked-builds/poe2_1.0.0_moxsy_instant_poison_zh.md) | **Moxsy 0.01s 瞬逝毒与四升华横评追踪**：记录 12-09 长视频中的 `Undying Hate` + `Cadi's Ire` 瞬逝毒机制、刺客/渗透者/夏乌拉横评与渗透者开荒转刺客策略 |
+| [poe2_1.0.0_moxsy_chayula_deathsplosion_zh.md](07-tracked-builds/poe2_1.0.0_moxsy_chayula_deathsplosion_zh.md) | **Moxsy 夏乌拉侍僧凋零引爆追踪**：记录 12-09 开荒指南中的 `Herald of Chayula` + `Blade Vortex` 250 击中混沌核爆、混沌感冰连爆与 `Pestilent Volley` 叠毒思路 |
+
+---
+
 ## assets · 素材
 
 | 目录 | 内容 |
@@ -160,6 +174,7 @@ poe2_notes/
 | 你想做的事 | 从这里开始 |
 |---|---|
 | Xbox 手柄 Day 1 实战开服 | **[Xbox 暗影 Day 1 总控手册](06-day1/README.md)**（配套 [双修开荒过滤器](06-day1/poe2_1.0.0_xbox_shadow_day1_leveling.filter)） |
+| 跟踪外部玩家 BD 动态与待蒸馏条目 | **[外部 BD 追踪看板](07-tracked-builds/README.md)**（如 [GuyThatDies 匕首开荒](07-tracked-builds/poe2_1.0.0_guythatdies_shadow_daggers_zh.md)） |
 | 了解 1.0 改了什么 | [中文速览](01-patchnotes/poe2_1.0.0_summary_zh.md) → [完整全译](01-patchnotes/poe2_1.0.0_patchnotes_zh.md) |
 | 选个职业开荒 | [全职业开荒推荐](03-builds/poe2_1.0.0_leveling_builds_zh.md) |
 | 找 1.0 潜力股轮椅 Build | [寻路者爆炸调和](03-builds/poe2_1.0.0_pathfinder_concoction_wheelchair_zh.md) / [战争使者图腾](03-builds/poe2_1.0.0_warbringer_totem_wheelchair_zh.md) / [战术家迫击炮](03-builds/poe2_1.0.0_tactician_mortar_gas_wheelchair_zh.md) / [炼狱师新召唤](03-builds/poe2_1.0.0_infernalist_minion_wheelchair_zh.md) |
