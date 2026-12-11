@@ -8,25 +8,24 @@
 
 ## Step 0 · 数据落地与工具链就绪检查（前置动作）
 
-- [ ] **0.1 留档官方原始数据**：将 GGG 官方放出的 1.0.0 完整天赋树 JSON 保存至 `assets/raw/passive_tree_1.0.0.json`（与 `assets/raw/news683.json` 同级）。
-- [ ] **0.2 校验本地工具链同步状态**：调用 `poe2_status` 检查 `poe2brain` 数据库与无头 `PoB2` 是否已更新至 `1.0.0`（确认 `poe2_inspect_gem("Viper Strike")` 与暗影区节点可正常查询）。
-- [ ] **0.3 同步全库基线声明**：数据同步完成后，更新 `README.md` 顶部「数据基线说明」与底部「已知信息缺口」状态表。
+- [x] **0.1 留档官方原始数据**：GGG 官方 1.0.0 preview 天赋树导出（`73854d1`）已同步至工作区 `../poe2-skilltree-1.0/data.json`（含 `0.5.5h → 1.0.0` 全量 diff 与中文摘要）。
+- [ ] **0.2 校验本地工具链同步状态**：`poe2brain` 已同步 `1.0.0` 数据集，但无头 `PoB2` 引擎树仍停留在 `0_5`（`pob2_tree_lag`），待 `TreeData/1_0` 落地后复检。
+- [x] **0.3 同步全库基线声明**：已于 2026-12-10 完成 `README.md`、`04-reference/`、`02-analysis/`、`03-builds/` 与 `06-day1/` 的 1.0.0 天赋树基线声明与升华勘误同步。
 
 ---
 
 ## P0 · 刺客开荒与终局构筑直通校验（最高优先级，直接服务开服实战）
 
-### P0-1：暗影 166 个新天赋节点解析与开荒/终局加点路线
-- [ ] **节点池提取**：从 `passive_tree_1.0.0.json` 中筛选暗影/武僧区新增的 **166 个暗影主题天赋**，重点统计：
-  - 中毒幅度（Poison Magnitude）、中毒速度（Damaging Ailments deal damage faster）、**减少中毒持续时间**与**额外中毒层数上限（+Max Poisons）**节点；
-  - **终局「0.01s 瞬逝毒」新树珠宝孔与镶嵌物核查（参考 Moxsy / Lolcohol）**：1.0 移除主干道珠宝孔改为 63 个显著后置孔位，核查新树上永恒珠宝 `Undying Hate`（征服 Amanamu）能否圈出 2~3 个可叠加的 **`Fast Rot`**（每 10 Tribute 提供 2% 幅度 + 1% 减异常持续）并堆高 Tribute，配合血脉辅助 `Cadi's Ire`（每怒气毒快 2%）与手套镶嵌物 **`Catla's Gloom`**（`14–20%` 伤害型异常造成伤害加快）实现普通毒 0.01–0.18s 瞬逝高频转 20s 坏死毒（同步对比 `Viper Strike` 与 `Blade Vortex` 500% more 毒幅度触发器）；
-  - 持续伤害（DoT）、混沌伤害与药剂回复/充能（1.0 加强至 ×2~2.5）集群位置；
-  - 偏斜值（Deflection Rating）、闪避/ES 复合防御与暴击伤害加成节点位置；
-  - **开荒早期增伤节点与新技能核查（参考 Lazy Exile）**：定位暗影起手区的 **`Weak Points`** 集群（抽取穿刺 `+20%` 增伤 + 伤害型异常状态 `+20%` 增伤，合计 `40%` 增伤），并核查 `Nightmare`（15 秒恶魔分身复制技能）的具体数值与适用场景；
-  - **陷阱开荒关键节点核查**：定位暗影起手区的 **`+1 冰冻消耗（+1 Freeze Consumption）`** 节点、陷阱冷却/投掷速度轮盘，以及周边元素曝露效果与诅咒幅度节点（同步回填至 `03-builds/poe2_1.0.0_assassin_trap_leveling_zh.md`）；
-  - **关键未知数核查**：检索全树与暗影专精中是否存在 **`+Maximum Darkness`（最大黑暗上限）** 词缀（直接决定 `Eclipse` 窗口长度与 `Dark Fortune` 爆发上限，补齐 `02-analysis/poe2_1.0.0_assassin_analysis_zh.md` 第 506 行缺口）。
-- [ ] **新增路线文档**：新建 `03-builds/poe2_1.0.0_assassin_passive_tree_zh.md`，给出 **1–65 级开荒加点优先级（含敏/智属性分配节点）** 与 **75+ 级终局洗点最短路径**。
-- [ ] **同步更新现有指南**：将验证后的天赋关键集群回填至 `03-builds/poe2_1.0.0_assassin_leveling_wheelchair_zh.md`、`03-builds/poe2_1.0.0_assassin_leveling_cheatsheet_zh.md` 与 `03-builds/poe2_1.0.0_assassin_endgame_eclipse_zh.md`。
+### P0-1：暗影 166 个新天赋节点解析与开荒/终局加点路线（✅ 已于 2026-12-10 落地主干闭环，仅剩永恒珠宝实机圈位）
+- [x] **节点池提取**（已从 `poe2-skilltree-1.0/data.json` 全量提取并归档至 `03-builds/poe2_1.0.0_assassin_passive_tree_zh.md`）：
+  - **中毒 / 混沌 / 穿刺集群**：已提取 `group 1576`（`Instilled Venom` 坏死毒挂枯萎）、`group 1626`（`Deep Trance` 攻速/效率）、`group 1681`（`Festering Wounds` + `Faster Poison` 5% 小点）、`group 1697`（`Necrosectomy` + 3 个毒/穿刺双吃小点）、`group 1878`（`Distant Dreamer` 额外混沌伤/抗）、`group 1783 / 1769`（`Torturer's Thrill` / `Vivisection`）及游侠侧 `Stacking Toxins` / `Building Toxins`（-20% 毒持续）；
+  - **终局「0.01s 瞬逝毒」新树珠宝孔与镶嵌物核查（待开服实机圈位）**：1.0.0 JSON 确认全树 `jewelSlots` 由 31 翻倍至 **68**（67 个 `isJewelSocket` 节点，暗影区邻近孔位含 `22613` / `25809` / `38296` / `51396`），基础树几乎不提供压毒时长，永恒珠宝 `Undying Hate`（征服 Amanamu）能否圈出 2~3 个高 Tribute **`Fast Rot`** 配合 `Cadi's Ire` 与 **`Catla's Gloom`** 实现瞬逝高频转 **16s（50% 转化）** 坏死毒仍待开服实机/PoB2 1.0 核验；
+  - **药剂与防御集群**：已提取紧贴陷阱轮盘的 `group 1704`（`Altered Brain Chemistry` +90% 蓝药回复 / `Warding Potions`）、游侠侧 `group 1642`（`Efficient Alchemy` +60% 回复）、偏斜/ES 核心 `group 1711`（`The Soul Meridian` 23% 闪避转偏斜 + 10% 保留效率）与 `group 1712`（`Mending Deflection` 20% 偏斜伤回血）及 `Chakra of Stability` / `Shimmering Mirage`；
+  - **暗影专属起手盘 `skillOverrides` 核查（✅ `Weak Points` 已平反）**：直读 `data.json` 尾部 `Shadow.overridePairs` 实锤 **`Weak Points`（`13829`）确实位于暗影 1–15 级起手盘**（抽取穿刺 `+16%` + 伤害型异常 `+16%` = **合计 `+32%` 增伤** + `+10%` 异常持续，非口述 40%），同盘另含 **`Careful Planning`（`363`，+15% CDR）** 与 **`Paralysed in Fear`（`53204`，+50% 定身累积 + 定身威吓）**；仅 **`Nightmare`（梦魇）** 具体面板数值/冷却待开服技能表补齐；
+  - **陷阱开荒关键节点核查（✅ 已核实）**：暗影中内环 `group 1646` **`Specialty Sapper`（`55114`）**（+1 冰冻/感电消耗 + 10% 重装）与 **`Engineering Enigma`（`53287`）**（+1 陷阱冷却充能），以及 `Catalytic Trigger`（`29726`）、`Clever Construction`（`63659`，+1 等级/+1 上限）、`Mechanical Genius`（`1403`）、`Devastating Devices`（`37688`）与外环 `Careful Planning`（`47994`）；
+  - **关键未知数核查（✅ `+Maximum Darkness` 已闭环）**：暗影基础树 `group 1774`（`A Debt to Darkness` `47569` `+5` + `50587` `+3` + `162` `+2` = 4 点拿 `+10`）与 `group 1446`（`20445` `+3`）合计 **`+13 Maximum Darkness`**，叠加 `Prospero's Coins`（`+5`）与决斗者升华（`+5`）。
+- [x] **新增路线文档**：已新建 `03-builds/poe2_1.0.0_assassin_passive_tree_zh.md`，完整给出 **Lv.1–21 双修通用起手 → Lv.22–65 渗透者陷阱 / 刺客毒匕首双线加点顺序、敏智 1:1 属性分配、16 点武器套分配、75+ 级终局 `Eclipse` 最短洗点路径与涂油推荐**。
+- [x] **同步更新现有指南与索引**：已完成 `README.md`、`03-builds/`、`06-day1/README.md` 与 `07-tracked-builds/` 全部交叉链接与勘误同步（含 `Weak Points` `13829` 平反）。
 
 ### P0-2：PoB2 无头实测与「挤水分」审计（`poe2_pob_*` 工具链）
 - [ ] **实测模型 A（Lv.52 Act 4 结束 · 轮椅开荒盘）**：
@@ -58,12 +57,11 @@
 
 ## P1 · 暗影全职业升华与未知机制闭环（完善 `02-analysis/` 与 `04-reference/`）
 
-- [ ] **P1-1：升华前置「小点」数值与节点连线确认**
-  - 补全 `04-reference/poe2-shadow-1.0-assassin-tree-analysis.md`（8 个前置小点）与 `04-reference/poe2-shadow-1.0-infiltrator-tree-analysis.md`（各分支前置小点）的具体数值。
-  - 核实刺客 `Veil of Night / Elusive Shade` 二选一分支与渗透者 `The Grand Heist` 三选一汇聚节点的升华点数消耗（确认全点满是否严格为 16 点 / 10+ 点）。
+- [x] **P1-1：升华前置「小点」数值与节点连线确认**（已于 2026-12-10 按官方 1.0.0 preview `data.json` 全量闭环）
+  - 已补全刺客（9 个小点，全树 17 点）与渗透者（10 个小点，单路径 12 点 / 全树 18 点）全部精确数值与连线拓扑（含刺客 `Marked for Death` 独立 2 点、`Dark Fortune` 由 `First Blood`/`Into the Shadows` 双线汇聚，及 `Lethal Venom`/`Dark Fortune`/`Reaper's Touch`/`Izaro's Prototype`/`Dart Traps` 终版数值纠偏），全库同步完成。
 - [ ] **P1-2：未收录暗影技能与 `Soul Contracts` 机制补全**
-  - 核查 `02-analysis/poe2_1.0.0_shadow_analysis_zh.md` 第 259 行标记的 5 个未定稿技能：`Nightmare`（梦魇）、`Cobra Lash`（1.0 阶级）、`Jagged Edge`、`Viper's Bite`、`Weaver's Trap`（确认是否改名或收录），同步更新 `03-builds/poe2_1.0.0_assassin_leveling_wheelchair_zh.md` 第 44 行的 `Nightmare` 阶级标注。
-  - 补全刺客分支三 `Prospero's Blade` 解锁的 **Soul Contracts（灵魂契约）** 与 **Prospero's Coins（普罗斯佩罗硬币，最多 2 枚）** 完整掉落与词缀机制。
+  - 核查 `02-analysis/poe2_1.0.0_shadow_analysis_zh.md` 第 259 行标记的 5 个未定稿技能：`Nightmare`（梦魇，12-10 官方展示已确认其为满 Glory 自主追击敌人的梦魇造物且无 `Minion` 标签、吃玩家自身攻击伤害与光环，待核具体阶级/倍率/持续）、`Cobra Lash`（1.0 阶级与数值）、`Jagged Edge`、`Viper's Bite`、`Weaver's Trap`（确认是否改名或收录），同步更新 `03-builds/poe2_1.0.0_assassin_leveling_wheelchair_zh.md` 第 44 行的 `Nightmare` 阶级标注。
+  - 补全刺客分支三 `Prospero's Blade` 解锁的 **Soul Contracts（灵魂契约）** 与 **Prospero's Coins（普罗斯佩罗硬币，最多 2 枚）** 完整掉落与词缀表（12-10 官方展示已破冰硬币为已污染跨升华+暗影词缀；原待核的「耗暴击球造分身 / 分身死回暴击球」已由 1.0.0 JSON 确认为涂油专属大点 **`Prospero's Due` `14559`，回球几率 20%**；待核完整硬币词缀池、是否可交易与灵魂契约流程）。
 - [ ] **P1-3：陷阱（Trap）装备槽位与渗透者（Infiltrator）实测闭环**
   - 确认 20+ 种 `Trap` 基底物品占用的具体装备槽位（主手/副手/双手/专用槽）及词缀池，更新 `02-analysis/poe2_1.0.0_infiltrator_analysis_zh.md` 第 730 行，并用 PoB2 实测 `Dart Traps + Izaro's Prototype + Spectral Impale` 循环 DPS。
 - [x] **P1-4：对 `02-analysis/poe2_1.0.0_infiltrator_analysis_zh.md` 执行全量交叉审计**（已于 2026-12-08 完成，直接核对 4K 官方原图并同步修正 `Stolen Sight` 与 `Neurotoxin` 数值至全库）

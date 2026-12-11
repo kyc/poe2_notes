@@ -23,7 +23,7 @@ Fubgun 在 12 月 9 日发布的《Shadow is Broken, My League Start Plans for 1
   2. **二试炼（4 点）**：**`Dart Trap（飞镖陷阱）`** — 5 次充能 × `120%` = `600%` 攻击伤害，**必中中毒 + 瘫痪（Maim）**，且可连 `Living Lightning` 等功能辅助实现自动感电、破甲与高频抽取穿刺。
   3. **三试炼（6 点）**：**`Maligaro's Workshop（马雷葛罗工坊）`** — 穿刺转为**幽魂穿刺（`Spectral Impale`，60% 存储伤混沌范围爆）** + **`Neurotoxin（神经毒素）` 5 秒定身**，补充清图 AoE 与硬控。
   4. **四试炼（8 点，二选一）**：
-     * **穿刺核爆向**：**`Maligaro's Perfection`**（不点其主动引导技，纯粹为了配备的饰品槽位词缀 **`Extract an additional Impale on hit`（击中额外抽取 1 层穿刺）**，让 52 级 `Cluster Trap` 的穿刺抽取速度直接翻倍）；
+     * **穿刺核爆向**：**`Maligaro's Perfection`**（不点其主动引导技，纯粹为了配备的饰品槽位词缀 **`Extract an additional Impale on hit`（击中额外抽取 1 层穿刺）**，让 52 级 `Cluster Trap` 的穿刺抽取速度直接翻倍）。⚠️ **导出校订**：`Maligaro's Perfection` 不是独立大点，而是 **`The Grand Heist` 的多选 variant**（另两 variant 为 `Izaro's Prototype` 图腾技、`Cadigan's Masterwork`）；经 Workshop 链累计 4 点抵达，与 `Expert Planning` 并取时在**三试炼（6 点）**即可选 Perfection，不必等四试炼（见 [天赋树 Review](poe2_1.0.0_tree_review_zh.md)）；
      * **通用攻防向**：**`Stolen Sight`**（利用致盲效果放大更多闪避值与暴击率）。
   * *注：`Leave No Trace` 因伤害已严重溢出无需点出。*
 
@@ -35,7 +35,7 @@ Fubgun 在 12 月 9 日发布的《Shadow is Broken, My League Start Plans for 1
 * **循环**：`Shroud` 冲刺进潜行 → `Ethereal Knives` 铺穿刺 → `Freezing Trap` 抽穿刺清屏（击杀白怪立即重置陷阱与 `Shroud` 冷却）；打锈王（Rust King）没充能时直接用匕首普攻补刀。
 
 #### 阶段 2：Lv.6–30（Act 1–2 冰冻震荡三连碎冰）
-* **6 级质变**：拿到 **`Concussive Trap（震荡陷阱）`**（`209%` 基础伤 + 对冰冻目标触发 `1,300%` 冰爆并消耗 1 层冰冻）。1.0 默认可连续消耗 **3 次**冰冻（约 `4,800%` 效能），点出暗影起手区 **`+1 冰冻消耗`** 后可连打 **4 发**（超 `6,000%–6,600%` 效能）。
+* **6 级质变**：拿到 **`Concussive Trap（震荡陷阱）`**（`209%` 基础伤 + 对冰冻目标触发 `1,300%` 冰爆并消耗 1 层冰冻）。1.0 默认可连续消耗 **3 次**冰冻（约 `4,800%` 效能）。⚠️ **导出校订**：暗影起手区**不存在** `+1 冰冻消耗` 节点（全树仅远端 `Specialty Sapper`「Hazard 冻结可多消耗 1 次」与决斗者侧 `Rhythm of Ice` 概率型，见天赋树 Review）——4 发碎冰须跨区投资 `Specialty Sapper`，Lv.6–30 阶段按默认 3 次设计，4 次（超 `6,000%–6,600%`）仅为远期可选。
 * **辅助切石优先级**：
   1. `Freezing Trap` — **`Ice Bite`**
   2. `Concussive Trap` — **`Concentrated Effect`**
@@ -83,8 +83,8 @@ Fubgun 在 12 月 9 日发布的《Shadow is Broken, My League Start Plans for 1
 
 | 机制 / 技巧 | 原作者方案 | 与我方主体方案差异 | 评估与决策 | 状态 |
 | :--- | :--- | :--- | :--- | :--- |
-| **开荒升华选渗透者（Infiltrator）** | 一试炼 `Expert Planning` → 二试炼 `Dart Trap` → 三试炼 `Maligaro's Workshop` → 四试炼 `Maligaro's Perfection` | 我方 `06-day1/README.md` 与 `infiltrator_trap_leveling_zh.md` **已采用完全一致的渗透者方案**，而旧版 `assassin_trap_leveling_zh.md` 仍保留着刺客版本 | **高度印证**：确认我方 ④ 渗透者陷阱方向完全正确；可考虑将 `assassin_trap` 标记为「零洗点刺客变体」，主推渗透者版 | `[x]` 主体已对齐 |
-| **Act 2 `Lv.16` 武器全力做装节点** | Lv.5 Red Vale 过渡 → **Lv.16 基底点金 + 2× 崇高 + 2× 工匠孔 + 2× 闪电/冰霜符文** | 我方目前仅写了「随等级换高总 DPS 武器」，未明确 Lv.16 集中砸通货做 6 词双孔武器 | **高价值**：陷阱单把武器用很久，Lv.16 集中做一把可直接横推 Act 2–3，建议蒸馏进渗透者陷阱指南与速查卡 | `[ ]` 待蒸馏 |
-| **`Shroud` 连 `Second Wind` 凑 3 充能** | Act 2 给 `Shroud` 连 `Second Wind`，配 `Expert Planning` 达到 3 层瞬发位移且击杀重置 | 我方 `06-day1` 曾把 `Second Wind` 优先给 `Concussive Trap`（而渗透者自带 +1 充能已让震荡达到 4 发，无需再占孔） | **极佳优化**：渗透者点出 `Expert Planning` 后，把 `Second Wind` 挪给 `Shroud` 凑 3 段位移非常顺滑，适合蒸馏 | `[ ]` 待蒸馏 |
-| **Lv.52 `Cluster Trap` + `Living Lightning` 自动抽穿刺** | 52 级转 `Cluster Trap`，用 `Dart Trap` + **`Living Lightning`**（闪电伤召唤物高频攻击）全自动抽干 18 层穿刺，清图用 `Null Trap` | 与 Jungroan 12-09 视频形成双源交叉验证，且 `Living Lightning` 完美解决手柄端额外按键抽穿刺的痛点 | **极高价值**：无需额外手动按键即可自动抽穿刺，非常适合 Xbox 手柄，建议与 Jungroan 次日攻略合并蒸馏 | `[ ]` 待与正荣攻略合并蒸馏 |
+| **开荒升华选渗透者（Infiltrator）** | 一试炼 `Expert Planning` → 二试炼 `Dart Trap` → 三试炼 `Maligaro's Workshop` → 经 Workshop 链在三试炼尾选 `The Grand Heist` variant `Maligaro's Perfection`（导出校订：非独立四升华大点） | 我方 `06-day1/README.md` 与 `infiltrator_trap_leveling_zh.md` **已采用完全一致的渗透者方案**，而旧版 `assassin_trap_leveling_zh.md` 仍保留着刺客版本 | **高度印证**：确认我方 ④ 渗透者陷阱方向完全正确；可考虑将 `assassin_trap` 标记为「零洗点刺客变体」，主推渗透者版 | `[x]` 主体已对齐 |
+| **Act 2 `Lv.16` 武器全力做装节点** | Lv.5 Red Vale 过渡 → **Lv.16 基底点金 + 2× 崇高 + 2× 工匠孔 + 2× 闪电/冰霜符文** | 已蒸馏入 `infiltrator_trap_leveling_zh.md`、速查卡、`assassin_trap` 与 `06-day1/README.md` | **已落地**：单把 6 词双孔武器横推 Act 2–3 | `[x]` 已蒸馏<br>（12-10） |
+| **`Shroud` 连 `Second Wind` 凑 3 充能** | Act 2 给 `Shroud` 连 `Second Wind`，配 `Expert Planning` 达到 3 层瞬发位移且击杀重置 | 已作为副手带匕首赶路时的可选优化写入 `infiltrator_trap_leveling_zh.md` Act 2 重点（Xbox 纯电动路线可跳过） | **已落地**：兼容手柄纯电动与带匕首赶路两类玩家 | `[x]` 已蒸馏<br>（12-10） |
+| **Lv.52 `Cluster Trap` + `Living Lightning` 自动抽穿刺** | 52 级转 `Cluster Trap`，用 `Dart Trap` + **`Living Lightning`**（闪电伤召唤物高频攻击）全自动抽干 18 层穿刺，清图用 `Null Trap` | 已作为「52+ 物理核爆进阶可选分支（待开服实测穿刺引爆口径）」写入 `infiltrator_trap_leveling_zh.md` 第十一节 | **已落地（标待实测）**：保留为 52+ 进阶分叉，待 Jungroan 完整攻略与实测补细节 | `[x]` 已蒸馏<br>（12-10，进阶可选） |
 | **战役陷阱武器切换策略（前期双武器套 vs 全程单陷阱）** | 仅 Lv.1–5 用「副手双匕首 `Shroud + EK` → 主手 `Freezing Trap`」，Lv.6 起全程只用陷阱（仅 31 级可选 `Detonate` 切匕首） | 我方 `06-day1/README.md` 已经优化为 **Lv.1–21 升华前全程武器套 I 零切套**（手柄更友好） | **保持我方 Xbox 优化**：不引入前期切武器操作 | `[-]` 已针对手柄优化 |

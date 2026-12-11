@@ -260,10 +260,10 @@ poe2db 页面上 `Tier`（宝石阶级）与 `Level`（展示用宝石等级需�
 
 | 试炼 | 节点路径（含前置小点） | 累计点数 | 核心作用 |
 |---|---|---|---|
-| **1（Act 2 ~22 级）** | `(小点)` → **`Target: Maligaro's Workshop`** | 2 点 | 穿刺转幽魂穿刺（混沌爆伤）+ 抽取施加 **Neurotoxin**（满 100% **定身 5 秒 + 20% 混沌易伤**） |
-| **2（Act 3）** | `(小点)` → **`Stolen Sight`** | 4 点 | 致盲敌人暴击率 -30%；存在范围内有致盲敌人时获得 **+20% more 命中 / +20% more 闪避 / +30% 暴击率** |
-| **3（Act 4）** | `(小点)` → **`Perfect Crime`** | 6 点 | 赋予 **`Scapegoat`**（受击 3 秒 CD 造 1,433 血 Shade）+ **20% 击中伤害优先由最近的 Shade 承担** |
-| **4（终局 2 选 1）** | **选项 A（稳健通用）**：`(小点)` → **`Expert Planning`**；**选项 B（留守渗透者纯输出）**：`(小点)` → **`The Grand Heist: Maligaro's Perfection`** | 8 点 | **选项 A**：30% CDR + 非瞬发技能 +1 充能（加速 `Shroud` / `Scapegoat` / `Plague Bearer`）；**选项 B**：击中额外抽取 1 层穿刺 + 赋予 1 级 `Maligaro's Extraction`（6m 抽最多 50 层穿刺） |
+| **1（Act 2 ~22 级）** | `(+15% 穿刺幅度)` → **`Target: Maligaro's Workshop`** | 2 点 | 穿刺转幽魂穿刺（混沌爆伤）+ 抽取施加 **Neurotoxin**（满 100% **定身 5 秒 + 20% 混沌易伤**） |
+| **2（Act 3）** | `(+15% 致盲效果)` → **`Stolen Sight`** | 4 点 | 致盲敌人暴击率 -30%；存在范围内有致盲敌人时获得 **+20% more 命中 / +20% more 闪避 / +30% 暴击率** |
+| **3（Act 4）** | `(+20% 分身生命)` → **`Perfect Crime`** | 6 点 | 赋予 **`Scapegoat`**（受击 3 秒 CD 造 1,433 血 Shade）+ **20% 击中伤害优先由最近的 Shade 承担** |
+| **4（终局 2 选 1）** | **选项 A（稳健通用）**：`(+8% CDR)` → **`Expert Planning`**；**选项 B（留守渗透者纯输出）**：`(+15% 穿刺幅度)` → **`The Grand Heist: Maligaro's Perfection`** | 8 点 | **选项 A**：合计 38% CDR + 非瞬发技能 +1 充能（加速 `Shroud` / `Scapegoat` / `Plague Bearer`）；**选项 B**：击中额外抽取 1 层穿刺 + 赋予 1 级 `Maligaro's Extraction`（6m 抽最多 50 层穿刺） |
 
 > **若目标明确是“75+ 级切回刺客”**：四试炼前你甚至不需要纠结选项 A/B——拿完前 6 点（`Maligaro's Workshop` + `Stolen Sight` + `Perfect Crime`）已经足以无痛打通 Act 6 与早期异界，凑齐刺客终局套件后再跨升华切回刺客即可（实际入口与金币成本开服待核）。
 
@@ -364,8 +364,8 @@ poe2db 页面上 `Tier`（宝石阶级）与 `Level`（展示用宝石等级需�
 
 | 终局路线 | 何时切换 / 核心门槛 | 升华与换装成本 |
 |---|---|---|
-| **路线 A · 切回刺客 `Eclipse + 3 Shade` 爆发流**（主推攻坚）；见 [刺客终局转型指南](poe2_1.0.0_assassin_endgame_eclipse_zh.md) ｜ [终局过滤器](../05-filters/poe2_1.0.0_assassin_endgame_eclipse.filter) | Lv.75+，攒齐双持高本地暴击 `Cinquedea / Kris Knife` + 暴击率手套 + 精神护符（120 Spirit 双开 `Grim Bargain`（60）+ `Cloak of Darkness`（60，联动待测）） | 跨升华切回刺客 8 点（入口与金币成本开服待核；`Marked for Death → Dark Fortune` + `Elusive Shade` + `Lethal Venom / Reaper's Touch`）；普通天赋洗向暴伤/暗影；获 **5.0~5.25 倍**爆发乘区 |
-| **路线 B · 切回刺客「0.01s 瞬逝毒」永动机**（高造价纯毒天花板）；见 [刺客分析第 9.4 节](../02-analysis/poe2_1.0.0_assassin_analysis_zh.md) | 终局高通货，确认 1.0 新树珠宝孔可用并买齐永恒珠宝 **`Undying Hate`（征服 Amanamu，洗多 `Fast Rot`）** + 血脉辅助 **`Cadi's Ire`** | 跨升华切回刺客点 **`Lethal Venom`**（入口与金币成本开服待核）；将普通毒持续压至 **0.01–0.18 秒**，实现每秒高频抽 20% 概率无限叠 20 秒坏死毒；其余毒系防具与敏智底子几乎全套沿用 |
+| **路线 A · 切回刺客 `Eclipse + 3 Shade` 爆发流**（主推攻坚）；见 [刺客终局转型指南](poe2_1.0.0_assassin_endgame_eclipse_zh.md) ｜ [终局过滤器](../05-filters/poe2_1.0.0_assassin_endgame_eclipse.filter) | Lv.75+，攒齐双持高本地暴击 `Cinquedea / Kris Knife` + 暴击率手套 + 精神护符（120 Spirit 双开 `Grim Bargain`（60）+ `Cloak of Darkness`（60，联动待测）） | 跨升华切回刺客 8 点（入口与金币成本开服待核；`Elusive Shade → Dark Fortune` + `Marked for Death` + `Lethal Venom / Reaper's Touch`）；普通天赋洗向暴伤/暗影；获 **5.0~5.25 倍**爆发乘区 |
+| **路线 B · 切回刺客「0.01s 瞬逝毒」永动机**（高造价纯毒天花板）；见 [刺客分析第 9.4 节](../02-analysis/poe2_1.0.0_assassin_analysis_zh.md) | 终局高通货，确认 1.0 新树 68 珠宝孔可用并买齐永恒珠宝 **`Undying Hate`（征服 Amanamu，洗多 `Fast Rot`）** + 血脉辅助 **`Cadi's Ire`** | 跨升华切回刺客点 **`Lethal Venom`**（入口与金币成本开服待核）；将普通毒持续压至 **0.01–0.18 秒**，实现每秒高频抽 **50%** 概率无限叠 **16 秒**坏死毒（1.0.0 JSON 期望叠层翻倍）；其余毒系防具与敏智底子几乎全套沿用 |
 | **路线 C · 留守渗透者（混沌穿刺 + 毒双修终局）**；见 [渗透者分析](../02-analysis/poe2_1.0.0_infiltrator_analysis_zh.md) | 非常喜欢 5 秒定身 + 20% 减伤的安逸手感，不想折腾 `Eclipse` 窗口或天价珠宝 | **零洗升华**；四试炼补 `Maligaro's Perfection`（击中额外抽 1 层穿刺 + `Maligaro's Extraction`）或 `Expert Planning`，持续升级高物理双匕首即可稳刷终局 |
 
 ---

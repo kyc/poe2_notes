@@ -11,6 +11,7 @@
 # [模块 1] 已鉴定高物理 / 高攻速 / +近战等级 匕首（顶级高亮 + 光柱音效）
 Show # $type->custom_override $tier->assassin_dagger_mods
 	Class == "Daggers"
+	Rarity <= Rare
 	Identified True
 	HasExplicitMod "Merciless" "Tyrannical" "Cruel" "Bloodthirsty" "Vicious" "Heavy" "Flaring" "Tempered" "Razor-sharp" "Annealed" "Honed" "Gleaming" "Glinting" "of Celebration" "of Infamy" "of Fame" "of Acclaim" "of Renown" "of Ease" "of Skill" "of War" "of Combat" "of Mastery"
 	SetFontSize 42
@@ -58,9 +59,10 @@ Show # $type->custom_override $tier->trap_campaign_bases
 	PlayAlertSound 5 200
 	MinimapIcon 2 Cyan Diamond
 
-# [模块 2T-C] 带孔双手陷阱武器（可直接插元素点伤符文 / Iron Rune / Mind Rune）
+# [模块 2T-C] 异界期带孔双手陷阱武器兜底（战役期先命中模块 2T-B；限非传奇避免截胡；陷阱武器不插 Mind Rune）
 Show # $type->custom_override $tier->trap_sockets
 	Class == "Traps"
+	Rarity <= Rare
 	Sockets >= 1
 	SetFontSize 38
 	SetBorderColor 90 220 255 255
@@ -83,16 +85,31 @@ Show # $type->custom_override $tier->dagger_1_0_bases
 	SetFontSize 36
 	SetBorderColor 0 180 100 230
 
-# [模块 5] 带孔匕首（直接镶嵌 Iron/Mind/Body Rune 或回收工匠石碎片）
+# [模块 5] 异界期带孔匕首兜底（战役期先命中模块 4；限非传奇避免截胡 S+ 传奇 Glass Shank）
 Show # $type->custom_override $tier->dagger_sockets
 	Class == "Daggers"
+	Rarity <= Rare
 	Sockets >= 1
 	SetFontSize 36
 	SetBorderColor 120 255 180 255
 
-# [模块 6] 跑速鞋（已鉴定出移动速度词缀强提醒）
+# [模块 5N] Nightwalker（Lv.5 传奇鞋）机会石白底 Frayed Shoes（必须位于模块 7 之前，防止被战役鞋截胡）
+Show # $type->custom_override $tier->nightwalker_chance_base
+	Class == "Boots"
+	Rarity Normal
+	BaseType == "Frayed Shoes"
+	SetFontSize 40
+	SetTextColor 110 231 183 255
+	SetBorderColor 16 185 129 255
+	SetBackgroundColor 12 30 24 245
+	PlayAlertSound 7 250
+	PlayEffect Green
+	MinimapIcon 1 Green Kite
+
+# [模块 6] 跑速鞋（已鉴定出移动速度词缀强提醒；限非传奇避免截胡）
 Show # $type->custom_override $tier->ms_boots_id
 	Class == "Boots"
+	Rarity <= Rare
 	Identified True
 	HasExplicitMod "Hellion's" "Cheetah's" "Gazelle's" "Stag's" "Hare's" "Sprinter's"
 	SetFontSize 42
@@ -111,9 +128,10 @@ Show # $type->custom_override $tier->campaign_boots
 	SetFontSize 36
 	SetBorderColor 220 190 60 255
 
-# [模块 8] 6 槽护符（1.0 护符槽 3->6，六大核心异常免疫护符全高亮）
+# [模块 8] 6 槽护符（1.0 护符槽 3->6，六大核心异常免疫护符全高亮；限非传奇避免截胡传奇护符）
 Show # $type->custom_override $tier->six_slot_charms
 	Class == "Charms"
+	Rarity <= Rare
 	BaseType == "Thawing Charm" "Staunching Charm" "Antidote Charm" "Dousing Charm" "Grounding Charm" "Stone Charm"
 	SetFontSize 38
 	SetTextColor 120 240 255 255
@@ -122,9 +140,9 @@ Show # $type->custom_override $tier->six_slot_charms
 	PlayAlertSound 4 150
 	MinimapIcon 2 Cyan Square
 
-# [模块 9] 毒 / 混沌 / 物理 / 双吸 / 元素点伤核心符文、神像与灵魂核心
-Show # $type->custom_override $tier->poison_trap_runes_idols
-	BaseType "Iron Rune" "Body Rune" "Mind Rune" "Stone Rune" "Desert Rune" "Glacial Rune" "Storm Rune" "Idol of Thruldana" "Fenumus' Rune of Draining" "Soul Core of Quipolatl" "Soul Core of Citaqualotl" "Soul Core of Tacati"
+# [模块 9A] 毒匕首毕业主手神像 Idol of Thruldana（全阶段 +1 最大毒层，不限区域等级）
+Show # $type->custom_override $tier->poison_idol_thruldana
+	BaseType == "Idol of Thruldana"
 	SetFontSize 42
 	SetTextColor 220 140 255 255
 	SetBorderColor 190 60 255 255
@@ -133,8 +151,21 @@ Show # $type->custom_override $tier->poison_trap_runes_idols
 	PlayEffect Purple
 	MinimapIcon 1 Purple Star
 
-# [模块 10] 物理 / 混沌 / 元素 / 攻速 / 生存精华（魔法基底直接升稀有并锁定目标词缀）
+# [模块 9B] 战役期毒 / 混沌 / 物理 / 双吸 / 元素点伤核心符文与灵魂核心（含 Lesser/普通级；限 <=65 避免异界覆盖 S+ Perfect 红星）
+Show # $type->custom_override $tier->poison_trap_runes_idols
+	AreaLevel <= 65
+	BaseType "Iron Rune" "Body Rune" "Mind Rune" "Stone Rune" "Desert Rune" "Glacial Rune" "Storm Rune" "Fenumus' Rune of Draining" "Soul Core of Quipolatl" "Soul Core of Citaqualotl" "Soul Core of Tacati"
+	SetFontSize 42
+	SetTextColor 220 140 255 255
+	SetBorderColor 190 60 255 255
+	SetBackgroundColor 35 12 50 245
+	PlayAlertSound 1 250
+	PlayEffect Purple
+	MinimapIcon 1 Purple Star
+
+# [模块 10] 战役期物理 / 混沌 / 元素 / 攻速 / 生存精华（含 Lesser Essence of Abrasion 等；限 <=65 避免异界覆盖 S+ 精华）
 Show # $type->custom_override $tier->poison_trap_essences
+	AreaLevel <= 65
 	BaseType "Essence of Abrasion" "Essence of Ruin" "Essence of Haste" "Essence of Alacrity" "Essence of Battle" "Essence of Flames" "Essence of Ice" "Essence of Electricity" "Essence of the Body" "Essence of the Mind" "Essence of Enhancement"
 	SetFontSize 40
 	SetTextColor 200 130 255 255
@@ -142,6 +173,18 @@ Show # $type->custom_override $tier->poison_trap_essences
 	SetBackgroundColor 30 10 45 240
 	PlayAlertSound 2 200
 	MinimapIcon 1 Purple Diamond
+
+# [模块 10C] 战役期 Lv.16 集中做装核心通货提权（点金/崇高/富豪/工匠石/小珠宝匠，避免 Exalted 在战役期仅灰圈漏捡）
+Show # $type->custom_override $tier->campaign_lv16_crafting_currency
+	AreaLevel <= 65
+	BaseType == "Orb of Alchemy" "Exalted Orb" "Regal Orb" "Artificer's Orb" "Lesser Jeweller's Orb"
+	SetFontSize 41
+	SetTextColor 82 255 184 255
+	SetBorderColor 52 232 158 255
+	SetBackgroundColor 12 34 30 246
+	PlayAlertSound 2 260
+	PlayEffect Green Temp
+	MinimapIcon 1 Green Circle
 
 # Patch 1.0.0 Economy Priority (S_PLUS)
 Show # $type->poe2brain_055_drops $tier->s_plus
@@ -167,7 +210,7 @@ Show # $type->poe2brain_055_drops $tier->a
 
 # Economy Fungibles — Tier S_PLUS (154 bases)
 Show # $type->currency $tier->s_plus
-	BaseType == "Adept Rune" "Aldur's Legacy" "Altered Collarbone" "Amanamu's Gaze" "Ancient Collarbone" "Ancient Concentrated Liquid Isolation" "Ancient Crisis Fragment" "Ancient Jawbone" "Ancient Potent Liquid Contempt" "Ancient Potent Liquid Melancholy" "Ancient Rib" "Ancient Rune of Decay" "Ancient Rune of Splinters" "Astrid's Creativity" "Azmeri Reliquary Key" "Body Rune" "Breachlord Sac" "Breachstone" "Cadigan's Epiphany" "Carved Cunning" "Carved Majesty" "Carved Tenacity" "Celestial Alloy" "Concentrated Liquid Isolation" "Countess Seske's Rune of Archery" "Cowardly Fate" "Craiceann's Rune of Warding" "Deadly Fate" "Divine Orb" "Emergent Instinct" "Emergent Possibility" "Emergent Protection" "Emergent Vigour" "Essence of Electricity" "Essence of Horror" "Essence of Hysteria" "Essence of the Breach" "Estazunti's Soul Core of Convalescence" "Faded Crisis Fragment" "Fracturing Orb" "Gnawed Collarbone" "Greater Rune of Alacrity" "Greater Rune of Leadership" "Greater Rune of Tithing" "Guatelitzi's Soul Core of Endurance" "Head of the King" "Hedgewitch Assandra's Rune of Wisdom" "Hinekora's Lock" "Idol of Eramir" "Idol of Oak" "Inspiration Rune" "Iron Rune" "Katla's Gloom" "Kolr's Hunt" "Kulemak's Invitation" "Kurgal's Gaze" "Masterwork Rune" "Medved's Tending" "Mirror of Kalandra" "Olroth's Crest of the Sun" "Olroth's Reliquary Key" "Olroth's Saga" "Omen of Answered Prayers" "Omen of Chance" "Omen of Dextral Annulment" "Omen of Dextral Erasure" "Omen of Light" "Omen of Reinforcements" "Omen of Sanctification" "Omen of Secret Compartments" "Omen of Sinistral Annulment" "Omen of Sinistral Erasure" "Omen of Whittling" "Omen of the Hunt" "Origin Core" "Origin Cradle" "Origin Spark" "Perfect Adept Rune" "Perfect Body Rune" "Perfect Chaos Orb" "Perfect Charging Rune" "Perfect Desert Rune" "Perfect Exalted Orb" "Perfect Flux" "Perfect Glacial Rune" "Perfect Inspiration Rune" "Perfect Iron Rune" "Perfect Jeweller's Orb" "Perfect Mind Rune" "Perfect Rebirth Rune" "Perfect Resolve Rune" "Perfect Robust Rune" "Perfect Stone Rune" "Perfect Storm Rune" "Perfect Ward Rune" "Potent Liquid Contempt" "Potent Liquid Ferocity" "Preserved Cranium" "Quipolatl's Soul Core of Flow" "Raven-Touched Shard" "Reaver Catalyst" "Refined Carapace Catalyst" "Refined Necrotic Catalyst" "Refined Reaver Catalyst" "Refined Sibilant Catalyst" "Refined Xoph's Catalyst" "Revered Starlit Ore" "Ritualistic Reliquary Key" "Robust Rune" "Rune of Acrobatics" "Rune of Culmination" "Rune of Foundations" "Rune of Reach" "Rune of Renown" "Rune of Vitality" "Rune of the Blossom" "Rune of the Hunt" "Saqawal's Rune of Erosion" "Saqawal's Rune of Memory" "Serle's Triumph" "Shattered Triskelion" "Simulacrum" "Soul Core of Quipolatl" "Tacati's Soul Core of Affliction" "Tangmazu's Reliquary Key" "Tecrod's Gaze" "Thaumaturgic Flux (Level 14)" "Thaumaturgic Flux (Level 15)" "Thaumaturgic Flux (Level 17)" "Thaumaturgic Flux (Level 20)" "The Arbiter's Reliquary Key" "The Greatwolf's Rune of Willpower" "The Runebinder's Alloy" "The Trialmaster's Reliquary Key" "The Triskelion Reforged" "Thrud's Might" "Transcendent Alloy" "Tzamoto's Soul Core of Ferocity" "Uhtred's Saga" "Uhtred's Sidereus" "Veridical Starlit Ore" "Victorious Fate" "Warding Rune of Disintegration" "Warding Rune of Heart" "Warding Rune of Reinforcement" "Warding Starlit Ore" "Weathered Crisis Fragment" "Xesht's Reliquary Key" "Xipocado's Soul Core of Dominion" "Xopec's Soul Core of Power" "Zarokh's Reliquary Key: Against the Darkness"
+	BaseType == "Adept Rune" "Aldur's Legacy" "Altered Collarbone" "Amanamu's Gaze" "Ancient Collarbone" "Ancient Concentrated Liquid Isolation" "Ancient Crisis Fragment" "Ancient Jawbone" "Ancient Potent Liquid Contempt" "Ancient Potent Liquid Melancholy" "Ancient Rib" "Ancient Rune of Decay" "Ancient Rune of Splinters" "Astrid's Creativity" "Azmeri Reliquary Key" "Body Rune" "Breachlord Sac" "Breachstone" "Cadigan's Epiphany" "Carved Cunning" "Carved Majesty" "Carved Tenacity" "Celestial Alloy" "Concentrated Liquid Isolation" "Countess Seske's Rune of Archery" "Cowardly Fate" "Craiceann's Rune of Warding" "Deadly Fate" "Divine Orb" "Emergent Instinct" "Emergent Possibility" "Emergent Protection" "Emergent Vigour" "Essence of Electricity" "Essence of Horror" "Essence of Hysteria" "Essence of the Breach" "Estazunti's Soul Core of Convalescence" "Faded Crisis Fragment" "Fracturing Orb" "Gnawed Collarbone" "Greater Rune of Alacrity" "Greater Rune of Leadership" "Greater Rune of Tithing" "Guatelitzi's Soul Core of Endurance" "Head of the King" "Hedgewitch Assandra's Rune of Wisdom" "Hinekora's Lock" "Idol of Eramir" "Idol of Oak" "Inspiration Rune" "Iron Rune" "Katla's Gloom" "Kolr's Hunt" "Kulemak's Invitation" "Kurgal's Gaze" "Masterwork Rune" "Medved's Tending" "Mirror of Kalandra" "Olroth's Crest of the Sun" "Olroth's Reliquary Key" "Olroth's Saga" "Omen of Answered Prayers" "Omen of Chance" "Omen of Dextral Annulment" "Omen of Dextral Erasure" "Omen of Light" "Omen of Reinforcements" "Omen of Sanctification" "Omen of Secret Compartments" "Omen of Sinistral Annulment" "Omen of Sinistral Erasure" "Omen of Whittling" "Omen of the Hunt" "Origin Core" "Origin Cradle" "Origin Spark" "Perfect Adept Rune" "Perfect Body Rune" "Perfect Chaos Orb" "Perfect Charging Rune" "Perfect Desert Rune" "Perfect Exalted Orb" "Perfect Flux" "Perfect Glacial Rune" "Perfect Inspiration Rune" "Perfect Iron Rune" "Perfect Jeweller's Orb" "Perfect Mind Rune" "Perfect Rebirth Rune" "Perfect Resolve Rune" "Perfect Robust Rune" "Perfect Stone Rune" "Perfect Storm Rune" "Perfect Ward Rune" "Potent Liquid Contempt" "Potent Liquid Ferocity" "Preserved Cranium" "Quipolatl's Soul Core of Flow" "Raven-Touched Shard" "Reaver Catalyst" "Refined Carapace Catalyst" "Refined Necrotic Catalyst" "Refined Reaver Catalyst" "Refined Sibilant Catalyst" "Refined Xoph's Catalyst" "Revered Starlit Ore" "Ritualistic Reliquary Key" "Robust Rune" "Rune of Culmination" "Rune of Foundations" "Rune of Liberation" "Rune of Reach" "Rune of Renown" "Rune of Vitality" "Rune of the Blossom" "Rune of the Hunt" "Saqawal's Rune of Erosion" "Saqawal's Rune of Memory" "Serle's Triumph" "Shattered Triskelion" "Simulacrum" "Soul Core of Quipolatl" "Tacati's Soul Core of Affliction" "Tangmazu's Reliquary Key" "Tecrod's Gaze" "Thaumaturgic Flux (Level 14)" "Thaumaturgic Flux (Level 15)" "Thaumaturgic Flux (Level 17)" "Thaumaturgic Flux (Level 20)" "The Arbiter's Reliquary Key" "The Greatwolf's Rune of Willpower" "The Runebinder's Alloy" "The Trialmaster's Reliquary Key" "The Triskelion Reforged" "Thrud's Might" "Transcendent Alloy" "Tzamoto's Soul Core of Ferocity" "Uhtred's Saga" "Uhtred's Sidereus" "Veridical Starlit Ore" "Victorious Fate" "Warding Rune of Disintegration" "Warding Rune of Heart" "Warding Rune of Reinforcement" "Warding Starlit Ore" "Weathered Crisis Fragment" "Xesht's Reliquary Key" "Xipocado's Soul Core of Dominion" "Xopec's Soul Core of Power" "Zarokh's Reliquary Key: Against the Darkness"
 	SetFontSize 45
 	SetTextColor 25 8 31 255
 	SetBorderColor 255 46 99 255
@@ -334,6 +377,18 @@ Show # $type->gems $tier->uncut_progression
 	SetTextColor 124 232 255 255
 	SetBorderColor 56 189 248 255
 	SetBackgroundColor 14 24 38 238
+	PlayAlertSound 3 240
+	PlayEffect Cyan Temp
+	MinimapIcon 1 Cyan Circle
+
+Show # $type->gems $tier->uncut_act1_campaign
+	Class == "Uncut Skill Gems" "Uncut Spirit Gems"
+	AreaLevel < 65
+	ItemLevel <= 4
+	SetFontSize 38
+	SetTextColor 124 232 255 255
+	SetBorderColor 56 189 248 255
+	SetBackgroundColor 14 24 38 242
 	PlayAlertSound 3 240
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Circle

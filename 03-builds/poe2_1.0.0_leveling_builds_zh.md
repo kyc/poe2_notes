@@ -392,23 +392,23 @@
 | **Killstreak 8 秒衰减** | 断节奏就掉档 |
 | **6 条升华分支，全点满需 16 点但只有 8 点** | 必须放弃一半，取舍成本高 |
 | **6 套资源同时管理** | 开荒学习成本极高 |
-| **新职业，天赋树 166 个新节点未公开** | 完整 JSON 落地前无最终配点模板 |
+| **新职业，暗影 1.0 天赋树已落地核验** | 见 [暗影 1.0 天赋树路线指南](poe2_1.0.0_assassin_passive_tree_zh.md)（含 `Weak Points` 与 `group 1646`） |
 | **匕首基底 20+ 未公开** | 需开服后按物理白字挑选 |
 
-### 刺客升华树的 6 条分支（供参考）
+### 刺客升华树的 6 条起点分支（1.0.0 官方 JSON 校对）
 
-从 Root 放射，每条分支前有 1 个小点：
+从 Root 放射，其中 `First Blood` 与 `Into the Shadows` 汇聚至 `Dark Fortune`，`Marked for Death` 为独立终点：
 
 | 分支 | 核心节点 | 点满 |
 |---|---|---|
-| 剧毒 | Lethal Venom（毒快 30% + 20% 转坏死性） | 2 点 |
-| 收割/连杀 | Reaper's Touch + Soul Collector（Killstreak） | 4 点 |
+| 剧毒 | Lethal Venom（+12% 毒幅小点 + 毒快 30% + **50% 转 16s 坏死性**） | 2 点 |
+| 收割/连杀 | Reaper's Touch（对**稀有与传奇** 15% more）+ Soul Collector（Killstreak） | 4 点 |
 | 灵魂契约 | Prospero's Blade（Soul Contracts） | 2 点 |
-| 鲜血追猎 | First Blood（Bloodstalker） | 2 点 |
-| 印记/黑暗 | Marked for Death + Dark Fortune（Assassin's Mark + Darkness） | 4 点 |
-| 潜行/偏斜 | Veil of Night **或** Elusive Shade（二选一） | 2 点 |
+| 死亡标记 | Marked for Death（Assassin's Mark，独立终点） | 2 点 |
+| 鲜血 → 黑暗 | First Blood（Bloodstalker）→ Dark Fortune（每秒回 **3** 黑暗） | 4 点 |
+| 潜行 → 黑暗 | Into the Shadows（Veil of Night **或** Elusive Shade 二选一）→ Dark Fortune | 4 点（与鲜血双走共 7 点） |
 
-> **开荒最省的是「剧毒分支 2 点」**——`小点 + Lethal Venom`，拿毒快 30% + 20% 转坏死性，被动生效不需要操作（余点可选补 `Elusive Shade` 偏斜减伤或 `Reaper's Touch` 对传奇常驻 15% more）。
+> **开荒最省的是「剧毒分支 2 点」**——`+12% 毒幅小点 + Lethal Venom`，拿毒快 30% + **50% 转 16s 坏死性**，被动生效不需要操作（余点可选补 `Elusive Shade` 偏斜减伤或 `Reaper's Touch` 对稀有与传奇常驻 15% more）。
 
 ### 最强开荒路线：**`Viper Strike`（毒蛇打击）单技能毒流轮椅方案**
 

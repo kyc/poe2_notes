@@ -33,7 +33,7 @@ Moxsy 在 12 月 9 日发布的《Decay Stacking Chayula Will Be INSANE! // Path
 * **二试炼（4 点）**：**`Waking Dream`**（赋予 `Into the Breach`）— 生成提供生命/魔力回复及「获得额外混沌伤害」的裂隙残响。
 * **三试炼（6 点）**：**`Threads of Chaos`** — 选择 **「混沌击中伤害同样计入冰冻累积」**，从而让 `Herald of Chayula` 的混沌爆炸冻结敌人，进一步连锁触发 **`Herald of Ice（寒冰之捷）`** 实现全屏双捷连爆（`Herald of Ice` 自身不会叠凋零，不构成无限循环，但可负责碎冰扩散）。
 * **四试炼（8 点，二选一）**：
-  * **进攻上限向（Moxsy 主选）**：**`Choice of Power`**（残响效果提高 `50%`、拾取范围提高 `50%`、所有夏乌拉之焰均为紫色额外混沌残响）——该效果**同时放大 `Blade of Night` 掉落的黑暗残响（Darkness Remnants）**，加速积累 Darkness 与 `Eclipse` 爆发。
+  * **进攻上限向（Moxsy 主选）**：**`Choice of Power`**（残响效果提高 `50%`、拾取范围提高 `50%`、所有夏乌拉之焰均为紫色额外混沌残响）——该效果**同时放大 `Blade of Night` 掉落的黑暗残响（Darkness Remnants）**，加速积累 Darkness 与 `Eclipse` 爆发。⚠️ **导出复核**：该节点在官方导出已更名 **`Lucid Dreaming`**（词条一致：残响 +50% 效果、50% 更远拾取；火焰颜色为其多选 variant）；「一升华核心」节点名亦为 `Herald of the Dreamer`（grants `Herald of Chayula` 技能）。引用节点名时须更新。
   * **生存防御向**：**`Chayula's Gift`**（`+10%` 最大混沌抗、混沌抗性翻倍、`20%` 物理伤害转为混沌承伤）。
 
 ### 2.3 开荒起步与前期技能连线（Lv.1–40 过渡）

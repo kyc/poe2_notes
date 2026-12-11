@@ -3,9 +3,9 @@
 《流放之路 2》1.0.0 正式版（2026-12-11 上线）的官方资料、深度分析与构筑指南。
 
 > **数据基线说明**
-> - 官方数据：1.0.0 Patch Notes（[news/683](https://pathofexile2.com/news/683)，2026-12-08 发布）
-> - 本地 poe2brain 已同步到 **1.0.0 数据集**（含官方改版条目索引），但 PoB2 引擎树仍为 0.5 版并以 1.0 overlay 规则补齐，1.0 新宝石/升华节点明细与新暗金完整词条尚未完全落地
-> - 因此本库 1.0 数值仍主要来自**官方公告原文或官方升华树说明**，未经 PoB2 真实数值表实测；条目级核验结论见各文档的置信度标注
+> - 官方数据：1.0.0 Patch Notes（[news/683](https://pathofexile2.com/news/683)，含 12-10 NZT 更新）+ **GGG 官方 1.0.0 preview 天赋树导出（`../poe2-skilltree-1.0/data.json`，commit `73854d1`，2026-12-10 已落地核验）**
+> - 暗影双升华树（刺客 / 渗透者）的**完整拓扑、全部前置小点与大点终版数值**均已按 `1.0.0` 官方 JSON 完成全库勘误与同步
+> - 本地 `poe2brain` 已同步至 **1.0.0 数据集**，但无头 `PoB2` 引擎树仍停留在 `0_5`（`pob2_tree_lag`），待 `TreeData/1_0` 落地后再补做 PoB2 量化实测；条目级核验结论见各文档置信度标注
 
 ---
 
@@ -17,11 +17,11 @@ poe2_notes/
 ├── TODO_1.0_POST_JSON.md    ← 1.0 完整 JSON 落地后的后续工作清单（P0–P2）
 ├── 01-patchnotes/  (3)      官方补丁说明（原文 / 全译 / 速览）
 ├── 02-analysis/    (5)      职业/升华/机制分析 + 传奇物品速览
-├── 03-builds/     (14)      开荒与构筑指南（暗影四象限决策 / 全职业推荐 / 刺客与渗透者毒流、陷阱开荒、速查卡、终局 / 4 套 1.0 潜力股轮椅构筑）
+├── 03-builds/     (15)      开荒与构筑指南（暗影四象限决策 / 1.0 暗影天赋树双线加点与洗点路线 / 全职业推荐 / 刺客与渗透者毒流、陷阱开荒、速查卡、终局 / 4 套 1.0 潜力股轮椅构筑）
 ├── 04-reference/   (3)      升华树权威数据 + 术语表
 ├── 05-filters/     (2)      物品过滤器（可直接导入游戏）
 ├── 06-day1/        (3)      Xbox 暗影 Day 1 实战总控手册 + 审查报告 + 匕首/陷阱双修开荒过滤器
-├── 07-tracked-builds/ (9)   外部玩家 BD 追踪与蒸馏缓冲池（隔离存放、定期提纯回流）
+├── 07-tracked-builds/ (14)  外部玩家 BD 追踪与蒸馏缓冲池（隔离存放、定期提纯回流）
 └── assets/                  素材
     ├── images/     (6)      官方天赋树图
     ├── ocr/       (13)      OCR 提取文本
@@ -52,33 +52,33 @@ poe2_notes/
 | [poe2_1.0.0_uniques_watchlist_zh.md](02-analysis/poe2_1.0.0_uniques_watchlist_zh.md) | **1.0 新增/修改传奇物品速览（刺客相关筛选，待验证）**：群魔殿/致命一击/悉妮蔻拉之眼等重做条目、版本分化口径、毒系转向与陷阱专属传奇缺位（追逐点在稀有词缀池） |
 | [poe2_1.0.0_trap_cooldown_charges_zh.md](02-analysis/poe2_1.0.0_trap_cooldown_charges_zh.md) | **陷阱充能机制解析**，306 行：陷阱=双手武器（TrapTool）、13 基底仅 Incense 带充能隐性、CDR 公式换算、+1充能 vs CDR 取舍、Second Wind 辅助 |
 
-### 刺客升华树（6 条分支）
+### 刺客升华树（6 条起点分支 · 1.0.0 JSON 已校对）
 
-> 完整节点数值与配点方案见 [刺客升华树文档](04-reference/poe2-shadow-1.0-assassin-tree-analysis.md)
+> 完整节点拓扑、全部 9 个小点数值与配点方案见 [刺客升华树文档](04-reference/poe2-shadow-1.0-assassin-tree-analysis.md)
 
 | 分支 | 核心节点 | 点满 |
 |---|---|---|
-| 剧毒 | Lethal Venom | 2 点 |
-| 收割/连杀 | Reaper's Touch → Soul Collector | 4 点 |
+| 剧毒 | Lethal Venom（50% 转 16s 坏死毒） | 2 点 |
+| 收割/连杀 | Reaper's Touch（稀有/传奇 15% more）→ Soul Collector | 4 点 |
 | 灵魂契约 | Prospero's Blade | 2 点 |
-| 鲜血追猎 | First Blood | 2 点 |
-| 印记/黑暗 | Marked for Death → Dark Fortune | 4 点 |
-| 潜行/偏斜 | Veil of Night **或** Elusive Shade | 2 点 |
+| 死亡标记 | Marked for Death（独立终点） | 2 点 |
+| 鲜血 → 黑暗 | First Blood → Dark Fortune（3 Darkness/s） | 4 点 |
+| 潜行 → 黑暗 | Into the Shadows（Veil of Night / Elusive Shade 二选一）→ Dark Fortune | 4 点（与鲜血双走共 7 点） |
 
-> 全点满需 **16 点**，角色上限 **8 点** → 必须放弃一半。
+> 全树共 **17 点**（单线进黑暗 16 点），角色上限 **8 点** → 必须取舍，但 `Into the Shadows → Dark Fortune` 仅需 4 点。
 
-### 渗透者升华树（4 条分支）
+### 渗透者升华树（4 条分支 · 1.0.0 JSON 已校对）
 
-> 完整节点数值与配点方案见 [渗透者升华树文档](04-reference/poe2-shadow-1.0-infiltrator-tree-analysis.md)
+> 完整节点拓扑、全部 10 个小点数值与配点方案见 [渗透者升华树文档](04-reference/poe2-shadow-1.0-infiltrator-tree-analysis.md)
 
 | 分支 | 核心节点 | 点满 |
 |---|---|---|
 | 致盲/替罪羊 | Stolen Sight → Perfect Crime | 4 点 |
 | 火焰引爆 | Leave No Trace | 2 点 |
-| 周密计划 | Expert Planning | 2 点 |
+| 周密计划 | Expert Planning（含前置小点共 +38% CDR） | 2 点 |
 | 三大盗窃目标（单条） | Target → The Grand Heist | 4 点 |
 
-> 全点满需 **10 点以上**，角色上限 **8 点** → 必须取舍。
+> 单路径全分支需 **12 点**（全树 18 点），角色上限 **8 点** → 必须取舍。
 
 ---
 
@@ -88,6 +88,7 @@ poe2_notes/
 |---|---|
 | [poe2_1.0.0_leveling_builds_zh.md](03-builds/poe2_1.0.0_leveling_builds_zh.md) | **全职业开荒推荐**：6 个方案 + 1.0 加强/削弱对照 + 横向评级 |
 | [poe2_1.0.0_shadow_leveling_matrix_zh.md](03-builds/poe2_1.0.0_shadow_leveling_matrix_zh.md) | **暗影开荒四象限决策指南**：横向拆解「刺客 / 渗透者 × 毒匕首 / 陷阱」四条路线、分阶段（前期/成型）多维评分、Lv.1–31 开服实测分流决策树、设备/模式过滤与终局重构成本（跨升华切换成本待核） |
+| [poe2_1.0.0_assassin_passive_tree_zh.md](03-builds/poe2_1.0.0_assassin_passive_tree_zh.md) | **暗影 1.0.0 天赋树加点与洗点路线指南**（官方 `data.json` 实测提取）：暗影起手 35 节点 `skillOverrides`（含 `Weak Points` / `Careful Planning` / `Paralysed in Fear`）、五大核心集群字典、Lv.1–21 通用起手 → Lv.22–65 渗透者陷阱与刺客毒匕首双线加点、16 点武器套分工与 Lv.75+ `Eclipse` 最短洗点路径 |
 | [poe2_1.0.0_assassin_leveling_wheelchair_zh.md](03-builds/poe2_1.0.0_assassin_leveling_wheelchair_zh.md) | **刺客开荒轮椅指南**：Viper Strike 3→5 孔演进、Act 1–6 完整路线、双武器套分工与符文/基底避坑 |
 | [poe2_1.0.0_assassin_leveling_cheatsheet_zh.md](03-builds/poe2_1.0.0_assassin_leveling_cheatsheet_zh.md) | **刺客开荒技能与装备速查卡**：1–65 级里程碑总表、Act 1–4 永久奖励勾选表、商店检索正则（Regex）与十大避坑清单 |
 | [poe2_1.0.0_assassin_trap_leveling_zh.md](03-builds/poe2_1.0.0_assassin_trap_leveling_zh.md) | **刺客陷阱开荒指南（冰冻震荡爆发流）**：基于 Fubgun 1.0 框架并按正式 PN 勘误，单把双手陷阱物/元通吃，Act 3 起 `Detonate` 潜行 4 连碎冰秒 Boss，8 点升华零洗点直通终局 `Eclipse`；含第十一节高抗 Boss 三层保底与 12.3 毒匕首第三路线（均待验证） |
@@ -118,8 +119,8 @@ poe2_notes/
 
 | 文件 | 说明 |
 |---|---|
-| [poe2-shadow-1.0-assassin-tree-analysis.md](04-reference/poe2-shadow-1.0-assassin-tree-analysis.md) | **刺客升华树**（权威），478 行。6 条分支、9 个显著天赋 + 8 个前置小点（点满共需 16 点）+ 4 套配点方案 |
-| [poe2-shadow-1.0-infiltrator-tree-analysis.md](04-reference/poe2-shadow-1.0-infiltrator-tree-analysis.md) | **渗透者升华树**（权威），644 行。4 条分支、三条盗窃路径汇聚 + 4 套配点方案 |
+| [poe2-shadow-1.0-assassin-tree-analysis.md](04-reference/poe2-shadow-1.0-assassin-tree-analysis.md) | **刺客升华树**（权威 · 1.0.0 JSON 已校对）：6 起点分支（`Dark Fortune` 双线汇聚）、8 大点 + 9 前置小点全量数值（全树 17 点）+ 4 套配点方案 |
+| [poe2-shadow-1.0-infiltrator-tree-analysis.md](04-reference/poe2-shadow-1.0-infiltrator-tree-analysis.md) | **渗透者升华树**（权威 · 1.0.0 JSON 已校对）：4 条分支、三条盗窃路径汇聚、8 大点 + 10 前置小点全量数值（单路径 12 点 / 全树 18 点）+ 4 套配点方案 |
 | [GLOSSARY_zh_terms.md](04-reference/GLOSSARY_zh_terms.md) | **术语对照表**：约 200 个 PoE2 术语的中英对照 + 翻译规则 |
 
 ---
@@ -153,9 +154,12 @@ poe2_notes/
 | [poe2_1.0.0_jungroan_cluster_trap_zh.md](07-tracked-builds/poe2_1.0.0_jungroan_cluster_trap_zh.md) | **Jungroan（正荣）集束陷阱核爆追踪**：记录 12-09 推演的 20 级 `Cluster Trap` 单发 `15,069%` 三重穿刺引爆算式（契合渗透者 `Spectral Impale`），等待次日完整攻略 |
 | [poe2_1.0.0_moxsy_instant_poison_zh.md](07-tracked-builds/poe2_1.0.0_moxsy_instant_poison_zh.md) | **Moxsy 0.01s 瞬逝毒与四升华横评追踪**：记录 12-09 长视频中的 `Undying Hate` + `Cadi's Ire` 瞬逝毒机制、刺客/渗透者/夏乌拉横评与渗透者开荒转刺客策略 |
 | [poe2_1.0.0_moxsy_chayula_deathsplosion_zh.md](07-tracked-builds/poe2_1.0.0_moxsy_chayula_deathsplosion_zh.md) | **Moxsy 夏乌拉侍僧凋零引爆追踪**：记录 12-09 开荒指南中的 `Herald of Chayula` + `Blade Vortex` 250 击中混沌核爆、混沌感冰连爆与 `Pestilent Volley` 叠毒思路 |
-| [poe2_1.0.0_lolcohol_poison_blade_vortex_zh.md](07-tracked-builds/poe2_1.0.0_lolcohol_poison_blade_vortex_zh.md) | **Lolcohol 刺客剧毒飞刃风暴追踪**：记录 12-09 构筑概念中的 `Lethal Venom` 短毒转坏死毒、`Catla's Gloom` 手套镶嵌物与 52 级 `Blade Vortex` 抽刺核爆思路 |
+| [poe2_1.0.0_lolcohol_poison_blade_vortex_zh.md](07-tracked-builds/poe2_1.0.0_lolcohol_poison_blade_vortex_zh.md) | **Lolcohol 刺客剧毒飞刃风暴追踪**：记录 12-09 构筑概念中的 `Lethal Venom` 短毒转坏死毒、`Catla's Gloom` 手套镶嵌物与 41 级 `Blade Vortex` 抽刺核爆思路 |
 | [poe2_1.0.0_darthmicrotransaction_assassin_viper_strike_zh.md](07-tracked-builds/poe2_1.0.0_darthmicrotransaction_assassin_viper_strike_zh.md) | **DarthMicrotransaction 刺客全升华与毒蛇打击首发追踪**：记录 12-09 视频中的刺客 6 分支拆解、`Viper Strike + Lethal Venom` 减毒持续首发计划及与渗透者强度对比 |
 | [poe2_1.0.0_lazyexile_shades_eclipse_assassin_zh.md](07-tracked-builds/poe2_1.0.0_lazyexile_shades_eclipse_assassin_zh.md) | **Lazy Exile 双持匕首永续 Eclipse 刺客追踪**：记录 12-10 完整指南中的零陷阱双匕首直通 `Perma-Eclipse`、`Weak Points` 40% 增伤节点、Lv.5/Lv.16 做装与 `Curtain Call` 头盔联动 |
+| [poe2_1.0.0_pohx_phys_dagger_assassin_zh.md](07-tracked-builds/poe2_1.0.0_pohx_phys_dagger_assassin_zh.md) | **Pohx 纯物理匕首刺客追踪**：记录 12-10 开荒前瞻中的 `Shroud + Blade of Night + Bloodstalker` 双重连锁清图、`Into The Shadows` 前后期动态切换与转阶段 `Cluster Trap` 预铺穿刺思路 |
+| [poe2_1.0.0_ziggyd_dagger_shadow_zh.md](07-tracked-builds/poe2_1.0.0_ziggyd_dagger_shadow_zh.md) | **ZiggyD（Maxroll）双匕首伏击+副手陷阱追踪**：记录 12-10 新手开荒指南中的 `Rearm I` 1 阶陷阱重装、`Glorious Carnage` 充能辅助、Act 1 隐藏收益点位及 4K 树/1.0 PN 勘误 |
+| [poe2_1.0.0_devilcat_shadow_leveling_zh.md](07-tracked-builds/poe2_1.0.0_devilcat_shadow_leveling_zh.md) | **恶魔猫（DevilCat）双渗透者开荒与官方刺客展示解包**：记录 12-10 匕首/陷阱双渗透者攻略，及首次曝光的 `Prospero's Coins` 跨升华词缀、`+5 Max Darkness` 与 `Nightmare` 自主攻击机制 |
 
 ---
 
@@ -184,7 +188,7 @@ poe2_notes/
 | 玩刺客/暗影 | [暗影四象限决策](03-builds/poe2_1.0.0_shadow_leveling_matrix_zh.md) → [暗影总览](02-analysis/poe2_1.0.0_shadow_analysis_zh.md) → [刺客分析](02-analysis/poe2_1.0.0_assassin_analysis_zh.md) → [毒流轮椅开荒](03-builds/poe2_1.0.0_assassin_leveling_wheelchair_zh.md)（[速查卡](03-builds/poe2_1.0.0_assassin_leveling_cheatsheet_zh.md)） / [陷阱竞速开荒](03-builds/poe2_1.0.0_assassin_trap_leveling_zh.md)（[速查卡](03-builds/poe2_1.0.0_assassin_trap_cheatsheet_zh.md)） → [终局转型](03-builds/poe2_1.0.0_assassin_endgame_eclipse_zh.md) → [传奇物品速览](02-analysis/poe2_1.0.0_uniques_watchlist_zh.md) |
 | 玩渗透者 | [暗影四象限决策](03-builds/poe2_1.0.0_shadow_leveling_matrix_zh.md) → [渗透者分析](02-analysis/poe2_1.0.0_infiltrator_analysis_zh.md) → [渗透者陷阱开荒](03-builds/poe2_1.0.0_infiltrator_trap_leveling_zh.md)（[速查卡](03-builds/poe2_1.0.0_infiltrator_trap_cheatsheet_zh.md)） / [渗透者毒匕首开荒](03-builds/poe2_1.0.0_infiltrator_poison_leveling_zh.md) → [渗透者升华树](04-reference/poe2-shadow-1.0-infiltrator-tree-analysis.md) |
 | 查陷阱充能/冷却机制 | [陷阱充能解析](02-analysis/poe2_1.0.0_trap_cooldown_charges_zh.md)（双手武器槽 / 13 基底 / CDR 公式 / +1 充能来源） |
-| 查升华树具体配点 | [刺客树](04-reference/poe2-shadow-1.0-assassin-tree-analysis.md) / [渗透者树](04-reference/poe2-shadow-1.0-infiltrator-tree-analysis.md) |
+| 查升华树与基础树加点 | [刺客升华树](04-reference/poe2-shadow-1.0-assassin-tree-analysis.md) / [渗透者升华树](04-reference/poe2-shadow-1.0-infiltrator-tree-analysis.md) / **[暗影 1.0 天赋树双线路线](03-builds/poe2_1.0.0_assassin_passive_tree_zh.md)** |
 | 查术语译名 | [术语表](04-reference/GLOSSARY_zh_terms.md) |
 
 ---
@@ -210,14 +214,14 @@ poe2_notes/
 
 | 项目 | 状态 |
 |---|---|
-| 各升华树「小点」的具体数值 | 官方未公布 |
-| Soul Contracts / Prospero's Coins 机制 | 官方仅两句话 |
-| 陷阱占用的装备槽 | 官方未说明 |
-| Act 5-6 天赋树与地图数据 | 官方称「发布前不久提供」 |
-| 暗影 166 个新天赋节点内容 | 官方未公布 |
-| 所有 build 的 PoB2 实测 | **未做**（PoB2 引擎树仍为 0.5 版，1.0 以 overlay 规则补齐） |
+| ~~各升华树「小点」的具体数值与节点拓扑~~ | ✅ **已由官方 1.0.0 preview `data.json`（`73854d1`）全量补全并完成全库勘误** |
+| ~~暗影基础树关键大点与 1–65 级加点路线~~ | ✅ **已全量提取并新建 [暗影 1.0 天赋树路线指南](03-builds/poe2_1.0.0_assassin_passive_tree_zh.md)**（含 `skillOverrides` `Weak Points`、`group 1646`、防御/黑暗/药剂集群与 75+ 洗点） |
+| ~~陷阱占用的装备槽~~ | ✅ **已确认：双手武器（TrapTool），3 前 3 后词缀** |
+| Soul Contracts / Prospero's Coins 完整词缀池与流程 | 12-10 实机已确认部分跨升华/暗影词缀，完整表与交易规则待开服确认 |
+| Act 5–6 区域地图与任务奖励数据 | 待开服/解包补全 |
+| 所有 build 的 PoB2 实测 | **未做**（PoB2 引擎树仍为 `0_5`，待 `TreeData/1_0` 发布） |
 | 1.0 新建传奇物品完整词条（如 `Winter's Bite`） | 数据库为空存根，待数值表落地（见 [传奇速览 1.6 节](02-analysis/poe2_1.0.0_uniques_watchlist_zh.md)） |
 
 ---
 
-*最后更新：2026-12-09*
+*最后更新：2026-12-10（已同步官方 1.0.0 preview 天赋树 JSON 核验勘误）*

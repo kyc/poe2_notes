@@ -1,6 +1,6 @@
 # PoE2 1.0.0 仓库 Day 1 实战就绪度审查报告（Xbox 暗影方向）
 
-> **审查日期**：2026-12-09
+> **审查日期**：2026-12-09（**2026-12-11 开服前终审通过**：已接入 1.0 暗影天赋树路线、修正过滤器 `Rune of Liberation` 更名与 3 处传奇截胡，`poe2_filter_validate` 复检 `56 blocks / 0 errors / 0 warnings`）
 > **审查基线**：`poe2_notes/` 全库（`README.md`、`02-analysis/`、`03-builds/`、`05-filters/`、`TODO_1.0_POST_JSON.md`）+ `poe2brain` `1.0.0` 规则数据库（`Conquerors of Wraeclast`）。
 > **目标画像**：Xbox 主机手柄玩家、暗影（Shadow）开局、已排除高操作切换负担的 ③ 刺客陷阱，采用「**Lv.1–21 双持匕首 + 双手陷阱双修试玩 → Lv.22 一试炼三选一拍板（④ 渗透者陷阱 / ① 刺客毒匕首 / ② 渗透者毒匕首）**」零沉没成本路线。
 
@@ -14,7 +14,8 @@
 | **2. 物品过滤器覆盖与 1.0 语法合规** | `05-filters/poe2_1.0.0_assassin_poison_leveling.filter` | ⚠️ **高风险缺口** | ① 现有开荒过滤器仅针对匕首编写，**完全没有 `Class == "Traps"` 高亮规则**；<br>② 继承自 `0.5.5` 模板的 `Class "Shields"`（1.0 已拆分为 `Tower Shields / Crest Shields / Targes`）及已移除的 `Vision Rune` / 4 种 `Omen of Chaotic *` 会导致 **PoE2 1.0 客户端加载报错**。 | 新建双修开荒过滤器 [poe2_1.0.0_xbox_shadow_day1_leveling.filter](poe2_1.0.0_xbox_shadow_day1_leveling.filter)，新增全部 13 种双手陷阱与 `Incense Trap` 高亮，剔除已移除物品并修正盾牌分类，已通过 `poe2_filter_validate`（`valid: true`, `0 errors`, `0 warnings`；`05-filters/` 下两份旧过滤器亦已同步完成 1.0 规则修复并通过校验）。 |
 | **3. 商店检索正则** | `03-builds/*cheatsheet_zh.md` | ⚠️ **主机端偏长** | 现有速查卡的陷阱检索正则长达 130+ 字符，匕首正则长达 118 字符，Xbox 手柄直接输入成本过高。 | 调用 `poe2_regex`（`1.0.0`）压缩出 **4 条 28–93 字符短正则**（跑速鞋 46 字符、匕首 33 字符、生命抗性 28 字符、双手陷阱 93 字符），均通过零漏判校验。 |
 | **4. 战前双修属性与技能对齐** | `03-builds/poe2_1.0.0_assassin_leveling_wheelchair_zh.md`<br>`03-builds/poe2_1.0.0_infiltrator_trap_leveling_zh.md` | ✅ **完全兼容** | 暗影初始属性 `7 力 / 11 敏 / 11 智`，`Viper Strike` 与 `Freezing Trap` / `Concussive Trap` 20 级满级均需 **86 敏 / 86 智**（13 级需 `51 敏 / 51 智`），前 21 级**敏智对半点** 100% 通用，零洗点切换。 | 已写入 Day 1 手册第三节双修执行表。 |
-| **5. 1.0 未知数与开服首测项** | `TODO_1.0_POST_JSON.md` | ⚠️ **开服必测 2 项** | ① **① 刺客毒匕首**：22 级点出 `Lethal Venom` 后，在 1.0 基础毒 4 秒（加速后 ~3.08 秒）规则下是否锁死双持副手 / `Virulent Burst`；<br>② **跨升华切换（刺客 ↔ 渗透者）**：官方 1.0.0 PN 未写明具体入口 NPC 与金币消耗，若从渗透者过渡后再转刺客终局，需在 Act 2–3 确认切换成本。 | 已在 Day 1 手册第五节给出即时止损预案（若 `Lethal Venom` 锁层变慢，当场改点 `Reaper's Touch` 或切渗透者）。 |
+| **5. 1.0 未知数与开服首测项** | `TODO_1.0_POST_JSON.md` | ⚠️ **开服必测 3 项** | ① **① 刺客毒匕首**：22 级点出 `Lethal Venom` 后，在 1.0 基础毒 4 秒（加速后 ~3.08 秒）规则下是否锁死双持副手 / `Virulent Burst`；<br>② **跨升华切换（刺客 ↔ 渗透者）**：官方 1.0.0 PN 未写明具体入口 NPC 与金币消耗，若从渗透者过渡后再转刺客终局，需在 Act 2–3 确认切换成本；<br>③ **`Prospero's Blade` 硬币词缀池**：开服确认完整硬币词缀表与交易规则。 | 已在 Day 1 手册第一/五节对齐必测项并给出即时止损预案（若 `Lethal Venom` 锁层变慢，当场改点 `Reaper's Touch` 或切渗透者）。 |
+| **6. 暗影 1.0 天赋树与洗点路线** | `03-builds/poe2_1.0.0_assassin_passive_tree_zh.md` | ✅ **已就绪** | 官方 1.0.0 preview `data.json`（`73854d1`）已提取完毕，需将 Lv.1–21 零洗点起手与 2 大基石雷区直连进 Day 1 手册，避免开服查多份文档。 | 已在 `06-day1/README.md` 顶部、第三节与第五节拍板表接入直达入口与起手速查。 |
 
 ---
 
@@ -32,6 +33,8 @@
 ## 三、开服后（Day 1 → Day 2）闭环动作清单
 
 1. **Pre-Launch（`12-11 15:00 CST` 预下载后）**
+   - [x] 已于 `2026-12-11` 完成双修过滤器开服前终检：将 `Tier S_PLUS` 中 `Rune of Acrobatics` 同步更名为 1.0 正式名 **`Rune of Liberation`**，为模块 2T-C / 5 / 8 补齐 `Rarity <= Rare` 防止截胡传奇武器与传奇护符，并确认全规则覆盖（`Crone Knife / Simple Dagger / Skinning Knife`、全 `Traps` + `Incense Trap`、`Frayed Shoes` 传奇与机会石白底、`Storm/Glacial/Iron/Body/Mind Rune`、`Lesser Essence of Abrasion`、Lv.16 做装 5 种通货与 `Katla's Gloom`），`poe2_filter_validate` 通过（`valid: true`, `56 blocks`, `0 errors`, `0 warnings`）。
+   - [x] 工具链边界已确认（`2026-12-11`）：`poe2brain` `0.4.2` + `1.0.0` 基础规则/天赋树数据已就绪；上游 `PoB2` 引擎树（`0_5`）与 1.0 暗影技能/武器白字面板待上游同步，Day 1 战役执行与过滤/正则均不受阻塞。
    - [ ] 将 [poe2_1.0.0_xbox_shadow_day1_leveling.filter](poe2_1.0.0_xbox_shadow_day1_leveling.filter) 上传至 PoE 官网个人主页并设为绑定同步。
    - [ ] 若 1.0 完整 JSON 解包放出 20+ 新增匕首/陷阱基底名称，可按需追加至过滤器模块 2 / 模块 2T 高亮列表（当前模块 4 与模块 2T-B 已内置全基底兜底高亮，不更新也不漏掉）。
 2. **Lv.1–21（Act 1 实战验证）**

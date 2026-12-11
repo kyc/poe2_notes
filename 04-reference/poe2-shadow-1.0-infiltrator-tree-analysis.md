@@ -3,8 +3,8 @@
 > *"Wraeclast holds many secrets, begging to be stolen."*
 > *「瑞克拉斯特藏着无数秘密，等着被偷走。」*
 
-> **数据来源**：官方 1.0 升华天赋树说明（`poe_2_1_0.md`）
-> **交叉验证**：poe2brain 0.5.5 机制库 + 1.0.0 官方 Patch Notes 原文
+> **数据来源**：官方 1.0.0 preview 天赋树导出（`poe2-skilltree-1.0/data.json`，commit `73854d1`）+ 官方 1.0 升华树 4K 原图
+> **交叉验证**：poe2brain 0.5.5 机制库 + 1.0.0 官方 Patch Notes 原文（已核验全部 8 大点 + 10 小点拓扑与数值，并修正 `Izaro's Prototype` 与 `Dart Traps` 正式版数值）
 
 ---
 
@@ -13,24 +13,36 @@
 从**右侧起始节点（Root）**出发，渗透者升华树分为 **4 条主要分支**，其中**底部三条并行目标路径最终共同汇聚**至终极节点 `The Grand Heist`。
 
 ```text
-[升华起始点 (Root)]
+[升华起始点 (Root, 45406)]
  │
- ├── (小点) ──▶ [Stolen Sight] ──▶ (小点) ──▶ [Perfect Crime]        致盲/替罪羊分支
+ ├── (小点: +15% 致盲效果) ──▶ [Stolen Sight] ──▶ (小点: 分身 +20% 生命) ──▶ [Perfect Crime]   致盲/替罪羊分支 (4 点)
  │
- ├── (小点) ──▶ [Leave No Trace]                                     火焰范围引爆分支
+ ├── (小点: 引爆范围 +10%) ──▶ [Leave No Trace]                                                火焰范围引爆分支 (2 点)
  │
- ├── (小点) ──▶ [Expert Planning]                                    冷却回复与充能次数分支
+ ├── (小点: +8% 冷却回复) ──▶ [Expert Planning]                                                冷却回复与充能分支 (2 点)
  │
  └── [盗窃目标汇聚分支]
-      ├── (小点) ──▶ [Target: Maligaro's Workshop]  ──▶ (小点) ──┐
-      ├── (小点) ──▶ [Target: The Lord's Labyrinth] ──▶ (小点) ──┼──▶ [The Grand Heist]
-      └── (小点) ──▶ [Target: Cadigan's Forge]      ──▶ (小点) ──┘     （三选一）
+      ├── (小点: +15% 穿刺幅度) ──▶ [Target: Maligaro's Workshop]  ──▶ (小点: +15% 穿刺幅度) ──┐
+      ├── (小点: +20% 危险物伤) ──▶ [Target: The Lord's Labyrinth] ──▶ (小点: +20% 危险物伤) ──┼──▶ [The Grand Heist]
+      └── (小点: +5% 最大护罩)  ──▶ [Target: Cadigan's Forge]      ──▶ (小点: +5% 最大护罩)  ──┘     （三选一）
 ```
 
-> **结构要点**：
-> - 四条分支**各自都有小点前置**，包括 `Expert Planning`。
-> - 底部三条 Target 路径是**并行**关系，各自由「小点 → Target → 小点」组成，**汇聚**到 `The Grand Heist`。
-> - `The Grand Heist` 是**三选一**终极奖励，不是三个都拿。
+> **结构要点（官方 1.0 JSON 全量核实）**：
+> - 四条分支**各自都有小点前置**，包括 `Expert Planning`（前置小点额外提供 **+8% CDR**，与大点合计 **38% CDR**）。
+> - 底部三条 Target 路径是**并行**关系，各自由「小点 → Target → 小点」组成，**汇聚**到 `The Grand Heist`（全树共 8 大点 + 10 小点 = **18 点**）。
+> - `The Grand Heist` 是**三选一**单点多选（`isMultipleChoiceVariant: true`），不是三个都拿。
+
+### 升华前置小点全表（10 个小点 · 官方 1.0 JSON 实测）
+
+| 节点 ID | 名称 | 数值 | 所在连线 |
+|---|---|---|---|
+| `1894` | Blind Effect | **15% 提高致盲效果**（同步放大 `Stolen Sight` 三围） | Start → `Stolen Sight` |
+| `60377` | Shade Life | **Shade 暗影分身 +20% 最大生命** | `Stolen Sight` → `Perfect Crime` |
+| `30803` | Detonator Area | **引爆（Detonator）技能 +10% 效果范围** | Start → `Leave No Trace` |
+| `36668` | Cooldown Recovery Rate | **+8% 冷却回复速度**（与大点合计 **38% CDR**） | Start → `Expert Planning` |
+| `4991` / `37563` | Impale Effect（前后各 1 个） | **各 +15% 穿刺幅度**（单线合计 +30%） | Start → `Maligaro's Workshop` → `The Grand Heist` |
+| `56451` / `43555` | Hazard Damage（前后各 1 个） | **各 +20% 危险物伤害**（单线合计 +40%） | Start → `The Lord's Labyrinth` → `The Grand Heist` |
+| `13317` / `49902` | Runic Ward（前后各 1 个） | **各 +5% 最大符文护罩**（单线合计 +10%） | Start → `Cadigan's Forge` → `The Grand Heist` |
 
 ### 升华点预算
 
@@ -152,15 +164,15 @@
 
 **背景文本**：*"A good thief improvises. A great thief never has to."*（「好的盗贼临场发挥，伟大的盗贼从不需如此。」）
 
-> **这是渗透者最通用的节点**，但**需要 2 点**（1 个小点前置 + 节点本身）。
+> **这是渗透者最通用的节点**，需要 **2 点**（前置小点 **+8% CDR** + 大点 **+30% CDR & +1 充能**，合计 **+38% CDR**）。
 >
 > 服务对象：
-> - **Dart Traps**：基础 5 次使用 → **6 次**（+20% 循环容量）
-> - **Scapegoat**：3 秒冷却 → 更快
-> - **Izaro's Prototype**：脉冲频率受冷却恢复影响（技能描述明写）
-> - 任何有冷却的非瞬发技能
+> - **Dart Traps**：基础 **6 次使用**（1.0 JSON 实测）→ **7 次**
+> - **Scapegoat**：3 秒冷却 → 更快（~2.17s）
+> - **Izaro's Prototype**：脉冲频率受冷却恢复影响（基础 2.5s → **~1.81s**）
+> - 任何有冷却的非瞬发技能（`震荡陷阱` 3→4 充能、`冰霜陷阱` 2→3 充能）
 >
-> **性价比**：2 点换 30% CDR + 全技能 +1 充能。
+> **性价比**：2 点换 **+38% CDR** + 全非瞬发技能 +1 充能。
 > 加成本身很强，但**前置小点让它的优先级下降**——如果预算是 8 点且只能选一条分支走满，
 > 通常优先「致盲分支（4）+ 单条盗窃路径（4）」而不是拆出来点这个。
 
@@ -221,13 +233,13 @@
 **背景文本**：*"Izaro's imperial heart sought to build the ultimate trial. His trap-laden garden must hold many forgotten tools of great challenge."*
 （「伊泽洛的帝王之心渴望建造终极试炼。他那布满陷阱的花园里，必定藏着许多被遗忘的强力工具。」）
 
-> **赋予技能：Dart Traps**
+> **赋予技能：Dart Traps（1.0 官方 JSON 实测更新）**
 >
 > | 项目 | 内容 |
 > |---|---|
 > | 类型 | **Attack** |
-> | 标签 | Trigger, Projectile, Hazard |
-> | 基础属性（Lv 18） | 冷却 **0.40s（5 次使用）** / 攻击伤害 **120%** / 需求等级 **78** |
+> | 标签 | Trigger, Projectile（1.0 JSON 已移除 `Hazard` 标签） |
+> | 基础属性 | 冷却 **0.30s（6 次使用）**（原预览 0.40s / 5 次）；攻击伤害 **40%（Lv 1）→ 120%（Lv 18）** |
 >
 > **技能描述**：当你的 **Hazards** 被激活时 **Trigger（触发）** 此技能，以**十字形态**发射带有致残与中毒效果的飞镖。
 >
@@ -240,9 +252,9 @@
 > **品质额外效果**：`0(0-20)%` 提高 **Maim 效果**
 
 **为什么这是渗透者的核心输出节点**：
-- **0.40 秒冷却 + 5 次使用** = 2 秒内可打 5 轮
-- 由 Hazard 引爆触发 → 与 `Izaro's Prototype` 的 2 秒脉冲**完美对齐**
-- 4 投射物 × 5 次 = **20 发飞镖 / 2 秒**，每发都中毒 + 致残
+- **0.30 秒冷却 + 6 次使用**（点 `Expert Planning` 后 **7 次**）= 1.8 秒内可打 6 轮，触发频次与充能上限均较早期预览加强
+- 由 Hazard 引爆触发 → 与 `Izaro's Prototype` 的周期脉冲联动
+- 4 投射物 × 6 次 = **24 发飞镖 / 1.8 秒**，每发都中毒 + 致残
 - 配合 1.0 中毒持续 **4 秒** → 毒层可持续叠满
 
 ---
@@ -363,29 +375,30 @@ Remnant 可 Overflow Runic Ward
 
 ---
 
-#### 选项 2：技能 Izaro's Prototype（伊泽洛原型）
+#### 选项 2：技能 Izaro's Prototype（伊泽洛原型 · 1.0 JSON 重大数值勘误）
 
 | 项目 | 内容 |
 |---|---|
 | 类型 | **Totem** |
 | 标签 | AoE, Duration, Nova |
-| 基础属性（Lv 18） | 消耗 **78 魔力** / 需求等级 **78** |
+| 基础属性 | 消耗 **13 魔力（Lv 1）→ 78 魔力（Lv 18，需求 78 级）** |
 
 **技能描述**：升起伊泽洛原型 **Totem（图腾）**，将你的 **Hazards** 保持在**静止状态**，防止其被敌人 **Triggered（触发）**。图腾会周期性释放**脉冲（Pulse）**，引爆并 **Rearming（重新武装）** 这些 Hazards。
 
-| 项目 | 数值 |
+| 项目 | 数值（1.0 官方 JSON 实测） |
 |---|---|
 | Totem 持续时间 | **10 秒** |
 | 上限 | **1 个** |
 | Totem 元素抗性 | **+55% 所有 Elemental Resistances** |
 | Totem 混沌抗性 | **+25% Chaos Resistance** |
 | 脉冲半径 | **4 米** |
-| 脉冲频率 | **每 2 秒一次** |
+| 脉冲频率 | **每 2.5 秒一次**（原预览 2 秒；吃 `Expert Planning` 38% CDR → **~1.81 秒**） |
 | 冷却恢复词缀 | **同样适用于脉冲频率** |
+| **引爆伤害惩罚（新增）** | **被脉冲引爆的 Hazards 造成 30% less 伤害**（`Detonated Hazards deal 30% less Damage`） |
 
 **品质额外效果**：`+0(0-2)` 秒 Totem 持续时间
 
-> **这是「接管 Hazard 状态机」的唯一手段**。
+> **重大数值勘误（2026-12-10）**：1.0 官方 JSON 相比早期 4K 预览图，将脉冲间隔从 `2.0s` 调整为 **`2.5s`**，并新增 **`Detonated Hazards deal 30% less Damage`**。它依然是「接管 Hazard 状态机」与持续喂给 `Dart Traps` 触发的唯一升华手段，但在计算**单次脉冲陷阱伤害**时必须按 **0.7× 系数**扣减（不影响 `Dart Traps` 本体伤害，且主动 `Detonate` 爆发时仍应先于插图腾或避开图腾的 30% less 惩罚）。
 >
 > 1.0 对 Hazard 的重做（PN 原文）：
 > - Hazards **只有在已装填（armed）时才能被触发**
@@ -407,13 +420,13 @@ Remnant 可 Overflow Runic Ward
 
 **技能描述**：一名**杰作级维里西姆哨卫（Masterwork Verisium Sentry）**将伴随你，赋予你**随机的符文词缀（Runic Modifiers）**。赋予的词缀会在**切换区域时随机变化**。
 
-| 符文词缀数量 | 几率 |
-|---|---|
-| 1 条 | **52%** |
-| 2 条 | **35%** |
-| 3 条 | **13%** |
+| 符文词缀数量 | Lv 1 几率（1.0 JSON） | Lv 18 几率（4K 预览） |
+|---|---|---|
+| 1 条 | **60%** | **52%** |
+| 2 条 | **30%** | **35%** |
+| 3 条 | **10%** | **13%** |
 
-**期望值** = 1×0.52 + 2×0.35 + 3×0.13 = **1.61 条符文词缀**
+**期望值**：Lv 1 = **1.50 条** → Lv 18 = **1.61 条**符文词缀（随技能等级缩放）。
 
 > **赌博型节点**：每张图随机强度，无法围绕它做构筑，但理论上限（3 条符文词缀）很高。
 
@@ -429,17 +442,17 @@ Remnant 可 Overflow Runic Ward
 ```
 
 **收益**：
-- **Stolen Sight**：致盲在场时 +20% more 命中 / +20% more 闪避 / +30% 提高暴击率；致盲敌人暴击率 -30%
-- **Dart Traps**：0.4s / 5 次，4 投射物，中毒 + 残废
-- **Izaro's Prototype**：每 2 秒自动引爆+重装 Hazard
-- **Scapegoat**：20% 伤害转移给 1433 生命 Shade
+- **Stolen Sight**：致盲在场时 +20% more 命中 / +20% more 闪避 / +30% 提高暴击率（前置小点 +15% 致盲效果同步放大三围）；致盲敌人暴击率 -30%
+- **Dart Traps**：0.30s / 6 次，4 投射物，中毒 + 残废
+- **Izaro's Prototype**：每 2.5 秒自动引爆+重装 Hazard（引爆伤害 30% less，但持续触发无减伤的 Dart Traps）
+- **Scapegoat**：20% 伤害转移给 Shade（前置小点 +20% Shade 生命）
 
 **核心循环**：
 ```
 放 Izaro 图腾（10 秒）
-  → 每 2 秒脉冲引爆 Hazard
-  → Dart Traps 触发（5 次 / 0.4s）
-  → 20 发飞镖 / 2 秒，中毒 + 残废
+  → 每 2.5 秒脉冲引爆 Hazard（30% less）并强制重装
+  → Dart Traps 触发（6 次 / 0.30s）
+  → 24 发飞镖 / 1.8 秒，中毒 + 残废
   → 被击时 Scapegoat 造 Shade，转移 20% 伤害
 ```
 
@@ -495,7 +508,7 @@ The Grand Heist                                (1 点)
 ```
 **合计 8 点，刚好用满。**
 
-**收益**：Dart Traps 从 5 次变 **6 次**，Izaro 脉冲更快，30% CDR 全面受益。
+**收益**：Dart Traps 从 6 次变 **7 次**，Izaro 脉冲从 2.5s 提速至 **~1.81s**，合计 **38% CDR**（含小点 +8%）全面受益。
 
 ---
 
@@ -547,8 +560,8 @@ The Grand Heist                                (1 点)
 
 | 项目 | 数值 |
 |---|---|
-| 冷却 | **0.40s（5 次）** |
-| 攻击伤害 | **120%** |
+| 冷却 | **0.30s（6 次）**（1.0 JSON 实测，原预览 0.40s / 5 次） |
+| 攻击伤害 | **40%（Lv 1）→ 120%（Lv 18）** |
 | 投射物 | **4 个，环形** |
 | 命中效果 | 中毒 + 残废 |
 | 触发条件 | Hazard 被激活 |
@@ -559,7 +572,8 @@ The Grand Heist                                (1 点)
 |---|---|
 | 持续时间 | **10 秒** |
 | 上限 | **1 个** |
-| 脉冲间隔 | **每 2 秒** |
+| 脉冲间隔 | **每 2.5 秒**（1.0 JSON 实测，原预览 2 秒；吃 38% CDR → ~1.81s） |
+| 脉冲引爆修正 | **Detonated Hazards deal 30% less Damage**（1.0 JSON 新增） |
 | 脉冲半径 | **4 米** |
 | 抗性 | +55% 元素 / +25% 混沌 |
 
@@ -614,7 +628,7 @@ The Grand Heist                                (1 点)
 
 ### ⑥ 8 点预算 vs 4 条分支
 
-全点满需 **10 点以上**（单路径配置下），预算只有 8 点。**必须放弃至少一条分支。**
+单路径全分支需 **12 点**（全树 18 点），预算只有 8 点。**必须放弃至少一条分支。**
 
 ---
 
@@ -628,17 +642,15 @@ The Grand Heist                                (1 点)
 | Cadigan's Forge（每 5 点换算） | 官方升华树说明 | **高** |
 | Neurotoxin 完整规则 | 官方升华树说明 | **高** |
 | Spectral Impale（60% / 1.5 米） | 官方升华树说明 | **高** |
-| Dart Traps（0.4s / 5 次 / 4 投射物） | 官方升华树说明 | **高** |
-| Izaro's Prototype 完整数值 | 官方升华树说明 | **高** |
-| Cadigan's Masterwork（52/35/13） | 官方升华树说明 | **高** |
+| Dart Traps（0.30s / 6 次 / 4 投射物） | **官方 1.0.0 preview `data.json`** | **极高** |
+| Izaro's Prototype（2.5s 脉冲 / 30% less 引爆伤） | **官方 1.0.0 preview `data.json`** | **极高** |
+| Cadigan's Masterwork（Lv 1 60/30/10 → Lv 18 52/35/13） | 官方 1.0.0 `data.json` + 4K 图 | **极高** |
 | Runic Ward 机制定义 | poe2brain 0.5.5 词库 | **高** |
 | Conductive Runes 是 Hazard | poe2brain 0.5.5 实测 | **高** |
 | Remnants of Kalguur 1.0 改动 | 1.0 PN 原文 | **高** |
 | 穿刺不能同时提取 | 1.0 PN 原文 | **高** |
 | 致盲来源被移除 | 1.0 PN 原文 | **高** |
-| 各分支小点前置（含 Expert Planning） | 用户核对官方图确认 | **高** |
-| 升华点消耗推算 | 按「每节点 1 点」推断 | **中** |
-| 小点具体数值 | 未提供 | **无** |
+| 各分支全部 10 个前置小点数值与拓扑（全树 18 点） | **官方 1.0.0 preview `data.json`（`73854d1`）** | **极高** |
 | Soul Contracts 类系统 | 渗透者树中无此节点 | — |
 
 > **术语说明**：本文件所有游戏术语保留英文原文并附中文译名，以便对照游戏内文本。

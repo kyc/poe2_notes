@@ -29,7 +29,7 @@ Jungroan 在 12 月 9 日发布的《Cluster Trap - The Strongest Attack in PoE 
 3. **1.0 三重穿刺引爆乘区（合计 `15,069%`）**：
    * **中毒强化穿刺（Poison-enhanced Impales）**：额外抽取 **`100%`** 存储穿刺伤害作为 1.5m 范围爆炸；
    * **感电穿刺（Electrified Impales）**：LA 试玩会实测同样为额外 **`100%`** 存储穿刺伤害；
-   * **幽魂穿刺（`Spectral Impale`，渗透者升华核心）**：额外 **`60%`** 存储穿刺伤害。
+   * **幽魂穿刺（`Spectral Impale`，渗透者升华核心）**：额外 **`60%`** 存储穿刺伤害。⚠️ **导出复核**：官方导出中 `Target: Maligaro's Workshop` 节点文本只写「Impales inflicted are Spectral」，**未载 60% 数值**——60% 出处须技能/关键字面板或实机，算式引用须标未实锤（见 [天赋树 Review](poe2_1.0.0_tree_review_zh.md)）。
    * 三者叠加使存储穿刺抽出倍率达到 **`3.6×`**（`1 + 1.0 + 1.0 + 0.6`）：
      $$\text{单发总效能} = 2,636\% + 3,453\% \times 3.6 = 15,069\%$$
 
@@ -59,4 +59,4 @@ Jungroan 在 12 月 9 日发布的《Cluster Trap - The Strongest Attack in PoE 
 | :--- | :--- | :--- | :--- | :--- |
 | **`Cluster Trap` 堆 AoE 重叠机制** | 堆范围扩大只增加单颗爆炸半径、不扩大 15 颗弹丸散布 | 我方已在 `assassin_trap_leveling_zh.md` 第 5.6 节与第 11 节标注 | **已落地**：作为 Act 5 超大体型 Boss 物理武器兜底选项 | `[x]` 已蒸馏<br>（12-08） |
 | **陷阱触发 `Herald of Ice` & `Null Trap` 清图** | 陷阱触发捷光环；41 级 `Null Trap` 3.2m 爆炸清图 | 我方已在刺客陷阱指南与速查卡标注 | **已落地**：保留为 Act 3–4 备选清图方案 | `[x]` 已蒸馏<br>（12-08） |
-| **20 级 `Cluster Trap` 三重穿刺核爆体系（`15,069%`）** | 依赖 **渗透者 `Spectral Impale`（60%）** + 感电穿刺（100%）+ 中毒穿刺（100%），主打纯物理高穿刺陷阱 | 我方当前 ④ 渗透者陷阱指南（`03-builds/poe2_1.0.0_infiltrator_trap_leveling_zh.md`）主打**冰冻震荡 + 飞镖塔防**，尚未开发纯物理 `Cluster Trap` 终局/52+ 路线 | **极高价值待观察**：完全契合我方 ④ 渗透者升华方向（吃满 `Spectral Impale` 60% 乘区）；等作者**明天发布完整攻略**并核对 1.0 正式宝石数值后，决定作为 ④ 渗透者 52+ 进阶流派蒸馏合入 | `[ ]` 等待次日完整攻略 |
+| **20 级 `Cluster Trap` 三重穿刺核爆体系（`15,069%`）** | 依赖 **渗透者 `Spectral Impale`**（口述 60%，导出 Workshop 节点文本无此数值）+ 感电穿刺（100%，仅 LA 试玩口述）+ 中毒穿刺（100%，PN L689 实锤为等同存储伤的不可缩放副伤），主打纯物理高穿刺陷阱；导出另实锤暗影区穿刺专精簇（`Vivisection` +5 最大层、`Torturer's Thrill` 抽取 ramp、15% 额外抽取小点）可支撑该投资方向 | 我方当前 ④ 渗透者陷阱指南（`03-builds/poe2_1.0.0_infiltrator_trap_leveling_zh.md`）主打**冰冻震荡 + 飞镖塔防**，尚未开发纯物理 `Cluster Trap` 终局/52+ 路线 | **极高价值待观察**：完全契合我方 ④ 渗透者升华方向（吃满 `Spectral Impale` 60% 乘区）；等作者**明天发布完整攻略**并核对 1.0 正式宝石数值后，决定作为 ④ 渗透者 52+ 进阶流派蒸馏合入 | `[ ]` 等待次日完整攻略 |

@@ -11,9 +11,9 @@
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **1–5** | Act 1 前段 | **3 孔**：`Viper Strike` — `Deadly Poison I` + `Escalating Poison` | `Shroud`（1 级位移/进潜行）；可选 **`Ethereal Knives`**（1 阶，仅作 Boss 潜行补穿刺爆发插件） | 过路天赋**敏/智对半点** | 凑**两把 `Glass Shank`（1 级）**立刻双持（+50% 总伤，+1 毒层）；**海滩白嫖技巧**：捡第一把匕首后先不装备，点「在检查点复活」可再领一把直接双持 |
 | **6–15** | Act 1 后段 | **3 孔**：同上（6 级可选 `Blade of Night` 补前期 AoE） | **10 级**：开 `Plague Bearer`（4 阶，**不占 Spirit**） | 过路天赋继续**敏/智对半点**；拿 `Crowbell` + `Una's Lute`（4 点武器套） | **6 级**副手换 `Crone Knife`（**4% 物理吸蓝**基底解决蓝耗） |
-| **16–25** | Act 2 前段 | **4 孔（25 级质变）**：`Viper Strike` — `Deadly Poison II` + `Escalating Poison` + **`Swift Affliction II`**（1.0 新增 30% more 毒幅度） | `Plague Bearer` 常驻存毒；`Poison Trap`（22 级，**仅限第二武器套装备陷阱时可选**） | **~22 级一试炼（塞克玛）**：直接拿 **2 点升华**，点出【小点】+ **`Lethal Venom`**（⚠️ **开服实测**：若锁死双持副手/`Virulent Burst` 导致手感变差，先改点 `Reaper's Touch` 或切渗透者 `Maligaro's Workshop` 过渡）；武器套 I 点中毒幅度/攻速 | **16 级**换双 `Skinning Knife`（`1.65 APS` 高攻速）；避开 `Moon Dagger` |
+| **16–25** | Act 2 前段 | **4 孔（25 级质变）**：`Viper Strike` — `Deadly Poison II` + `Escalating Poison` + **`Swift Affliction II`**（1.0 新增 30% more 毒幅度） | `Plague Bearer` 常驻存毒；`Poison Trap`（22 级，**仅限第二武器套装备陷阱时可选**） | **~22 级一试炼（塞克玛）**：直接拿 **2 点升华**，点出【+12% 毒幅度】+ **`Lethal Venom`**（1.0 JSON 加强至 **50%/16s**；⚠️ 仍需开服实测双持是否锁层，卡手先改点 `Reaper's Touch` 或切渗透者过渡）；武器套 I 点中毒幅度/攻速 | **Lv.16 集中做装节点（参考 Lazy/ZiggyD）**：换双 `Skinning Knife`（`1.65 APS`）点金+崇高+打孔（避开 `Moon Dagger`）；Lv.10 `Simple Dagger` 可用 `Lesser Essence of Abrasion` 过渡 |
 | **26–35** | Act 2 后段 → Act 3 | **4 孔**：刷图可把 `Swift Affliction II` 换 `Bursting Plague`（尸爆） | **26 级**：开 **`Herald of Plague`**（30 Spirit，全毒扩散质变）；**31 级**：装 **`Despair`**（-25% 混沌抗） | **二试炼（2 点，可选）**：潜行分支【小点】→ **`Elusive Shade`**（受击进潜行，单次偏斜 40% 减免）；武器套 II 点诅咒范围/效果 | **27 级**换 `Engraved Knife` → **33 级**换 `Obsidian Dagger`；插 **`Mind Rune`**（5–8% 吸蓝）+ **`Body Rune`**（5–8% 吸血） |
-| **36–52** | Act 3 后段 → Act 4 | **5 孔**：`Viper Strike` — `Deadly Poison II` + `Escalating Poison` + `Swift Affliction II` + **`Withering Touch`**（1.0 移除 25% less 惩罚，自动叠 10 层枯萎） | **36 级拿满 60 Spirit**：双开 `Herald of Plague`（30）+ **`Withering Presence`**（30，自动光环叠枯萎）或 **`Ghost Dance`**（30，受击瞬回 ES 防猝死） | **三试炼（2 点，可选）**：收割分支【小点】→ **`Reaper's Touch`**（对传奇常驻 **15% more 伤害** + 刷图处决白/蓝怪） | 避开 39 级 `Bloodletting Dagger`；**45 级**换 `Mail Breaker` → **49 级**换双 `Kris Knife`（`1.65 APS`） |
+| **36–52** | Act 3 后段 → Act 4 | **5 孔**：`Viper Strike` — `Deadly Poison II` + `Escalating Poison` + `Swift Affliction II` + **`Withering Touch`**（1.0 移除 25% less 惩罚，自动叠 10 层枯萎） | **36 级拿满 60 Spirit**：双开 `Herald of Plague`（30）+ **`Withering Presence`**（30，自动光环叠枯萎）或 **`Ghost Dance`**（30，受击瞬回 ES 防猝死） | **三试炼（2 点，可选）**：收割分支【对传奇 +20% 暴伤】→ **`Reaper's Touch`**（对**稀有与传奇**常驻 **15% more 伤害** + 刷图处决白/蓝怪） | 避开 39 级 `Bloodletting Dagger`；**45 级**换 `Mail Breaker` → **49 级**换双 `Kris Knife`（`1.65 APS`） |
 | **52–65+** | Act 5–6 → 终局 | **5 孔**（52 级可升 `Acute Affliction` 替换 `Swift Affliction II`） | 同上；开 `Withering Presence` 时主技能 `Withering Touch` 可换 `Bursting Plague` | **四试炼（2 点，终局）**：集齐 8 点升华（留 2 点机动，或直接衔接终局 `Eclipse` 转型） | **52 级** `Parrying Dagger` → **56 级** `Arcane Dirk` → **65 级** `Cinquedea`；主手插 **`The Idol of Thruldana`**（**+1 毒层上限**） |
 
 ---
@@ -105,8 +105,8 @@
 2. **Boss 战四步节奏（切忌贪刀）**：
    * **起手**：先丢 `Despair`（等 1 秒诅咒生效，降 25% 混沌抗）→ 远距离点 Boss 冲刺起手，连打 2–3 下叠满毒层。
    * **维持**：撤开走位等毒烧，**每 4 秒内至少补 1 刀**即可不断毒。
-   * **白赚爆发与保命**：Boss 抬手放大招时按 **`Shroud`**（1 级瞬发打断后摇 + 致盲 Boss + 进潜行），躲开后立刻接 `Viper Strike` 触发**伏击（Ambush）**，接下来 3 次近战攻击全部额外引爆 `Virulent Burst`。
-   * **可选进阶爆发插件（Boss 已中毒时）**：在 **`Shroud`** 进潜行后、接 `Viper Strike` 前，中间穿插 **1–2 发 `Ethereal Knives`（虚空之刃）**——它是唯一潜行释放**不打破潜行**的技能（双持多 35% 投射物，自带高额穿刺幅度，潜行形态挂幽魂穿刺）；随后立刻按 **`Viper Strike`** 破隐伏击，一刀同时触发 **Shade 复制 + 3 次 `Virulent Burst` 赋能 + 1.0 中毒目标抽穿刺 1.5m 二次爆炸**。纯零天赋投资白嫖，高血量 Boss 嫌手忙可直接跳过。
+   * **白赚爆发与保命**：Boss 抬手放大招时按 **`Shroud`**（1 级瞬发打断后摇 + 致盲 Boss + 进潜行），躲开后立刻接 `Viper Strike` 触发**伏击（Ambush）**，接下来 3 次近战攻击全部额外引爆 `Virulent Burst`（注：纯赶路按 `Shroud` 落地需**手动普攻一下破隐**才能正常跑冷却，参考恶魔猫）。
+   * **可选进阶爆发插件（Boss 已中毒时）**：在 **`Shroud`** 进潜行后、接 `Viper Strike` 前，中间穿插 **1–2 发 `Ethereal Knives`（虚空之刃，可连 `Multishot I` + `Brutality I/II`——1.0 PN 实锤不再禁止混沌伤，参考 GuyThatDies/ZiggyD）**——它是唯一潜行释放**不打破潜行**的技能（双持多 35% 投射物，自带高额穿刺幅度，潜行形态挂幽魂穿刺）；随后立刻按 **`Viper Strike`** 破隐伏击，一刀同时触发 **Shade 复制 + 3 次 `Virulent Burst` 赋能 + 1.0 中毒目标抽穿刺 1.5m 二次爆炸**。纯零天赋投资白嫖，高血量 Boss 嫌手忙可直接跳过。
    * **收尾**：Boss 硬直或换阶段时开启攒满的 **`Plague Bearer`**（释放 6% 存储毒伤并附加一层不占上限的坏死性中毒）；Boss 血量低于 20% 时补满毒层后拉开距离，防止死前自爆。
 
 ---
