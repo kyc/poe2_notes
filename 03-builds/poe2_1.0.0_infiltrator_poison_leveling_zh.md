@@ -35,7 +35,7 @@ poe2db 页面上 `Tier`（宝石阶级）与 `Level`（展示用宝石等级需�
 | **1** | **毒蛇打击（`Viper Strike`）** · Tier 1 | `Dagger` | **全程主力**：清图冲刺 + 叠毒 + 抽取 Boss 身上的幽魂穿刺 |
 | **1** | **虚空之刃（`Ethereal Knives` / EK）** · Tier 1 | `Dagger` | **穿刺供给器**：12 投射物（双持 +35% = 16 发）+ **250% more 穿刺幅度**；潜行释放不破潜且收束弹道 |
 | **1** | **裹尸布（`Shroud`）** · Tier 1 | `Dagger` | **核心功能键**：7 秒瞬发位移打断后摇 + **8m 致盲**（直接触发二升华 `Stolen Sight`）+ 进潜行赋能下 3 刀 `Virulent Burst` |
-| **10** | **瘟疫使者（`Plague Bearer`）** · Tier 4 | 无（不占 Spirit） | 存 6% 毒伤，Boss 战释放打额外一层不占上限的坏死性中毒 |
+| **10** | **瘟疫使者（`Plague Bearer`）** · Tier 4 | 精神占用开服看面板确认（暂按 ~30 精神预留） | 存 6% 毒伤，Boss 战释放打额外一层不占上限的坏死性中毒 |
 | **26** | **瘟疫之捷（`Herald of Plague`）** · Tier 8 | 30 Spirit | **清图质变**：1.0 改为击杀扩散目标身上**全部普通毒** |
 | **31** | **绝望（`Despair`）** · Tier 9 | 无 | **双吃诅咒**：-25% 混沌抗，同时放大 **毒伤 + 幽魂穿刺混沌爆伤 + 神经毒素累积速度** |
 | **36** | **凋零光环（`Withering Presence`）** / **鬼舞（`Ghost Dance`）** | 30 Spirit | 拿满 60 Spirit 后的第二个常驻光环（攻坚选凋零 +50% 易伤，保命选鬼舞受击回 ES） |
@@ -158,7 +158,7 @@ poe2db 页面上 `Tier`（宝石阶级）与 `Level`（展示用宝石等级需�
 *   **Lv.26**：开启 **`Herald of Plague`（30 Spirit）**——1.0 改为击杀扩散全部普通毒，清图质变。
 
 #### Act 2 重点
-1. **10 级已解锁 `Plague Bearer`**（不占 Spirit），现在可常驻存毒，Boss 战在定身窗口内引爆额外补 1 层坏死毒。
+1. **10 级已解锁 `Plague Bearer`**（4 阶精神宝石；精神占用开服看面板确认，暂按 ~30 精神预留），常驻存毒，Boss 战在定身窗口内引爆额外补 1 层坏死毒。
 2. 16 级及时更换双 **`Skinning Knife`（1.65 APS 高速底子）**，避开 20 级冰伤底子 `Moon Dagger`；27 级换 `Engraved Knife`。
 3. 拿齐 Keth / Deshar（+4 武器套天赋）、Valley of the Titans（+1 护符槽）、Spires of Deshar（+10% 闪电抗性，正好打 Act 2 Boss Jamanra）。
 

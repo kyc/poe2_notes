@@ -34,7 +34,7 @@
 > Shades are spectral clones of you. Enemies cannot distinguish between you and your Shades, and will target a Shade as if it were you.
 > Shades cannot move and will not act on their own, but **Ambushing with a Melee Attack will cause your Shades to also perform that Attack if they are in range of a target**.
 > When a Shade performs your Skill, their portion deals **50% less damage**, but is otherwise identical to the portion you perform and is **part of the same Skill use**. Any damage dealt is dealt by **you, not the Shade**.
-> Shades have a default duration of **6 seconds**. You have a default Shade Limit of **3**.
+> Shades have a default duration of **6 seconds**. You have a default Shade Limit of **3**.（关键词页转引，poe2brain 未返回该规则，待核）
 
 ### 2.2 三条必须吃透的推论
 
@@ -70,7 +70,7 @@ Shade 不能走。所以你必须用技能把它**生成在目标附近**：
 - `Shroud` → 在前一个位置生成（需要你先冲到目标旁）
 - `Duplicity` → 在你原本位置生成，然后你传送到敌人背后（Shade 会留在原地，需注意位置）
 - `Into The Shadows` / `Bloodstalker` → 在附近生成
-- `Shadowstep`（新传奇鞋 `Nightwalker` 赋予，26 级解锁）→ 替换翻滚为 `4.3 米` 瞬移法术并在原位留下 1 个 Shade（0 耗蓝、`5.20s` 冷却，潜行下 +53% CDR ≈ `3.40s`）
+- `Shadowstep`（新传奇鞋 `Nightwalker` 赋予，26 级解锁）→ 替换翻滚为瞬移法术并在原位留下 Shade（耗蓝/冷却/潜行 CDR 为预览口径待核）
 
 **这是刺客操作难度的真正来源**：不是资源管理，而是**每 6 秒内要把 3–5 个 Shade 摆到目标附近，然后打出伏击**。
 
@@ -78,12 +78,12 @@ Shade 不能走。所以你必须用技能把它**生成在目标附近**：
 
 | 技能 | Shade 生命 | 触发方式 | 冷却 |
 |---|---|---|---|
-| Into The Shadows | **1433** | 受到命中自动触发 | 8.00s |
+| Into The Shadows | **1433（预览口径待核）** | 受到命中自动触发 | 8.00s |
 | Shroud | — | 主动位移 + 进入潜行 | 7.00s |
 | Shadow Assault | **641** | 第三击（终结打击） | — |
 | Shadow Extraction | **64% 最大生命** | 命中被 Engulf 的敌人 | — |
 | Duplicity | **327** | 格挡/被击时 | — |
-| Bloodstalker | **1433** | 主动进入潜行 | 9.00s |
+| Bloodstalker | **1433（预览口径待核）** | 主动进入潜行 | 9.00s |
 | Shadowstep（`Nightwalker` 传奇鞋赋予） | 待核 | 替换翻滚 `4.3m` 传送并在原位生成（0 耗蓝） | **5.20s**（潜行 `~3.40s`） |
 
 > **关键**：`Shadow Extraction` 的 Shade 生命是「你最大生命的 64%」——这是唯一随角色成长的 Shade，在高生命构筑下远超前几个固定值。此外，12-10 官方实机展示确认 `Prospero's Coins` 亦含 `+Maximum Shades` 词缀；演示画面中「创造分身消耗全部暴击球每球多造 1 个分身 / 分身死亡回暴击球」已由 1.0.0 天赋树 JSON 确认为**涂油专属大点 `Prospero's Due`（`14559`，回球几率为 `20%`）**，非硬币词缀。
@@ -148,7 +148,7 @@ Shade 不能走。所以你必须用技能把它**生成在目标附近**：
 
 | 项目 | 数值 |
 |---|---|
-| 默认上限 | **50**（1.0.0 天赋树 JSON 已确认暗影基础树可再堆 **`+13 Maximum Darkness`**，含大点 `A Debt to Darkness` `+5` 与潜行小点 `+2/+3/+3`；12-10 实机另确认 `Prospero's Coins` 含 **`+5 Maximum Darkness`** 词缀） |
+| 默认上限 | **50（原图/JSON 转引口径待核；基础树可堆上限转引见天赋树指南）** |
 | 自然回复 | **3 点/秒**（来自 `Dark Fortune`；1.0.0 官方 JSON `63282` 终版由早期预览图的 `1/秒` 上调回 `3/秒`） |
 | 与 Rage 互斥 | 有 Rage 时获得 Darkness 会掉 Rage，反之亦然 |
 
@@ -164,7 +164,7 @@ Shade 不能走。所以你必须用技能把它**生成在目标附近**：
 ### 4.3 消耗途径
 
 **1. Dark Fortune（进攻消耗）** `[OCR]`
-> 伏击攻击消耗你**全部** Darkness，每点造成 **2% more 伤害**。
+> 伏击攻击消耗你**全部** Darkness，每点增伤 **2% more**（OCR 单源待核）。
 
 | Darkness 上限 | 满层伏击增伤 |
 |---|---|
@@ -173,7 +173,7 @@ Shade 不能走。所以你必须用技能把它**生成在目标附近**：
 | 60 | +120% more |
 
 **Grim Bargain** 还有一条：`Skills that consume Darkness count as consuming 10% increased amount of Darkness` `[已核实]`
-→ 消耗 50 点算作消耗 **55 点** → 伏击增伤 **110% more**。
+→ 对满额伏击（消耗全部）的折算待核，10% 口径未证。
 
 **2. Cloak of Darkness（防御转化，14 阶 / 60 Spirit 持续增益）** `[已核实]`
 > 激活期间，你消耗的任何 Darkness 都会转化为 **守护（Guard）**，每消耗 1 点获得 **10 点守护**（持续 4 秒）。
@@ -296,12 +296,7 @@ Eclipse 激活（基础约 8.3 秒窗口，含自然回复约 8.5 秒）
 
 > 每秒 +5% 暴击率，上限 +40%，**暴击后重置**
 
-这不是「常驻 +40% 暴击」，而是：
-- 停手 **8 秒** 攒满 40%
-- 打出一发**必定暴击**的技能
-- 归零，重新攒
-
-**最优解**：把它当成「每隔 8 秒一次的保证暴击」。配合：
+这不是「常驻 +40% 暴击」：须先由击杀达到 600 层里程碑，停手本身不积累 Killstreak 层数；里程碑后的爬升随时间进行、暴击即重置。把它当成间歇的暴击爬升窗口。配合：
 - 高暴伤装备（暴击伤害加成在 1.0 里被加强，手套改出暴击率）
 - **Assassin's Mark 的 10 层暴击弱点**
 - 单发高倍率技能（`Shadow Assault` 终结打击 177%、`Viper Strike` 164%）
@@ -371,7 +366,7 @@ Killstreak 1000：`Culling Strike against Unique Enemies, with 100% increased Cu
 |---|---|---|
 | Assassin's Mark（10 层暴击弱点） | **+10% 总暴击率 × 1.42 幅度 = 约 +14.2%** | ❌ 升华自带 |
 | Killstreak 600 | **+40% 暴击率** | ❌ 升华自带 |
-| Stolen Sight（渗透者） | +30% 提高暴击率（+20% more 命中 / +20% more 闪避） | ❌ 升华自带 |
+| Stolen Sight（渗透者） | tree_1_0 未载三围，不计入暴击供给（4K 转录不采用） | ❌ 升华自带 |
 | 手套暴击率词缀 | 可出 | ✅ 装备 |
 
 **结论**：当所有职业的暴击率来源被删光时，刺客的暴击率供给**全部来自升华**，完全不受影响。这是 1.0 中暗影最被低估的结构性优势。
@@ -399,7 +394,7 @@ Killstreak 1000：`Culling Strike against Unique Enemies, with 100% increased Cu
 
 PoE2 偏斜基础减免 **40%** 命中伤害、上限 **95% 偏斜几率**，且**独立于闪避、对攻击与法术同时生效**（poe2brain 0.5.5 口径）。
 
-这个循环是：被打 → 触发 Into The Shadows → 进潜行 → 偏斜所有命中 → 偏斜不破潜行 → **只要持续被打就一直潜行+全偏斜**。
+注意：`Elusive Shade`（全偏斜）与 `Veil of Night`（偏斜不破潜）二选一，不能假设无限潜行循环（见升华树解析取舍表）。
 
 **第二层：Shadowcloak 点减伤** `[OCR]`
 - 无限持续的可叠加增益
@@ -457,8 +452,8 @@ PoE2 偏斜基础减免 **40%** 命中伤害、上限 **95% 偏斜几率**，且
 
 **Virulent Burst**：59% 攻击伤害，1.4m 范围，**200% more 中毒幅度**
 
-→ Viper Strike 的毒幅度：本体 100% more + Burst 200% more = **极高层数**
-→ 双持额外 +1 毒层上限
+→ Viper Strike 本体与 Burst 的毒幅度数值待核（见轮椅指南）
+→ 双持毒层增益待核
 
 ### 9.4 机制陷阱与「0.01s 瞬逝毒」终局反转思路（参考 Moxsy 1.0 分析）
 
@@ -471,7 +466,7 @@ PoE2 偏斜基础减免 **40%** 命中伤害、上限 **95% 偏斜几率**，且
 #### 2. 终局反转黑科技：「0.01s 瞬逝毒」永动机
 - **核心原理**：非坏死性中毒到期转化为坏死性中毒后，是按原本的**每秒伤害（DPS）完整持续 16 秒**（不会把总伤摊薄到 16 秒），且坏死性中毒**不计入最大中毒层数上限**。因此反其道而行之——将普通毒持续时间压到极限（**0.01–0.18 秒**），让每次攻击上的普通毒瞬间过期并立刻重新上毒，即可每秒多次触发 **50%** 转化判定（1.0.0 JSON 终版期望叠层比旧版翻倍！），在 16 秒窗口内叠出海量坏死性中毒层数。
 - **核心组件（纯终局高造价）**：
-  - **永恒珠宝 `Undying Hate`（征服 Amanamu）**：在辐射范围内洗出多个可叠加的显著天赋 **`Fast Rot`（速朽）**——每 10 点贡品（Tribute）提供 **`2% 伤害型异常状态幅度`** + **`1% 减少伤害型异常状态持续时间`**（Moxsy 旧树实机 3×`Fast Rot` 配 200+ 贡品堆出 160%+ 幅度并将持续压至 ~0.31 秒）。
+  - **永恒珠宝 `Undying Hate`**（工具原文为 Ulaman 口径；`Fast Rot`/`Cadi's Ire` 为旧树推算待核）：在辐射范围内洗出多个可叠加的显著天赋 **`Fast Rot`（速朽）**——每 10 点贡品（Tribute）提供 **`2% 伤害型异常状态幅度`** + **`1% 减少伤害型异常状态持续时间`**（Moxsy 旧树实机 3×`Fast Rot` 配 200+ 贡品堆出 160%+ 幅度并将持续压至 ~0.31 秒）。
   - **血脉辅助 `Cadi's Ire`**：每 1 点怒气使中毒伤害加快 **2%**（默认 30 怒气 = 快 60%），进一步把普通毒持续压缩至 **~0.18 秒**（拉满配置可达 **0.01–0.06 秒**）。
 - **1.0 新树适配风险**：1.0 移除了天赋树主干道上的全部珠宝孔（改为 63 个藏在显著天赋后的孔位），新树上是否还能轻松圈出 3 个 `Fast Rot` 并堆高 Tribute，需待 1.0 完整 JSON 落地后验证。
 
@@ -484,7 +479,7 @@ PoE2 偏斜基础减免 **40%** 命中伤害、上限 **95% 偏斜几率**，且
 **核心循环**
 ```
 1. 用 Shadow Assault / Shroud / Shadowstep（Nightwalker 传奇鞋）铺 3–5 个 Shade 到目标旁
-2. 积累 Darkness（自然 1/s + 黑暗残响 5/个 + Grim Bargain 暴击 5）
+2. 积累 Darkness（Dark Fortune 自然 3/s + 黑暗残响 5/个 + Grim Bargain 暴击 5）
 3. Glory 满 100 → 开 Eclipse
 4. 基础约 8.3 秒窗口内：每次近战攻击 = 伏击
    → 3 Shade 复制 = 2.5 倍（装备 Nightwalker 5 Shade = 3.5 倍）
@@ -493,7 +488,7 @@ PoE2 偏斜基础减免 **40%** 命中伤害、上限 **95% 偏斜几率**，且
 5. Eclipse 结束 → 重新铺 Shade + 攒 Darkness
 ```
 
-**关键数值**：默认 3 Shade 复制（`2.5x`）× 满 50 Darkness 的 Dark Fortune（`+100% more`，即 `2.0x`；含 Grim Bargain 为 `2.1x`）= **5.0 倍~5.25 倍**理论满额伤害乘区；装备新传奇鞋 **`Nightwalker（夜行者）`**（`+2 Shade 上限`）拉满 **5 个 Shade（`3.5x`）**后，理论满额乘区跃升至 **7.0 倍~7.35 倍**（即使按平均半槽 Darkness 折算亦有约 **5.25 倍**）。
+**关键数值（推算口径）**：Shade 复制倍率 × Dark Fortune 满额增伤（均为未核口径，含 Grim Bargain 的折算待核）给出数倍理论乘区；`Nightwalker` 的 +2 上限在此基础上再放大（具体倍率待实测）。
 
 **装备重点**
 - **`Nightwalker（夜行者）` 传奇鞋**（`+2 Shade 上限` + 0 耗蓝 `Shadowstep` 翻滚留分身，毕业进攻上限核心；需其他部位补齐抗性）
@@ -521,7 +516,7 @@ PoE2 偏斜基础减免 **40%** 命中伤害、上限 **95% 偏斜几率**，且
 - 毒基础 4 秒 × 1.3 加速
 - 50% 转化坏死性中毒（16 秒不可缩放，1.0.0 JSON 终版期望叠层翻倍）
 
-**优势**：1.0 毒机制全面加强，刺客独占毒来源；终局配合 `Undying Hate (Amanamu)` 多 `Fast Rot` + `Cadi's Ire` 的「0.01s 瞬逝毒」黑科技可高频无限叠 16 秒坏死性中毒，理论上限极高
+**优势**：1.0 毒机制全面加强，刺客独占毒来源；终局配合 `Undying Hate` 等未核组件的「0.01s 瞬逝毒」推算可高频叠坏死毒，上限待核
 **风险**：Embrace the Night 与 Herald of Plague 冲突；**前期缺减持续手段时点 `Lethal Venom` 存在 ~3.08 秒锁毒与锁死双持 `Viper Strike` 副手/Burst 的风险**（见第 9.4 节）
 
 ### 方案 D：Ethereal Knives 连续伏击
@@ -561,5 +556,5 @@ PoE2 偏斜基础减免 **40%** 命中伤害、上限 **95% 偏斜几率**，且
 3. **Shade 复制是否触发「击中时」效果**（如中毒、穿刺）——poe2db 说「is part of the same Skill use」暗示会，但需实测。
 4. **Soul Contracts / Prospero's Coins 完整词缀表与交易规则（已部分闭环）**——12-10 官方演示已确认硬币掉落即已污染（不可做装，最多装备 2 枚）并滚出跨升华弱化词缀与暗影词缀；原待核的「耗暴击球造分身 / 分身死回暴击球」已由 1.0.0 JSON 确认为涂油专属大点 **`Prospero's Due`（20% 回球）**；剩余完整硬币词缀池、交易规则与 `Soul Contracts` 流程待游戏内补齐。
 5. ~~**暗影主题 166 个天赋**~~ → ✅ **1.0.0 官方 JSON（`poe2-skilltree-1.0/data.json`）已落地**，核心黑暗/陷阱/坏死毒大点已核实，待整理为完整开荒路线文档（`TODO P0-1`）。
-6. **`Lethal Venom` 与双持 `Viper Strike` / `Virulent Burst` 的结算顺序，以及 1.0 新树 68 个珠宝孔的 `Undying Hate (Amanamu)` 摆位**——开服需实测双持分别命中是否会被 `Lethal Venom` 锁死第二层普通毒，并在新树 68 个珠宝孔（67 个 `isJewelSocket`）中筛选最优 `Fast Rot` 圈位。
+6. **`Lethal Venom` 与双持 `Viper Strike` / `Virulent Burst` 的结算顺序，以及 1.0 新树珠宝孔的 `Undying Hate` 摆位**——开服需实测双持分别命中是否会被 `Lethal Venom` 锁死第二层普通毒，并在新树珠宝孔（63 与 67/68 两说待核）中筛选圈位。
 7. **`Nightmare`（梦魇）具体倍率、持续时间与技能阶级**——12-10 官方演示已确认其为满 Glory 将分身转为**自主追击敌人的梦魇造物**（不再复制攻击、无 `Minion` 标签、直接吃玩家自身武器攻击伤害与光环），待 1.0 JSON 落地补齐面板数值以横向对比 `Eclipse` 与 `Nightmare` 两条 Glory 出口。

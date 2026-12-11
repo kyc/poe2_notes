@@ -29,7 +29,7 @@
 
 > **关于 `Into the Shadows`（`11312`）**：官方 JSON 确认为单个多选节点（`isMultipleChoiceVariant: true`，仅耗 **1 点**），在 `Veil of Night` 与 `Elusive Shade` 之间**二选一**，二者**均赋予技能 `Into The Shadows`**。
 >
-> **重大拓扑勘误（2026-12-10 按官方 1.0 JSON 修正）**：早期草图曾将 `Marked for Death` 与 `Dark Fortune` 误记为同一条 4 点线；实测 `data.json` 证实 `Marked for Death` 为 2 点独立终点（`out: []`），`Dark Fortune` 改为从 **`First Blood`** 或 **`Into the Shadows`** 汇聚连入（`in: [30998, 40007]`）。这意味着「`Into the Shadows` + `Dark Fortune`」只需 **4 点**（原以为需 6 点），配点灵活性大幅提升。
+> **重大拓扑勘误（2026-12-10 按官方 1.0 JSON 修正）**：早期草图曾将 `Marked for Death` 与 `Dark Fortune` 误记为同一条 4 点线；实测 `data.json` 证实 `Marked for Death` 为 2 点独立终点（`out: []`），`Dark Fortune` 改为从 **`First Blood`** 或 **`Into the Shadows`** 汇聚连入（`in: [30998, 40007]`）。这意味着「`Into the Shadows` + `Dark Fortune`」只需 **4 点**（原以为需 6 点），配点灵活性大幅提升（注：汇聚模型与 poe2brain 前置字段冲突，待试炼界面裁决）。
 
 ### 升华前置小点全表（9 个小点 · 官方 1.0 JSON 实测）
 
@@ -57,7 +57,7 @@
 | 鲜血 / 潜行 → 黑暗汇聚（双路径全满） | 两条 3 点路径 + `Dark Fortune` | **7 点** |
 | **全点满合计（8 大点 + 9 小点）** | | **17 点** |
 
-**角色升华点上限为 8 点**（4 组 × 2 点，来自塞克玛试炼 / 混沌试炼）。
+**角色升华点上限为 8 点**（四次试炼各给 2 点，按节点逐个计点分配，见上表）。
 
 > **17 点才能全点满，但只有 8 点可用——不到一半。**
 > 这意味着刺客的构筑核心矛盾依然是：**你必须放弃过半升华树**，但得益于 `Into the Shadows → Dark Fortune` 仅需 4 点，8 点预算刚好能同时拿下「`Into the Shadows → Dark Fortune`（4）+ `Marked for Death`（2）+ 任意 2 点分支（`Lethal Venom` / `Reaper's Touch` / `Prospero's Blade`）」。详见第八节配点方案。
@@ -81,7 +81,7 @@
 >
 > - Necrotic Poison 的行为与普通 **Poison** 完全相同，但 Necrotic Poison **不计入**目标可同时承受的最大 **Poison** 数量上限。
 >   这意味着目标可以同时受到**任意数量**的 Necrotic Poison 影响（且**额外于**普通中毒）。
-> - Necrotic Poison **无法被 Spread（扩散）**。
+> - Necrotic Poison 能否被 Spread 待核（Herald 扩散的是普通毒）。
 > - 一个目标同一时间只能受到来自**毒气云**的 **1 层** Necrotic Poison 影响。
 
 **与 1.0 全局改动的耦合**：
@@ -108,7 +108,7 @@
 
 > **机制说明：Reaper's Touch**
 >
-> - 你最多可以拥有 **100 层** Reaper's Touch。
+> - 你最多可以拥有 **100 层** Reaper's Touch（上限与消耗机制转引自 Deathblow 说明，节点原文未载，待核）。
 > - 当 **Hitting（击中）** **Normal（普通）** 或 **Magic（魔法）** 目标时，若可行则消耗 **1 层**，使该次 **Hit** 获得 **Culling Strike（终结）** 及**无限的 Culling Strike 阈值**。
 > - 如果你 **10 秒**内未获得任何 Reaper's Touch，则**失去所有层数**。
 
@@ -161,7 +161,7 @@ PoE2 基础终结阈值（poe2brain 实测口径）：
 
 **1000 层的斩杀换算**：传奇基础 **5%** × (1 + 100%) = **10% 生命直接处决**。
 
-**600 层的真实用法**：不是「常驻 +40% 暴击」，而是「停手 8 秒攒满 40% → 打出一发必暴 → 归零重攒」。属于**节奏型资源**。
+**600 层的真实用法**：不是「常驻 +40% 暴击」；须先由击杀达到 600 层里程碑，停手本身不积累层数，里程碑后的爬升随时间进行、暴击即重置。属于**节奏型资源**。
 
 ---
 
@@ -197,7 +197,7 @@ PoE2 基础终结阈值（poe2brain 实测口径）：
 > |---|---|
 > | 类型 | **Spell** |
 > | 标签 | Attack, Trigger, Projectile, AoE, Duration |
-> | 基础属性（Lv 18） | 消耗 **80 魔力** / 冷却 **9.00s** / 施法 **0.60s** / 需求等级 **78** |
+> | 基础属性（Lv 18） | 消耗 **80 魔力**（工具授予明细作 14，等级口径冲突待核）/ 冷却 **9.00s** / 施法 **0.60s** / 需求等级 **78** |
 > | 需求 | 任意 **Martial Weapon（武术武器）** 或 **Unarmed（空手）** |
 >
 > **技能描述**：锁定你的猎物并逼近猎杀，进入 **Stealth（潜行）** 并创造一个 **Shade（暗影）**。随机选择附近一名敌人作为你的**猎物（Prey）**，附近所有其他敌人进入**死亡之触（Deathtouched）**状态，降低其侦测范围。击杀你的猎物会治疗你，并 **Trigger（触发）** 一把浸血匕首在处于死亡之触状态的敌人之间 **Chain（连锁）**。该技能可以在使用其他技能期间施放以打断它们。
@@ -206,7 +206,7 @@ PoE2 基础终结阈值（poe2brain 实测口径）：
 >
 > | 项目 | 数值 |
 > |---|---|
-> | Shades 最大生命 | **1433** |
+> | Shades 最大生命 | **1433（预览口径待核）** |
 > | Deathtouch 半径 | **10 米** |
 > | Stealth 状态下移动速度 | **+10%** |
 > | 猎物锁定持续 | **8 秒** |
@@ -216,7 +216,7 @@ PoE2 基础终结阈值（poe2brain 实测口径）：
 > **品质额外效果**：`0(0-20)%` 提高 **Cooldown Recovery Rate（冷却回复速度）**
 >
 > **附属子技能 `Death's Dagger`（1.0 官方 JSON 补全 · Lv 1 面板）**：
-> - 攻击伤害：**265%**（随技能等级缩放）
+> - 攻击伤害：**265%**（转引待核）
 > - **无法被闪避（Can't be Evaded）**
 > - 对处于死亡标记（Deathmarked）的目标**必定连锁（Always Chains）**
 > - 双持时两把武器分别命中，各造成 **35% less 伤害**
@@ -251,7 +251,7 @@ PoE2 基础终结阈值（poe2brain 实测口径）：
 > | Marked 目标上限 | **1 个** | **1 个** |
 > | 对 Marked 目标的 Hits | **25%** 提高 Immobilisation 累积 | **34%** 提高 Immobilisation 累积 |
 > | 异常状态触发 | 处于对应 `Primed` 状态被击中时直接触发冰冻/感电/眩晕/钉身 | 同左 |
-> | Activated 时施加 | **10 层 Critical Weakness，幅度 +25%（+12.5% 总暴率）** | **10 层 Critical Weakness，幅度 +42%（+14.2% 总暴率）** |
+> | Activated 时施加 | **10 层 Critical Weakness，幅度 +25%**（折算总暴率约 +12.5% 为推算） | **10 层，幅度 +42%**（约 +14.2% 待核） |
 > | Mark 持续时间 | **4 秒** | **4 秒** |
 >
 > **品质额外效果**：对 Marked 目标的 Hits 造成 `+0(0-20)%` 提高 **Immobilisation** 累积
@@ -260,7 +260,7 @@ PoE2 基础终结阈值（poe2brain 实测口径）：
 
 1.0 把 **Critical Weakness** 改为 **+1% 总暴击率**（不再受暴击率 % 加成缩放），上限 **10 层**，持续 8 秒。
 
-而 Assassin's Mark **1 级就一次性给满 10 层（+12.5% 总暴率）**，18 级升至 **+14.2% 总暴击率**：
+而 Assassin's Mark 激活时一次性施加 10 层暴击弱点（按每层 1% 总暴率 × 幅度折算约 +12.5%，Lv18 约 +14.2%，为推算待核）：
 
 ```
 Lv 1：10 层 × 1% × 1.25 = +12.5% 总暴击率（二升华开荒期即几乎吃满红利）
@@ -284,7 +284,7 @@ Lv 18：10 层 × 1% × 1.42 ≈ +14.2% 总暴击率
 
 > **机制说明：Darkness（黑暗）**
 >
-> - **Ambushing Attacks（伏击攻击）** 会消耗你**所有**的 Darkness，每消耗 **1 点** Darkness 造成 **2% 更多（more）伤害**。
+> - **Ambushing Attacks（伏击攻击）** 会消耗你**所有** Darkness；每点增伤 **2% more**（OCR 单源待核）。
 > - 默认情况下，你拥有 **50 点**最大 Darkness。
 > - Darkness 仅在**很长时间未获得任何 Darkness 时**才会衰减。
 > - **Darkness 与 Rage（盛怒）互斥**：当你在拥有 Rage 时获得 Darkness，若空间不足容纳两者，你将失去 Rage，反之亦然。
@@ -349,7 +349,7 @@ Lv 18：10 层 × 1% × 1.42 ≈ +14.2% 总暴击率
 > | 项目 | 数值 |
 > |---|---|
 > | 进入 Stealth 后无法被侦测 | **2 秒** |
-> | Shades 最大生命 | **1433** |
+> | Shades 最大生命 | **1433（预览口径待核）** |
 > | 迟钝半径 | **10 米** |
 > | 敌人感官迟钝持续 | **4 秒（Lv 1 JSON 实测） / 6 秒（Lv 18 预览图，随等级缩放）** |
 >
@@ -422,8 +422,8 @@ Lv 18：10 层 × 1% × 1.42 ≈ +14.2% 总暴击率
 
 **收益**：
 - **4 点即可同时拿到 `Elusive Shade`（全偏斜保命）+ `Dark Fortune`（3 Darkness/s 自动回满）**
-- 满 50 点 Darkness 伏击 = **+100% more 伤害**（配合基础树 `+13 Max Darkness` 与硬币可推至 63–73+ 上限）
-- Assassin's Mark 1 级即给满 10 层暴击弱点（+12.5% → +14.2% 总暴击率）
+- 满额伏击增伤按未核口径推算（基础上限与每点增伤待核，基础树与硬币可推高上限）
+- Assassin's Mark 激活得 10 层暴击弱点（折算总暴率约 +12.5%→+14.2%，推算待核）
 - Shadowcloak 点减伤 + 2 点自由搭配核心输出分支
 
 **代价**：需要管理 Darkness / Rage 互斥与潜行/Eclipse 节奏。
@@ -498,13 +498,13 @@ Lv 18：10 层 × 1% × 1.42 ≈ +14.2% 总暴击率
 
 | 数据 | 来源 | 置信度 |
 |---|---|---|
-| 6 起始分支 + `First Blood`/`Into the Shadows` 汇聚 `Dark Fortune` 拓扑 | **官方 1.0.0 preview `data.json`（`73854d1`）** | **极高** |
+| 6 起始分支 + `First Blood`/`Into the Shadows` 汇聚 `Dark Fortune` 拓扑 | **官方 1.0.0 preview `data.json`（`73854d1`）**（poe2brain 前置字段仅列 First Blood，待裁决） | **高** |
 | 全部 8 大点 + 9 前置小点精确数值 | **官方 1.0.0 preview `data.json`（`73854d1`）** | **极高** |
 | Lethal Venom（50% / 16 秒）与 Dark Fortune（3/秒）与 Reaper's Touch（Rare+Unique 15% more） | **官方 1.0.0 preview `data.json`** | **极高** |
 | Killstreak 9 个里程碑 | 结构图 + poe2db 1.0.0 双向一致 | **高** |
 | Into The Shadows（单点多选，Lv 1 迟钝 4s / Lv 18 6s） | 官方 1.0.0 `data.json` + 4K 图 | **高** |
-| Assassin's Mark（Lv 1 10 层/25% → Lv 18 10 层/42%） | 官方 1.0.0 `data.json` + 4K 图 | **极高** |
-| Bloodstalker（含 `Death's Dagger` 265% 必中无视物免） | 官方 1.0.0 `data.json` + 4K 图 | **极高** |
+| Assassin's Mark（Lv 1 10 层/25% → Lv 18 10 层/42%） | 官方 1.0.0 `data.json` + 4K 图（折算总暴率待核） | **高** |
+| Bloodstalker（含 `Death's Dagger` 265% 必中无视物免） | 官方 1.0.0 `data.json` + 4K 图（魔力口径冲突见第五节） | **高** |
 | 涂油专属大点 `Prospero's Due`（耗暴击球造 Shade / 20% 死回球） | 官方 1.0.0 `data.json`（`14559`） | **极高** |
 
 > **术语说明**：本文件所有游戏术语保留英文原文并附中文译名，以便对照游戏内文本。中文译名以 PoE2 官方简中为准，未公布的采用直译。

@@ -31,12 +31,13 @@
 > - 四条分支**各自都有小点前置**，包括 `Expert Planning`（前置小点额外提供 **+8% CDR**，与大点合计 **38% CDR**）。
 > - 底部三条 Target 路径是**并行**关系，各自由「小点 → Target → 小点」组成，**汇聚**到 `The Grand Heist`（全树共 8 大点 + 10 小点 = **18 点**）。
 > - `The Grand Heist` 是**三选一**单点多选（`isMultipleChoiceVariant: true`），不是三个都拿。
+> - ⚠️ 拓扑双模型：本文按 data.json「三路径汇聚」描述；poe2brain `tree_1_0` 另标注 Grand Heist 前置仅 Maligaro's Workshop（`min_points: 4`）。两模型冲突，待试炼分配界面裁决；凡本文标「原图口径/待复核」处同理以游戏内为准。
 
 ### 升华前置小点全表（10 个小点 · 官方 1.0 JSON 实测）
 
 | 节点 ID | 名称 | 数值 | 所在连线 |
 |---|---|---|---|
-| `1894` | Blind Effect | **15% 提高致盲效果**（同步放大 `Stolen Sight` 三围） | Start → `Stolen Sight` |
+| `1894` | Blind Effect | **15% 提高致盲效果** | Start → `Stolen Sight` |
 | `60377` | Shade Life | **Shade 暗影分身 +20% 最大生命** | `Stolen Sight` → `Perfect Crime` |
 | `30803` | Detonator Area | **引爆（Detonator）技能 +10% 效果范围** | Start → `Leave No Trace` |
 | `36668` | Cooldown Recovery Rate | **+8% 冷却回复速度**（与大点合计 **38% CDR**） | Start → `Expert Planning` |
@@ -55,7 +56,7 @@
 | 盗窃目标（两条路径） | 3 + 3 + The Grand Heist | **7 点** |
 | 盗窃目标（三条路径） | 3 × 3 + The Grand Heist | **10 点** |
 
-**角色升华点上限为 8 点**（4 组 × 2 点，来自塞克玛试炼 / 混沌试炼）。
+**角色升华点上限为 8 点**（四次试炼各给 2 点，按节点逐个计点分配，见上表）。
 
 > **8 点预算下的现实选择**：
 > - **致盲分支（4）+ 单条盗窃路径（4）= 8 点** —— 最常见的完整配置
@@ -76,20 +77,12 @@
 
 > **机制说明：Stolen Sight**
 >
-> 视野是盗贼大师的宝贵工具。**Stolen Sight** 增益效果赋予：
->
-> | 加成 | 数值 |
-> |---|---|
-> | **Accuracy Rating（命中值）** | **20% 更多（more）** |
-> | **Evasion Rating（闪避值）** | **20% 更多（more）** |
-> | **Critical Hit Chance（暴击率）** | **30% 提高** |
->
-> 影响你施加的 **Blind（致盲）** 效果幅度（Magnitude）的词缀，同样适用于 **Stolen Sight**。
+> `tree_1_0` 节点原文仅两行（见上方效果）。4K 原图曾转录命中/闪避/暴击三围及“致盲幅度同步作用”说，与 tree_1_0 冲突，按规则**不采用**。
 
 **实战解读**：
 - **防御向**：致盲敌人暴击率 -30%，是强力的抗暴击手段
-- **进攻向**：20% more 命中 + **30% 提高暴击率**，同时提供 **20% more 闪避**，攻防兼备
-- **关键联动**：致盲幅度词缀**同时放大三个数值**，所以堆致盲效果是双赢
+- **状态向**：场内有被致盲敌人时维持 Stolen Sight 状态本身（tree_1_0 未载三围增益）
+- 致盲幅度词缀是否作用于该状态待核，不按三围双赢规划
 
 ---
 
@@ -113,14 +106,14 @@
 >
 > | 项目 | 数值 |
 > |---|---|
-> | Shades 最大生命 | **1433** |
+> | Shades 最大生命 | **1433（Lv18 快照确认；基础常数 25 为低等级值）** |
 >
 > **品质额外效果**：Shades 拥有 `0(0-20)%` 提高最大生命
 
 **防御循环**：
 ```
 被打 → 创造 Shade → 下次被打时 20% 伤害转给 Shade
-     → Shade 生命 1433 → 扛得住一定伤害 → 3 秒冷却后再造
+     → Shade 承伤（生命 Lv18 快照 1433）→ 冷却后（3.0 秒）再造
 ```
 
 > **重要**：`Perfect Crime` 的 20% 转移**依赖 Shade 存在**。而 `Scapegoat` 只在**被击中时**创造 Shade——所以第一次受击时没有 Shade 可转移，从第二次开始才生效。
@@ -167,7 +160,7 @@
 > **这是渗透者最通用的节点**，需要 **2 点**（前置小点 **+8% CDR** + 大点 **+30% CDR & +1 充能**，合计 **+38% CDR**）。
 >
 > 服务对象：
-> - **Dart Traps**：基础 **6 次使用**（1.0 JSON 实测）→ **7 次**
+> - **Dart Traps**：基础 **6 次使用**（1.0 JSON 实测）→ Expert Planning 后是否 **7 次**（触发授予技能适用性待核）
 > - **Scapegoat**：3 秒冷却 → 更快（~2.17s）
 > - **Izaro's Prototype**：脉冲频率受冷却恢复影响（基础 2.5s → **~1.81s**）
 > - 任何有冷却的非瞬发技能（`震荡陷阱` 3→4 充能、`冰霜陷阱` 2→3 充能）
@@ -195,7 +188,7 @@
 >
 > Spectral Impales 的行为与普通 **Impale** 相同，区别在于：
 > - 被提取时附加的是 **Chaos（混沌）** 伤害，而非 **Physical（物理）** 伤害
-> - 并引发一次爆炸，对目标及 **1.5 米**内所有其他目标造成等同于**储存伤害 60%** 的**无法缩放的 Chaos 伤害**
+> - 并引发一次爆炸，对目标及 **1.5 米**内所有其他目标造成等同于**储存伤害 60%** 的**无法缩放的 Chaos 伤害**（原图口径，`tree_1_0` 节点原文未载比例，待复核）
 
 > **机制说明：Neurotoxin（神经毒素）**
 >
@@ -238,7 +231,7 @@
 > | 项目 | 内容 |
 > |---|---|
 > | 类型 | **Attack** |
-> | 标签 | Trigger, Projectile（1.0 JSON 已移除 `Hazard` 标签） |
+> | 标签 | Trigger, Projectile（preview JSON 称已移除 `Hazard`；poe2brain 快照仍带 hazard，待核） |
 > | 基础属性 | 冷却 **0.30s（6 次使用）**（原预览 0.40s / 5 次）；攻击伤害 **40%（Lv 1）→ 120%（Lv 18）** |
 >
 > **技能描述**：当你的 **Hazards** 被激活时 **Trigger（触发）** 此技能，以**十字形态**发射带有致残与中毒效果的飞镖。
@@ -252,7 +245,7 @@
 > **品质额外效果**：`0(0-20)%` 提高 **Maim 效果**
 
 **为什么这是渗透者的核心输出节点**：
-- **0.30 秒冷却 + 6 次使用**（点 `Expert Planning` 后 **7 次**）= 1.8 秒内可打 6 轮，触发频次与充能上限均较早期预览加强
+- **0.30 秒冷却 + 基础 6 次使用**（点 `Expert Planning` 后是否 **7 次**待核）= 1.8 秒内可打 6 轮，触发频次与充能上限均较早期预览加强
 - 由 Hazard 引爆触发 → 与 `Izaro's Prototype` 的周期脉冲联动
 - 4 投射物 × 6 次 = **24 发飞镖 / 1.8 秒**，每发都中毒 + 致残
 - 配合 1.0 中毒持续 **4 秒** → 毒层可持续叠满
@@ -280,7 +273,7 @@
 > PoE2 0.5.5 词库原文：
 > > "Runic Ward is a last line of protection, **absorbing fatal damage instead of your Life**. If you take damage that would cause your Life to reach 0 while you have Runic Ward, you will **drop to 1 Life** and your Runic Ward will take the remaining damage."
 >
-> **这是「反一击秒杀池」，不是常规护盾。**
+> **这是「反一击秒杀池」，不是常规护盾。**（注：引文为 0.5.5 词库口径；1.0 塞克玛试炼中 Ward 受击会损失荣誉）
 > - 只在**你会被打死时**生效（掉到 1 血，剩余伤害由 Runic Ward 承受）
 > - 对**持续小伤害完全无效**
 > - 与刺客 `Embrace the Night` 的 Nightguard（5 秒保留缓冲）不同，Runic Ward 是**致命伤害触发**
@@ -326,7 +319,7 @@ Remnant 可 Overflow Runic Ward
 ```
 
 > **这是本树最漂亮的一处设计**：消耗 → 控制 → 生成 → 补充，形成闭环。
-> 而 `Cadigan's Forge` 让**其中一个技能**获得 100% 提高的 Runic Ward 消耗效率且**无保留**，等于白送 30 Spirit（如果选 Remnants）或让 Conductive Runes 半价。
+> 而 `Cadigan's Forge` 让**其中一个技能**获得 100% 提高的 Runic Ward 消耗效率且**无保留**，可省下所选技能的部分精神/消耗（Remnants 的 Spirit 成本待核）。
 
 ---
 
@@ -389,8 +382,8 @@ Remnant 可 Overflow Runic Ward
 |---|---|
 | Totem 持续时间 | **10 秒** |
 | 上限 | **1 个** |
-| Totem 元素抗性 | **+55% 所有 Elemental Resistances** |
-| Totem 混沌抗性 | **+25% Chaos Resistance** |
+| Totem 元素抗性 | **+55% 所有 Elemental Resistances**（preview JSON 口径，工具明细未列，待核） |
+| Totem 混沌抗性 | **+25% Chaos Resistance**（同上待核） |
 | 脉冲半径 | **4 米** |
 | 脉冲频率 | **每 2.5 秒一次**（原预览 2 秒；吃 `Expert Planning` 38% CDR → **~1.81 秒**） |
 | 冷却恢复词缀 | **同样适用于脉冲频率** |
@@ -398,7 +391,7 @@ Remnant 可 Overflow Runic Ward
 
 **品质额外效果**：`+0(0-2)` 秒 Totem 持续时间
 
-> **重大数值勘误（2026-12-10）**：1.0 官方 JSON 相比早期 4K 预览图，将脉冲间隔从 `2.0s` 调整为 **`2.5s`**，并新增 **`Detonated Hazards deal 30% less Damage`**。它依然是「接管 Hazard 状态机」与持续喂给 `Dart Traps` 触发的唯一升华手段，但在计算**单次脉冲陷阱伤害**时必须按 **0.7× 系数**扣减（不影响 `Dart Traps` 本体伤害，且主动 `Detonate` 爆发时仍应先于插图腾或避开图腾的 30% less 惩罚）。
+> **重大数值勘误（2026-12-10）**：1.0 官方 JSON 相比早期 4K 预览图，将脉冲间隔从 `2.0s` 调整为 **`2.5s`**，并新增 **`Detonated Hazards deal 30% less Damage`**。它依然是「接管 Hazard 状态机」与持续喂给 `Dart Traps` 触发的唯一升华手段，但在计算**单次脉冲陷阱伤害**时必须按 **0.7× 系数**扣减（不影响 `Dart Traps` 本体伤害；主动 `Detonate` 是否受该惩罚影响取决于减伤作用域，待核）。
 >
 > 1.0 对 Hazard 的重做（PN 原文）：
 > - Hazards **只有在已装填（armed）时才能被触发**
@@ -442,7 +435,7 @@ Remnant 可 Overflow Runic Ward
 ```
 
 **收益**：
-- **Stolen Sight**：致盲在场时 +20% more 命中 / +20% more 闪避 / +30% 提高暴击率（前置小点 +15% 致盲效果同步放大三围）；致盲敌人暴击率 -30%
+- **Stolen Sight**：致盲在场时获得状态（tree_1_0 两行，4K 三围不采用）；致盲敌人暴击率 -30%
 - **Dart Traps**：0.30s / 6 次，4 投射物，中毒 + 残废
 - **Izaro's Prototype**：每 2.5 秒自动引爆+重装 Hazard（引爆伤害 30% less，但持续触发无减伤的 Dart Traps）
 - **Scapegoat**：20% 伤害转移给 Shade（前置小点 +20% Shade 生命）
@@ -508,7 +501,7 @@ The Grand Heist                                (1 点)
 ```
 **合计 8 点，刚好用满。**
 
-**收益**：Dart Traps 从 6 次变 **7 次**，Izaro 脉冲从 2.5s 提速至 **~1.81s**，合计 **38% CDR**（含小点 +8%）全面受益。
+**收益**：Dart Traps 是否由 6 次变 **7 次**待核，Izaro 脉冲从 2.5s 提速至 **~1.81s**，合计 **38% CDR**（含小点 +8%）。
 
 ---
 
@@ -525,16 +518,14 @@ The Grand Heist                                (1 点)
 
 ## 七、关键机制速查
 
-### Stolen Sight 增益
+### Stolen Sight 增益（tree_1_0 节点原文两行；4K 三围不采用）
 
 | 项目 | 数值 |
 |---|---|
 | 触发条件 | Presence 内有被致盲的敌人 |
-| Accuracy Rating | **+20% more** |
-| Evasion Rating | **+20% more** |
-| Critical Hit Chance | **+30% 提高** |
+| Accuracy/Evasion/Crit 三围 | tree_1_0 未载，不采用（4K 转录弃用） |
 | 致盲敌人暴击率 | **-30%** |
-| 致盲幅度词缀 | **同时放大以上三项** |
+| 致盲幅度词缀 | 是否作用于该状态待核 |
 
 ### Neurotoxin
 
@@ -638,14 +629,14 @@ The Grand Heist                                (1 点)
 |---|---|---|
 | 4 分支放射结构 + 三条并行路径汇聚 | 官方升华树说明 | **高** |
 | 各节点效果文本 | 官方升华树说明 | **高** |
-| Stolen Sight（20/20/30） | 官方升华树 4K 原图校对 | **高** |
+| Stolen Sight 三围 | 4K 原图转录与 `tree_1_0` 冲突，按规则不采用 | **不采用** |
 | Cadigan's Forge（每 5 点换算） | 官方升华树说明 | **高** |
 | Neurotoxin 完整规则 | 官方升华树说明 | **高** |
 | Spectral Impale（60% / 1.5 米） | 官方升华树说明 | **高** |
 | Dart Traps（0.30s / 6 次 / 4 投射物） | **官方 1.0.0 preview `data.json`** | **极高** |
 | Izaro's Prototype（2.5s 脉冲 / 30% less 引爆伤） | **官方 1.0.0 preview `data.json`** | **极高** |
 | Cadigan's Masterwork（Lv 1 60/30/10 → Lv 18 52/35/13） | 官方 1.0.0 `data.json` + 4K 图 | **极高** |
-| Runic Ward 机制定义 | poe2brain 0.5.5 词库 | **高** |
+| Runic Ward 机制定义 | poe2brain 0.5.5 词库（1.0 塞克玛荣誉规则待核） | **中** |
 | Conductive Runes 是 Hazard | poe2brain 0.5.5 实测 | **高** |
 | Remnants of Kalguur 1.0 改动 | 1.0 PN 原文 | **高** |
 | 穿刺不能同时提取 | 1.0 PN 原文 | **高** |

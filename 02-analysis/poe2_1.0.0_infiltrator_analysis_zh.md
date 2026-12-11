@@ -5,6 +5,7 @@
 > - 公告内嵌 4 张升华天赋图 → Tesseract OCR 提取（渗透者多数节点 poe2db **尚无独立页面**，OCR 为唯一来源）
 > - **poe2db 1.0.0 页交叉验证**：Scapegoat、Dart Traps、Shrapnel Trap、Nightmare 及各陷阱技能
 > - 标注 `[已核实]` = OCR 与 poe2db 双向一致；`[OCR]` = 仅图源；`[推算]` = 基于规则的数值推导
+> - ⚠️ 与 poe2brain `tree_1_0` 冲突处以 tree_1_0 为准：Stolen Sight 三围不采用；Shade 生命以 Lv18 快照为准；Grand Heist 前置拓扑字段本身有内部矛盾，仍以试炼界面为终审。
 
 ---
 
@@ -189,7 +190,7 @@ Detonate           → Requires: Trap
 ```
 Izaro's Prototype 放下（10 秒）
   ├─ 每 2.5 秒脉冲（含 Expert Planning 支线 38% CDR 约 1.81s）→ 引爆所有危险物（30% less）+ 强制重装
-  │    ├─ 每次引爆 → Dart Traps 触发（0.30s CD, 6 次；Expert Planning 后 7 次）
+  │    ├─ 每次引爆 → Dart Traps 触发（0.30s CD, 6 次；Expert Planning 后是否 7 次（待核））
   │    ├─ 每次引爆 → Scrap Collector 58% 超越几率产废料
   │    └─ Rearm 25-35% 超越几率 → 额外重装
   ├─ 收集 4 废料 → 1 Ordnance → 绕过一次陷阱冷却
@@ -207,7 +208,7 @@ Izaro's Prototype 放下（10 秒）
 
 | 参数 | 数值（1.0.0 官方 JSON `38263`） |
 |---|---|
-| 冷却 | **0.30 秒（6 次，Expert Planning 后 7 次）** |
+| 冷却 | **0.30 秒（6 次，Expert Planning 后是否 7 次（待核））** |
 | 攻击伤害 | Lv 1 40% / Lv 18 120% |
 | 触发条件 | **危险物被激活时** |
 | 投射物 | **4 个，圆形排列** |
@@ -217,7 +218,7 @@ Izaro's Prototype 放下（10 秒）
 **为什么它是核心**：
 
 - 0.30 秒冷却 + 6 次 = **1.8 秒内可打满 6 轮**（`Expert Planning` 后 7 轮），相比旧预告图（0.40s / 5 次）明显加强
-- 4 投射物 × 6~7 次 = **24~28 发飞镖**，每发都中毒 + 残废
+- 4 投射物 × 基础 6 次 = **24 发飞镖**（Expert Planning 后是否 28 发待核），每发都中毒 + 残废
 - 配合 1.0 中毒持续 4 秒 → **毒层可以持续叠满**
 
 ---
@@ -229,7 +230,7 @@ Izaro's Prototype 放下（10 秒）
 > 幽魂穿刺的行为与穿刺完全相同，区别在于：
 > - 你施加的穿刺变为**幽魂穿刺**
 > - **被抽取时改为附加混沌伤害**（而非物理伤害）
-> - 并引发爆炸：对目标及 **1.5 米**内所有目标造成**不可缩放的混沌伤害，等于储存伤害的 60%**
+> - 并引发爆炸：对目标及 **1.5 米**内所有目标造成**不可缩放的混沌伤害，等于储存伤害的 60%**（原图口径，`tree_1_0` 节点原文未载比例，待复核）
 
 ### 5.2 与 1.0 穿刺改动的耦合 `[已核实]`
 
@@ -244,7 +245,7 @@ Izaro's Prototype 放下（10 秒）
 
 ### 5.3 伤害链 `[推算]`
 
-PoE2 穿刺基础：储存**命中前物理伤害的 30%**（poe2brain 0.5.5 口径）
+PoE2 穿刺基础：储存**命中前物理伤害的 30%**（poe2brain 0.5.5 口径，1.0 储存比例待复核）
 
 ```
 单次命中 5000 物理
@@ -328,7 +329,7 @@ PoE2 穿刺基础：储存**命中前物理伤害的 30%**（poe2brain 0.5.5 口
 
 **结论**：这是一个**高门槛、高回报**的机制。要稳定触发，需要：
 1. 高混沌命中伤害（不是 DoT，是**命中**）
-2. 高频命中（Dart Traps 20 发/2 秒 很合适）
+2. 高频混沌命中（抽取 Spectral Impale 的混沌范围爆是主要供给；Dart Traps 本身为物理命中+中毒，不直接供给 Neurotoxin）
 3. 或者降低目标异常阈值的手段
 
 ### 6.3 收益评估
@@ -373,7 +374,7 @@ PoE2 穿刺基础：储存**命中前物理伤害的 30%**（poe2brain 0.5.5 口
 
 > "Runic Ward is a last line of protection, **absorbing fatal damage instead of your Life**. If you take damage that would cause your Life to reach 0 while you have Runic Ward, you will **drop to 1 Life** and your Runic Ward will take the remaining damage."
 
-→ **这是「反一击秒杀池」，不是常规护盾。**
+→ **这是「反一击秒杀池」，不是常规护盾。**（注：引文为 0.5.5 词库口径；1.0 塞克玛试炼中 Ward 受击会损失荣誉）
 - 只在**你会被打死时**生效（掉到 1 血，剩余伤害由 Runic Ward 承受）
 - 对**持续小伤害完全无效**
 - 与刺客 `Embrace the Night` 的 Nightguard（5 秒保留缓冲）不同，Runic Ward 是**致命伤害触发**
@@ -395,7 +396,7 @@ Remnant 可 Overflow Runic Ward
 ```
 
 > **消耗 → 控制 → 生成 → 补充，形成闭环。**
-> 而 `Cadigan's Forge` 让**其中一个技能**获得 100% 提高的 Runic Ward 消耗效率且无保留，等于白送 30 Spirit（如果选 Remnants）或让 Conductive Runes 半价。
+> 而 `Cadigan's Forge` 让**其中一个技能**获得 100% 提高的 Runic Ward 消耗效率且无保留，可省下所选技能的部分精神/消耗（Remnants 的 Spirit 成本待核，“白送 30 Spirit”口径未证）。
 
 ---
 
@@ -410,15 +411,11 @@ Remnant 可 Overflow Runic Ward
 - 被你 **Blinded（致盲）** 的敌人 **Critical Hit Chance 降低 30%**
 - 当 **Presence** 内有被致盲的敌人时，你获得 **Stolen Sight**
 
-> 窃取视觉增益提供（已按官方 4K 原图校对，修正早期转录的 `30% / 10% / 10%`）：
-> - **20% more 命中值（Accuracy Rating）**
-> - **20% more 闪避值（Evasion Rating）**
-> - **30% 提高暴击率（Critical Hit Chance）**
-> 你施加致盲的**幅度词缀也作用于窃取视觉**。
+> `tree_1_0` 节点原文仅两行（见上方效果）。4K 原图曾转录命中/闪避/暴击三围及“致盲幅度同步作用”说，与 tree_1_0 冲突，按规则**不采用**。
 
-**这是渗透者的核心攻防一体节点**：
-- 致盲在场 → 同时获得命中、闪避、暴击率
-- 「致盲幅度也作用于窃取视觉」→ **堆致盲效果可以同时放大三个维度**
+**这是渗透者的抗暴击节点**：
+- 致盲在场 → 维持 Stolen Sight 状态；被致盲敌人暴击率 −30%
+- 致盲幅度词缀是否作用于该状态待核，不按三围放大规划
 
 ### 8.2 与 1.0 致盲改动的耦合 `[已核实]`
 
@@ -429,8 +426,7 @@ Remnant 可 Overflow Runic Ward
 | **Blind II → Blinding Potency**（致盲效果 **+40%**，原 20%） | 幅度翻倍 → 窃取视觉同步受益 |
 | **Blindside 已无法获得** | 少一个来源 |
 
-**Blinding Potency 的 +40% 致盲效果**直接转化为 Stolen Sight 的 +8% more 命中 / +8% more 闪避 / +12% 提高暴击率
-（即「致盲效果 +40%」作用于**幅度**，而 Stolen Sight 吃幅度，实际提升为 **20%→28% more 命中**、**20%→28% more 闪避**、**30%→42% 提高暴击率**）。
+原基于三围的 Blinding Potency 放大推算随三围一并废止（tree_1_0 无此三围）。
 
 ---
 
@@ -477,7 +473,7 @@ Remnant 可 Overflow Runic Ward
 
 | 参数 | 数值 |
 |---|---|
-| Shade 最大生命 | **1433** |
+| Shade 最大生命 | **1433（Lv18 快照确认；基础常数 25 为低等级值）** |
 | 品质 | Shade 最大生命 +0-20% |
 
 **OCR 补充**：`20% of Damage from Hits is taken from your nearest Shade's Life before you`
@@ -486,7 +482,7 @@ Remnant 可 Overflow Runic Ward
 
 **循环**：被打 → 造 Shade → 下次被打 20% 转给 Shade → Shade 死了再造
 
-3 秒冷却 + 1433 生命，属于**中频防御层**。与刺客的 `Into The Shadows`（同样 1433 生命、8 秒冷却）相比，Scapegoat 冷却更短但只转移 20%。
+冷却 3.0 秒 + Shade 生命 1433（Lv18 快照确认），属于**中频防御层**。与刺客的 `Into The Shadows`（冷却 8 秒，Shade 生命同为 Lv18 口径待核）相比，Scapegoat 冷却更短但只转移 20%。
 
 ---
 
@@ -496,7 +492,7 @@ Remnant 可 Overflow Runic Ward
 > **30% 提高冷却恢复速度**
 > **非瞬发技能 +1 冷却使用次数**
 
-对陷阱流是核心：Dart Traps 基础 5 次 → **6 次**（+20% 循环容量）；各陷阱的使用次数也 +1。
+对陷阱流是核心：Dart Traps 基础 **6 次** → 是否 **7 次**取决于触发授予技能是否吃 +1 use（待核）；各陷阱的使用次数也 +1。
 
 ### 11.2 Cadigan's Masterwork `[OCR]`
 **（18 级，持久）**
@@ -508,7 +504,7 @@ Remnant 可 Overflow Runic Ward
 | 2 条 | **35%** |
 | 3 条 | **13%** |
 
-**期望值** = 1×0.52 + 2×0.35 + 3×0.13 = **1.61 条符文词缀**
+**期望值** = 1×0.52 + 2×0.35 + 3×0.13 = **1.61 条符文词缀**（Lv18 口径转引自 4K 预览；poe2brain 明细为 60%/30%/10%，等级缩放待核）
 
 属于「每张图随机强度」的赌博节点。
 
@@ -599,6 +595,7 @@ Dart Traps  Scrap       Rearm      Neurotoxin
 ## 十三、构筑方向（含 8 点配点）
 
 > **点数预算前提**：单路径全分支需 12 点（全树 18 点），但角色上限 **8 点**。以下方案均已按 8 点核算。
+> ⚠️ 拓扑双模型：本节按 data.json「任意 Target 路径汇聚至 Grand Heist」排点；poe2brain `tree_1_0` 则标注 Grand Heist 前置仅 Maligaro's Workshop。两模型互斥，待一试炼分配界面裁决后全库统一。
 
 ### 方案 A：致盲 + 陷阱（推荐，8 点）
 
@@ -668,12 +665,12 @@ Dart Traps  Scrap       Rearm      Neurotoxin
 
 **核心**：Stolen Sight + Blinding Potency + Scapegoat
 
-- 致盲在场 → **20% more 命中 + 20% more 闪避 + 30% 提高暴击率**
-- Blinding Potency 的 +40% 致盲效果 → 三围同步放大（28% / 28% / 42%）
+- 致盲在场 → Stolen Sight 状态 + 敌方暴击 −30%（tree_1_0 两行，三围不采用）
+- Blinding Potency 的 +40% 致盲效果只放大致盲本身，不按三围规划
 - 致盲敌人暴击率 -30% → 抗暴击
-- Scapegoat 20% 伤害转移 + 1433 Shade
+- Scapegoat 20% 伤害转移 + Shade（Lv18 快照 1433 生命）
 
-**优势**：攻防一体，三维度同时提升
+**优势**：抗暴击向，致盲覆盖即生效
 **风险**：需维持致盲覆盖；天赋树删光致盲来源
 
 ### 方案 D：Runic Ward 护壁（8 点）
@@ -693,7 +690,7 @@ Dart Traps  Scrap       Rearm      Neurotoxin
 > **注**：此方案放弃致盲分支，生存靠 Runic Ward 的**反一击秒杀**。
 
 **优势**：高 Runic Ward 反秒杀池（ES+闪避混合胸甲 +720 以上）+ 危险物定身自循环，不依赖图腾在场
-**风险**：放弃致盲分支（失去 Stolen Sight 三围与减暴击）且点数极紧，Runic Ward 对持续伤害无效
+**风险**：放弃致盲分支（失去 Stolen Sight 状态与减暴击）且点数极紧，Runic Ward 对持续伤害无效
 
 ---
 
@@ -718,7 +715,7 @@ Dart Traps  Scrap       Rearm      Neurotoxin
 | 强度来源 | **击杀节奏**（Killstreak/Reaper's Touch） | **技能循环**（Hazard 状态机） |
 | Boss 战 | 资源枯竭，断崖下跌 | **不依赖击杀，反而更强** |
 | 衰减惩罚 | 8 秒 / 10 秒硬衰减 | 无硬衰减 |
-| 核心乘区 | Shade 复制（2.5 倍）+ Dark Fortune（默认 50 Darkness → **+100% more**） | 穿刺转化 + Neurotoxin 控制 |
+| 核心乘区 | Shade 复制 + Dark Fortune（黑暗上限与增伤为 4K 原图口径，待复核） | 穿刺转化 + Neurotoxin 控制 |
 | 复杂度来源 | 6 套资源 + Shade 投放 | 状态机 + 穿刺分离 + 混沌计量 |
 | 完成度 | 相对完整 | 相对完整（官方说明已含全部节点数值） |
 

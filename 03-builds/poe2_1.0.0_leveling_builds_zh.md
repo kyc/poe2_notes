@@ -414,7 +414,7 @@
 
 1.0 天赋树删光了中毒几率来源，但 `Viper Strike`（Tier 1 / 1 级可用，需双持匕首）**自带命中中毒 + 100% more 中毒幅度**，远距离点怪自动冲刺并触发 1.4 米 `Virulent Burst`（**200% more 中毒幅度**），完全不依赖 Killstreak / Darkness / Shade 复杂循环：
 - **核心连线（3→5 孔）**：`Viper Strike` — `Deadly Poison I/II` + `Escalating Poison`（+1 毒层）+ `Swift Affliction II`（25 级，1.0 新增 30% more 毒幅度）+ `Withering Touch`（1.0 移除 25% less 惩罚，自动叠 10 层枯萎）
-- **光环与诅咒（60 Spirit 双开）**：10 级开 `Plague Bearer`（不占 Spirit）→ 26 级开 `Herald of Plague`（30 Spirit，全毒扩散）→ 31 级装 `Despair`（-25% 混沌抗）→ 36 级双开 `Withering Presence` 或 `Ghost Dance`（30 Spirit）
+- **光环与诅咒（60 Spirit 规划）**：10 级开 `Plague Bearer`（精神占用开服看面板确认，暂按 ~30 精神预留）→ 26 级开 `Herald of Plague`（30 Spirit，全毒扩散）→ 31 级装 `Despair`（-25% 混沌抗）→ 36 级满 60 精神按面板剩余酌情补开 `Withering Presence` 或 `Ghost Dance`（30 Spirit）
 - **完整配套实战文档导航**：
   - 📘 详细原理与 Act 1–6 路线：[刺客开荒轮椅指南](poe2_1.0.0_assassin_leveling_wheelchair_zh.md)
   - 📋 开服双屏一页流对照：[1–65 级开荒技能与装备速查卡](poe2_1.0.0_assassin_leveling_cheatsheet_zh.md)

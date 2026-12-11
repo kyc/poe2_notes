@@ -1,7 +1,7 @@
 # 刺客（Assassin）1.0 开荒技能与装备速查卡
 
 > **定位**：开服实战一页流对照卡（配合 [刺客开荒轮椅指南](poe2_1.0.0_assassin_leveling_wheelchair_zh.md) 使用）。
-> **核心逻辑**：`Viper Strike` 单技能自带位移 + 单体 + 1.4m AoE + 100%/200% more 中毒幅度，吃满 1.0 中毒 4 秒翻倍与 `Herald of Plague` 全毒扩散红利。
+> **核心逻辑**：`Viper Strike` 单技能自带位移 + 单体 + `Virulent Burst` AoE（范围/幅度数值转引自 poe2db，待开服核对），吃满 1.0 中毒 4 秒与 `Herald of Plague` 全毒扩散红利。
 
 ---
 
@@ -9,11 +9,11 @@
 
 | 等级段 | 章节 | 主技能连线（按孔数演进） | 辅助 / 光环（60 Spirit 分配） | 升华与武器套天赋 | 武器基底与符文 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **1–5** | Act 1 前段 | **3 孔**：`Viper Strike` — `Deadly Poison I` + `Escalating Poison` | `Shroud`（1 级位移/进潜行）；可选 **`Ethereal Knives`**（1 阶，仅作 Boss 潜行补穿刺爆发插件） | 过路天赋**敏/智对半点** | 凑**两把 `Glass Shank`（1 级）**立刻双持（+50% 总伤，+1 毒层）；**海滩白嫖技巧**：捡第一把匕首后先不装备，点「在检查点复活」可再领一把直接双持 |
-| **6–15** | Act 1 后段 | **3 孔**：同上（6 级可选 `Blade of Night` 补前期 AoE） | **10 级**：开 `Plague Bearer`（4 阶，**不占 Spirit**） | 过路天赋继续**敏/智对半点**；拿 `Crowbell` + `Una's Lute`（4 点武器套） | **6 级**副手换 `Crone Knife`（**4% 物理吸蓝**基底解决蓝耗） |
-| **16–25** | Act 2 前段 | **4 孔（25 级质变）**：`Viper Strike` — `Deadly Poison II` + `Escalating Poison` + **`Swift Affliction II`**（1.0 新增 30% more 毒幅度） | `Plague Bearer` 常驻存毒；`Poison Trap`（22 级，**仅限第二武器套装备陷阱时可选**） | **~22 级一试炼（塞克玛）**：直接拿 **2 点升华**，点出【+12% 毒幅度】+ **`Lethal Venom`**（1.0 JSON 加强至 **50%/16s**；⚠️ 仍需开服实测双持是否锁层，卡手先改点 `Reaper's Touch` 或切渗透者过渡）；武器套 I 点中毒幅度/攻速 | **Lv.16 集中做装节点（参考 Lazy/ZiggyD）**：换双 `Skinning Knife`（`1.65 APS`）点金+崇高+打孔（避开 `Moon Dagger`）；Lv.10 `Simple Dagger` 可用 `Lesser Essence of Abrasion` 过渡 |
-| **26–35** | Act 2 后段 → Act 3 | **4 孔**：刷图可把 `Swift Affliction II` 换 `Bursting Plague`（尸爆） | **26 级**：开 **`Herald of Plague`**（30 Spirit，全毒扩散质变）；**31 级**：装 **`Despair`**（-25% 混沌抗） | **二试炼（2 点，可选）**：潜行分支【小点】→ **`Elusive Shade`**（受击进潜行，单次偏斜 40% 减免）；武器套 II 点诅咒范围/效果 | **27 级**换 `Engraved Knife` → **33 级**换 `Obsidian Dagger`；插 **`Mind Rune`**（5–8% 吸蓝）+ **`Body Rune`**（5–8% 吸血） |
-| **36–52** | Act 3 后段 → Act 4 | **5 孔**：`Viper Strike` — `Deadly Poison II` + `Escalating Poison` + `Swift Affliction II` + **`Withering Touch`**（1.0 移除 25% less 惩罚，自动叠 10 层枯萎） | **36 级拿满 60 Spirit**：双开 `Herald of Plague`（30）+ **`Withering Presence`**（30，自动光环叠枯萎）或 **`Ghost Dance`**（30，受击瞬回 ES 防猝死） | **三试炼（2 点，可选）**：收割分支【对传奇 +20% 暴伤】→ **`Reaper's Touch`**（对**稀有与传奇**常驻 **15% more 伤害** + 刷图处决白/蓝怪） | 避开 39 级 `Bloodletting Dagger`；**45 级**换 `Mail Breaker` → **49 级**换双 `Kris Knife`（`1.65 APS`） |
+| **1–5** | Act 1 前段 | **3 孔**：`Viper Strike` — `Deadly Poison I` + `Escalating Poison` | `Shroud`（1 级位移/进潜行）；可选 **`Ethereal Knives`**（1 阶，仅作 Boss 潜行补穿刺爆发插件） | 过路天赋**敏/智对半点** | 凑**两把 `Glass Shank`（1 级）**立刻双持（双持收益待核）；**海滩双持技巧（待验证）**：捡第一把匕首后先不装备，点「在检查点复活」可再领一把直接双持 |
+| **6–15** | Act 1 后段 | **3 孔**：同上（6 级可选 `Blade of Night` 补前期 AoE） | **10 级**：开 `Plague Bearer`（4 阶精神宝石；精神占用开服看面板确认，暂按 ~30 精神预留） | 过路天赋继续**敏/智对半点**；拿 `Crowbell` + `Una's Lute`（4 点武器套） | **6 级**副手换 `Crone Knife`（**4% 物理吸蓝**基底解决蓝耗） |
+| **16–25** | Act 2 前段 | **4 孔（25 级质变）**：`Viper Strike` — `Deadly Poison II` + `Escalating Poison` + **`Swift Affliction II`**（1.0 新增 30% more 毒幅度） | `Plague Bearer` 常驻存毒；`Poison Trap`（22 级，**仅限第二武器套装备陷阱时可选**） | **~22 级一试炼（塞克玛）**：直接拿 **2 点升华**，点出【+12% 毒幅度】+ **`Lethal Venom`**（**50%/16s**；节点原文已明示普通毒锁 1 层，前期叠层打法失效，手感不合再改点 `Reaper's Touch`（仅稀有/传奇 15% more）或切渗透者过渡）；武器套 I 点中毒幅度/攻速 | **Lv.16 集中做装节点（参考 Lazy/ZiggyD）**：换双 `Skinning Knife`（`1.65 APS`）点金+崇高+打孔（避开 `Moon Dagger`）；Lv.10 `Simple Dagger` 可用 `Lesser Essence of Abrasion` 过渡 |
+| **26–35** | Act 2 后段 → Act 3 | **4 孔**：刷图可把 `Swift Affliction II` 换 `Bursting Plague`（尸爆） | **26 级**：开 **`Herald of Plague`**（30 Spirit，全毒扩散质变）；**31 级**：装 **`Despair`**（降混沌抗，数值待核） | **二试炼（2 点，可选）**：潜行分支【小点】→ **`Elusive Shade`**（潜行时偏斜全部命中；偏斜成功防 40% 伤害）；武器套 II 点诅咒范围/效果 | **27 级**换 `Engraved Knife` → **33 级**换 `Obsidian Dagger`；插 **`Mind Rune`**（5–8% 吸蓝）+ **`Body Rune`**（5–8% 吸血） |
+| **36–52** | Act 3 后段 → Act 4 | **5 孔**：`Viper Strike` — `Deadly Poison II` + `Escalating Poison` + `Swift Affliction II` + **`Withering Touch`**（1.0 移除 25% less 惩罚，自动叠 10 层枯萎） | **36 级拿满 60 Spirit**：双开 `Herald of Plague`（30）+ **`Withering Presence`**（30，自动光环叠枯萎）或 **`Ghost Dance`**（30，受击瞬回 ES 防猝死） | **三试炼（2 点，可选）**：收割分支【对传奇 +20% 暴伤】→ **`Reaper's Touch`**（仅对**稀有与传奇** 15% more 伤害常驻；无限斩杀联动属暗金 Deathblow，待核） | 避开 39 级 `Bloodletting Dagger`；**45 级**换 `Mail Breaker` → **49 级**换双 `Kris Knife`（`1.65 APS`） |
 | **52–65+** | Act 5–6 → 终局 | **5 孔**（52 级可升 `Acute Affliction` 替换 `Swift Affliction II`） | 同上；开 `Withering Presence` 时主技能 `Withering Touch` 可换 `Bursting Plague` | **四试炼（2 点，终局）**：集齐 8 点升华（留 2 点机动，或直接衔接终局 `Eclipse` 转型） | **52 级** `Parrying Dagger` → **56 级** `Arcane Dirk` → **65 级** `Cinquedea`；主手插 **`The Idol of Thruldana`**（**+1 毒层上限**） |
 
 ---
@@ -50,15 +50,15 @@
 
 ## 三、商店与仓库检索正则（直接复制粘贴）
 
-> 每次回城升级后，在 NPC 商店搜索框粘贴以下正则（均已通过 `poe2brain` 校验，零误报）：
+> 每次回城升级后，在 NPC 商店搜索框粘贴以下正则（搜索框只用引号子串与 `|`，不支持 `\d`/`\b` 字符类，均经 `poe2brain` 语法校验）：
 
 1. **跑速鞋检索（≥10% 移动速度）**：
    ```text
-   "item class: boots" "\b[1-9]\d+% increased movement speed"
+   "item class: boots" "increased movement speed"
    ```
 2. **开荒高物理 / 攻速 / 近战等级匕首检索**：
    ```text
-   "item class: daggers" "adds \d+ to \d+ physical damage|increased physical damage|increased attack speed|to level of all melee skills"
+   "item class: daggers" "adds physical damage|increased physical damage|increased attack speed|to level of all melee skills"
    ```
 3. **防具与饰品生命 / 抗性检索**：
    ```text
@@ -101,12 +101,12 @@
 ### 5.2 实战操作速查
 
 1. **清图三步循环**：
-   * **点外围/中心稍远怪**（触发冲刺 + `Virulent Burst` 1.4m AoE + 200% more 毒幅度，比贴脸多 1 层强毒）→ **上完毒立刻走开**（毒穿透能量护盾，边跑边烧死）→ **优先击杀已中毒目标**触发 `Herald of Plague` 把全部毒层传染给周围怪群。
+   * **点外围/中心稍远怪**（触发冲刺 + `Virulent Burst`，范围/幅度数值待核）→ **上完毒立刻走开**（毒穿透能量护盾，边跑边烧死）→ **优先击杀已中毒目标**触发 `Herald of Plague` 把全部毒层传染给周围怪群。
 2. **Boss 战四步节奏（切忌贪刀）**：
-   * **起手**：先丢 `Despair`（等 1 秒诅咒生效，降 25% 混沌抗）→ 远距离点 Boss 冲刺起手，连打 2–3 下叠满毒层。
+   * **起手**：先丢 `Despair`（等诅咒生效，降混沌抗，数值待核）→ 远距离点 Boss 冲刺起手，连打 2–3 下叠满毒层。
    * **维持**：撤开走位等毒烧，**每 4 秒内至少补 1 刀**即可不断毒。
-   * **白赚爆发与保命**：Boss 抬手放大招时按 **`Shroud`**（1 级瞬发打断后摇 + 致盲 Boss + 进潜行），躲开后立刻接 `Viper Strike` 触发**伏击（Ambush）**，接下来 3 次近战攻击全部额外引爆 `Virulent Burst`（注：纯赶路按 `Shroud` 落地需**手动普攻一下破隐**才能正常跑冷却，参考恶魔猫）。
-   * **可选进阶爆发插件（Boss 已中毒时）**：在 **`Shroud`** 进潜行后、接 `Viper Strike` 前，中间穿插 **1–2 发 `Ethereal Knives`（虚空之刃，可连 `Multishot I` + `Brutality I/II`——1.0 PN 实锤不再禁止混沌伤，参考 GuyThatDies/ZiggyD）**——它是唯一潜行释放**不打破潜行**的技能（双持多 35% 投射物，自带高额穿刺幅度，潜行形态挂幽魂穿刺）；随后立刻按 **`Viper Strike`** 破隐伏击，一刀同时触发 **Shade 复制 + 3 次 `Virulent Burst` 赋能 + 1.0 中毒目标抽穿刺 1.5m 二次爆炸**。纯零天赋投资白嫖，高血量 Boss 嫌手忙可直接跳过。
+   * **白赚爆发与保命**：Boss 抬手放大招时按 **`Shroud`**（1 级瞬发打断后摇 + 致盲 Boss + 进潜行），躲开后立刻接 `Viper Strike` 触发**伏击（Ambush）**，接下来 3 次近战攻击全部额外引爆 `Virulent Burst`（注：纯赶路按 `Shroud` 落地后可手动普攻破隐，破隐条件与冷却结算待实测，参考恶魔猫）。
+   * **可选进阶爆发插件（Boss 已中毒时）**：在 **`Shroud`** 进潜行后、接 `Viper Strike` 前，中间穿插 **1–2 发 `Ethereal Knives`（虚空之刃；潜行释放不破潜，`Brutality` 对潜行形态是否生效待实测）**——潜行形态发射收束幽魂匕首挂幽魂穿刺（投射物与穿刺幅度数值待核）；随后立刻按 **`Viper Strike`** 破隐伏击，一刀同时触发 **Shade 复制 + 3 次 `Virulent Burst` 赋能 + 1.0 中毒目标抽穿刺 1.5m 二次爆炸**。纯零天赋投资白嫖，高血量 Boss 嫌手忙可直接跳过。
    * **收尾**：Boss 硬直或换阶段时开启攒满的 **`Plague Bearer`**（释放 6% 存储毒伤并附加一层不占上限的坏死性中毒）；Boss 血量低于 20% 时补满毒层后拉开距离，防止死前自爆。
 
 ---
@@ -117,11 +117,11 @@
 | :--- | :--- | :--- | :--- |
 | **1** | 走上去贴脸按 `Viper Strike` | 少触发 `Virulent Burst`（少 200% more 强毒与 AoE） | 始终点击**近战范围外稍远**的目标触发冲刺 |
 | **2** | 买高火焰/冰霜/闪电点伤的匕首 | 元素点伤对中毒伤害贡献为 **0** | 只看武器**物理伤害**与混沌点伤 |
-| **3** | 单持匕首，或一快一慢混搭双持 | 少 1 层毒上限、少 50% 伤害；慢刀拖垮平均攻速 | 1 级海滩捡刀先不装备、检查点复活白嫖第二把直接双持，换刀尽量**两把一起换** |
+| **3** | 单持匕首，或一快一慢混搭双持 | 少一次命中（双持收益细则待核）；慢刀拖垮平均攻速 | 1 级海滩捡刀先不装备、检查点复活领第二把直接双持（技巧待验证），换刀尽量**两把一起换** |
 | **4** | 22 级直接装 `Poison Trap` 却按不出来 | 陷阱技能要求装备 `Trap` 武器，且坏死毒不扩散 | 轮椅流跳过，或仅在第二武器套放陷阱用于 Boss 补毒 |
 | **5** | 剩下 30 Spirit 开 `Herald of Ash` | 毒流没有火焰过量击杀，完全浪费精神 | 36 级双开 `Herald of Plague` + `Withering Presence` / `Ghost Dance` |
 | **6** | 天赋树全点敏捷，忽略智力 | 后期 `Viper Strike` 升不动级（满级需 86 敏 86 智） | 过路属性点**敏智对半点** |
 | **7** | 开荒期投资暴击率 / 穿刺 / Spectre | 1.0 天赋树删光暴击率、穿刺砍至 20 层、法术幽魂 -55% | 天赋与词缀全程不投资暴击和穿刺（Boss 战仅可零投资白嫖 `Ethereal Knives` 穿刺插件），专注生命、抗性、毒幅度、攻速 |
 | **8** | 用元素暴露（Exposure）辅助毒流 | 暴露仅降元素抗，对混沌毒完全无效 | 31 级准时装备 `Despair` 诅咒降混沌抗 |
-| **9** | 开荒期点 `Killstreak` / `Eclipse`，或盲点 `Lethal Venom` 不验手感 | 前两者 8 秒断档衰减且 Boss 战 0 层；1.0 基础毒 4 秒下 `Lethal Venom` 存在 ~3.08 秒锁毒与潜在锁死双持副手/`Virulent Burst` 风险 | 22 级拿到 **`Lethal Venom`** 后立刻实测双持叠毒；若手感变差，先改点 **`Reaper's Touch`** / `Elusive Shade` 或用渗透者 `Maligaro's Workshop` 过渡，终局再配瞬逝毒或转 `Eclipse` |
+| **9** | 开荒期点 `Killstreak` / `Eclipse`，或盲点 `Lethal Venom` 不验手感 | 前两者 8 秒断档衰减且 Boss 战 0 层；1.0 基础毒 4 秒下 `Lethal Venom` 普通毒锁 1 层（约 3.08 秒一轮）与双持结算顺序风险 | 22 级拿到 **`Lethal Venom`** 后立刻实测双持叠毒；若手感变差，先改点 **`Reaper's Touch`** / `Elusive Shade` 或用渗透者 `Maligaro's Workshop` 过渡，终局再配瞬逝毒或转 `Eclipse` |
 | **10** | 忽视抗性与 6 护符槽 | 1.0 暴露改 `-30%` 元素抗，怪物降抗极痛 | Act 1–4 三系永久抗性必拿，6 个护符槽全部填满 |

@@ -61,7 +61,7 @@ poe2db 页面上写的 `Requires: Level 52` 是**该页面展示用的宝石等�
 | 解锁 | **Tier 1 / 角色 1 级** |
 | 攻击伤害 | **164%**（1 阶技能里极高） |
 | 攻击速度 | 85% 基础 |
-| 魔力消耗 | 22（13 级/52 级面板值；1 级开局仅需约 6–8 魔力） |
+| 魔力消耗 | 22（快照值；低等级面板待核） |
 | 需求 | Dagger（匕首） |
 | 标签 | Attack, AoE, Melee, Strike, **Trigger**, **Chaos** |
 
@@ -75,7 +75,7 @@ Viper Strike
 ├─ 并额外触发 Virulent Burst         ← 自带 AoE
 │    ├─ 59% 攻击伤害
 │    ├─ 1.4 米范围
-│    └─ 200% more 中毒幅度
+│    └─ 200% more 中毒幅度（59%/1.4m/200% 转引自 poe2db，工具快照未载，待核）
 └─ 伏击时，接下来 3 次近战攻击
     首次命中额外触发 Virulent Burst  ← 额外爆发
 ```
@@ -103,7 +103,7 @@ Viper Strike
 > 所以 Act 1-4 的路线可以直接沿用已验证的成熟路径——这是**唯一有现成经验可循的部分**，值得写细。
 >
 > **数据来源与置信度**：
-> - ✅ **任务奖励表**（16 天赋点 / 30% 抗性 / 60 精神）全部来自 poe2brain 实测的 `QuestRewards.lua`，**高置信度**
+> - ✅ **任务奖励表**（16 天赋点 / 30% 抗性 / 60 精神）转引 poe2brain 同步的 `QuestRewards` 数据（源文件为 PoB2 数据，1.0 六幕结构待复核；表内 8 处×2=16 点算术无误），**中置信度**
 > - ✅ **区域名**（Clearfell / Hunting Grounds / Oathm Farmlands / Freythorn / Ogham Manor 等）均可在 poe2brain 核实
 > - ⚠️ **标有 ⚠️ 的区域**（Grelwood / Red Vale、Maraketh Wastes、Temple of Kopec）是**按常规路线推断**，
 >   未逐一核实。实际推进顺序请以游戏内为准。
@@ -150,9 +150,8 @@ Viper Strike
 
 > 精神决定你能开几个光环。
 > `Herald of Plague` 需要 **30 Spirit**（poe2brain 实测 `spirit_cost=30`）。
-> `Plague Bearer` 实测 `spirit_cost=null`——**它本身不保留 Spirit**，所以 36 级拿满 60 精神后还剩 **30 Spirit**。
-> **最优 30 Spirit 双开组合**（均为 Tier 4 / 10 级宝石，不要开无效的火焰光环 `Herald of Ash`）：
-> - **攻坚增伤向：`Withering Presence`（凋零光环，30 Spirit）**——自动对存在范围（Presence）内敌人周期性施加 `Withered`（1.0 改为每层 +5% 承受持续伤害，满 10 层 = **+50% 独立易伤**），开上它 Boss 战全自动挂满枯萎，还能为主技能腾出一个辅助孔。
+> `Plague Bearer` 属于 4 阶持续精神技能（数据库快照 `spirit_cost` 字段为空，不可断言为 0）——**精神占用开服看面板确认，暂按 ~30 精神预留**；若开服确认为 0 精神，36 级拿满 60 精神后可双开 `Herald of Plague`（30）+ 下列任一 30 精神光环；若实际占 30 精神，则在 60 精神阶段于 `Plague Bearer` 与下列光环间二选一（或装备补精神后再全开）：
+> - **攻坚增伤向：`Withering Presence`（凋零光环，30 Spirit）**——自动对存在范围（Presence）内敌人周期性施加 `Withered`（每层枯萎增伤数值待核），开上它 Boss 战全自动挂满枯萎，还能为主技能腾出一个辅助孔。
 > - **防猝死生存向：`Ghost Dance`（鬼舞，30 Spirit，1.0 已移入暗影技能页）**——受击时消耗鬼影按闪避值瞬间回复能量护盾，专治刺客生命池薄怕连续挨打；或选 **`Wind Dancer`（风舞者，30 Spirit）** 提高闪避并在受击时击退近战怪。
 
 #### 永久生命 / 魔力
@@ -185,7 +184,7 @@ Viper Strike
 | **Act 1（3 孔）** | **Viper Strike** | **Deadly Poison I** + **Escalating Poison** | 1 级直接成型（+1 层毒 + 高额毒效） |
 | **Act 2–3（4 孔，25 级起）** | **Viper Strike** | **Deadly Poison II** + **Escalating Poison** + **`Swift Affliction II`**（或刷图用 **`Bursting Plague`**） | 1.0 为 `Swift Affliction I/II` 新增 **30% more 伤害型异常幅度**；`Bursting Plague` 触发中毒尸爆清群 |
 | **Act 4–6（5 孔）** | **Viper Strike** | **Deadly Poison II** + **Escalating Poison** + **`Swift Affliction II`** + **`Withering Touch`** | 1.0 移除 `Withering Touch` 原有 `25% less 伤害` 惩罚，双持 2 次命中自动叠满 10 层枯萎（+50% 承受持续伤害）；若已开 `Withering Presence` 光环，此孔可常驻 **`Bursting Plague`** |
-| **紧急位移（1 级）** | **Shroud** | 无需辅助 | 7 秒瞬发位移打断攻击后摇 + 8 米致盲 Boss + 进潜行触发下一击伏击 |
+| **紧急位移（1 级）** | **Shroud** | 无需辅助 | 7 秒瞬发位移打断攻击后摇 + 致盲 + 进潜行触发下一击伏击（致盲范围待核） |
 
 **为什么选这几个核心辅助**：
 
@@ -193,9 +192,9 @@ Viper Strike
   → poe2brain 抓到的数值为 `-25% 命中伤害 / +75% 毒效果`，但这两个字段在数据里标的是 **`Quality:` 前缀**，可能只是**品质加成**而非基础效果。**基础值需游戏内确认**。
   → 无论如何，Viper Strike 164% 攻击伤害足够高，即使命中伤害打折，毒的总收益仍然显著为正。
 - **Escalating Poison**（Tier 1，1 级可用）：`额外施加 1 层毒，但毒持续时间 -20%`
-  → 毒层数 +1。配合 4 秒基础持续，缩短 20% 后仍有 **3.2 秒**；品质还额外 +1 层（20% 品质时再 +1），是**毒层上限的关键来源**。
+  → 毒层数 +1。配合 4 秒基础持续，缩短 20% 后仍有 **3.2 秒**；工具字段另有 additional stacks 项，品质是否再 +1 待核。
 - **Swift Affliction I / II**（Tier 1 / Tier 2 25 级，**1.0 史诗加强**）：1.0 补丁新增 **`30% more 伤害型异常状态幅度`**（与 `Lethal Venom` 的 30% 加速独立乘算）。
-- **Withering Touch / Bursting Plague**（Tier 1 / Tier 2 25 级）：前者在 1.0 移除了 25% less 伤害惩罚，配合双持高频命中快速叠满 10 层枯萎；后者让中毒敌人死亡时产生范围瘟疫爆发，与 `Herald of Plague` 叠加清场效率翻倍。
+- **Withering Touch / Bursting Plague**（Tier 1 / Tier 2 25 级）：前者据称在 1.0 移除了 25% less 伤害惩罚（待核），配合双持高频命中叠枯萎；后者让中毒敌人死亡时产生范围瘟疫爆发，与 `Herald of Plague` 叠加清场。
 
 #### 区域推进与关键节点
 
@@ -211,10 +210,10 @@ Viper Strike
 
 #### Act 1 重点
 
-1. **凑两把匕首立刻双持**（Glass Shank 掉落等级 1，商人有卖；**海滩白嫖技巧**：开局捡到第一把匕首后先**不要装备**，直接点「在检查点复活」即可再领一把，1 级原地双持）。
+1. **凑两把匕首立刻双持**（Glass Shank 掉落等级 1，商人有卖；**海滩双持技巧（待验证）**：开局捡到第一把匕首后先**不要装备**，直接点「在检查点复活」即可再领一把，1 级原地双持）。
 2. **分段做装纪律（参考 Lazy Exile & ZiggyD）**：Lv.1–4 不花通货；Lv.5 在 **Red Vale** 拿保底底子（`Crone Knife`）蜕变+增幅过渡；Lv.10 `Simple Dagger` 起可用 `Lesser Essence of Abrasion` 洗物理词缀；**通货囤到 Lv.16（Act 2 `Skinning Knife`）集中做装**（点金 4 词 → 崇高凑 6 词 → 工匠打孔插符文），非 SSF 战役绝不烧混沌石；每 10 级更新高回复血药。
 3. **过路天赋敏智对半点**——提前为 `Viper Strike` 双属性需求打底（13 级需 51 敏 / 51 智）；Act 1 顺路可收 Clearfell 营地箱（额外起始技能石）、Mud Burrow `Devourer`（2 级技能石+1 级辅助石）及 Cemetery 特殊墓碑戒指。
-4. **辅助与潜行细节**：`Ethereal Knives` 穿刺插件可放心连 **`Brutality I / II`**（1.0 PN L1371–1373 实锤为 `+25%/+30%` 额外物理伤且**不再禁止混沌伤**，仅 `Pure Brutality` 禁元素/混沌）；纯赶路用 `Shroud` 落地后需**手动普攻一下主动破隐**，否则潜行中无法正常跑冷却（参考恶魔猫 12-10）。
+4. **辅助与潜行细节**：`Ethereal Knives` 穿刺插件可试连 **`Brutality I / II`**（1.0 改为额外物理伤且不再禁止混沌伤，但带 50% less 元素伤；潜行形态不命中，是否吃其加成待实测）；纯赶路用 `Shroud` 落地后可手动普攻破隐（破隐条件与冷却结算待实测，参考恶魔猫 12-10）。
 5. **Freythorn 的 King In The Mists 必打**——+30 精神是开光环的前提；遇到 **Count Geonor**（Act 1 Boss）时，你的 **+10% 冰霜抗** 正好派上用场。
 
 #### 这一阶段你不需要
@@ -233,7 +232,7 @@ Viper Strike
 | 等级 | 技能 | 作用 |
 |---|---|---|
 | 14 | **Shadow Assault**（Tier 5） | 三连击，终结打击造 Shade（可选，轮椅流不用） |
-| 22 | **Poison Trap**（Tier 7，需陷阱武器） | 474% 伤害，不命中但施加 1 层坏死性中毒（**需在第二武器套装备陷阱物品才能释放，且不吃 Herald of Plague 扩散**） |
+| 22 | **Poison Trap**（Tier 7，需陷阱武器） | 不命中但施加坏死性中毒（伤害数值待核；**需在第二武器套装备陷阱物品才能释放**） |
 | **25** | **Deadly Poison II / Swift Affliction II / Bursting Plague**（Tier 2 辅助） | **直接替换升级 Deadly Poison I，4 孔装 Swift Affliction II（30% more 毒幅度）或 Bursting Plague（尸爆）** |
 | **26** | **Herald of Plague**（Tier 8，30 Spirit） | **击杀扩散全部普通毒，清图质变** |
 | 26 | **Grim Bargain**（Tier 8） | 暴击 +5 Darkness（可选，需要 Darkness 体系才用） |
@@ -258,7 +257,7 @@ Viper Strike
 #### Act 2 重点
 
 1. **~22 级完成第一次塞克玛试炼**——PoE2 每次试炼直接给 **2 点升华**，正常可一步点出【前置小点】+ **`Lethal Venom`**（⚠️ **开服实测预警**：1.0 基础毒持续为 4 秒，若实测发现 `Lethal Venom` 锁死双持 `Viper Strike` 副手/`Virulent Burst` 导致前期手感变差，可先点 `Reaper's Touch` 或用渗透者过渡，详见**第六节预警**）
-2. **Plague Bearer 装上**（10 级已解锁，Tier 4，**不占 Spirit**）
+2. **Plague Bearer 装上**（10 级已解锁，Tier 4 精神宝石；精神占用开服看面板确认，暂按 ~30 精神预留）
 3. **26 级装 Herald of Plague**（Tier 8，30 Spirit）——击杀扩散全部毒，清图质变
 4. **护符槽优先**——1.0 有 6 个槽，是刺客脆皮的救命符
 5. Act 2 Boss **Jamanra** 是闪电系，你刚拿的 **+10% 闪电抗** 正好用上
@@ -274,7 +273,7 @@ Viper Strike
 
 | 等级 | 技能 | 作用 |
 |---|---|---|
-| 31 | **Despair**（Tier 9） | **降混沌抗 25%**——毒流核心增益，必装 |
+| 31 | **Despair**（Tier 9） | **降混沌抗（数值待核）**——毒流核心增益，必装 |
 | 41 | **Contingency Plan**（Tier 11） | 刷新所有陷阱冷却（可选） |
 
 #### 区域推进与关键节点
@@ -291,7 +290,7 @@ Viper Strike
 #### Act 3 重点
 
 1. **Despair 一解锁就装**——这是毒流伤害的最大单点提升
-2. **精神累计到 60**：`Herald of Plague` 吃 30，`Plague Bearer` 不占 Spirit，**剩下 30 Spirit 双开 `Withering Presence`（自动枯萎增伤）或 `Ghost Dance`（受击瞬回 ES 防猝死）**
+2. **精神累计到 60**：`Herald of Plague` 吃 30，`Plague Bearer` 精神占用开服看面板确认（暂按 ~30 精神预留）；若面板确认不占精神则**剩下 30 Spirit 双开 `Withering Presence`（自动枯萎增伤）或 `Ghost Dance`（受击瞬回 ES 防猝死）**，若实际占 30 精神则在 `Plague Bearer` 与上述光环间按需取舍或用装备补精神
 3. **三系永久抗性全部拿齐**（冰霜 10% + 闪电 10% + 火焰 10%）
 4. Act 3 Boss **Doryani** 会放闪电，你的闪电抗已经拿了
 
@@ -318,14 +317,14 @@ Root ──▶ (小点) ──▶ Lethal Venom
 
 **为什么只点这一条**：
 - Killstreak 8 秒衰减 → 断节奏就掉
-- Reaper's Touch 只从稀有/传奇获取 + 10 秒清空 → Boss 战永远是 0 层
+- Reaper's Touch 层数只从稀有/传奇获取 + 10 秒清空（其 15% more 被动不依赖层数）
 - Darkness 需要管 Eclipse 的爆发窗口（默认 50 上限下前 4 秒免扣 + 后续加速流失，不计回复总计约 **8.3 秒**，且需先攒满 100 Glory）→ 太复杂
 
 **轮椅的哲学：只吃 Lethal Venom 这一条分支（2 点），剩下 6 点全部跳过或留给别的分支。**（⚠️ 关于前期点 `Lethal Venom` 潜在锁毒/双持手感风险与止损替代方案，见**第六节开服必测预警**。）
 
 > **8 点预算的剩余 6 点怎么花？**
-> - **生存向（含前后期动态切换，参考 Pohx 12-10）**：走**潜行分支**（`-15% 敌侦测小点 + Into the Shadows`，2 点），**开荒期选 `Elusive Shade`**（潜行期间偏斜所有命中，40% 单次防重击保护）；**后期异界全屏弹幕环境**可花少量金币切换同一大点的另一变体 **`Veil of Night`**（被偏斜的命中不打破潜行），防止流弹频繁打断潜行节奏。
-> - **纯被动增伤向**：走**收割分支前两层**（`对传奇 +20% 暴伤小点 + Reaper's Touch`，2 点），即便 Boss 战不攒层数，也提供**对稀有（Rare）与传奇（Unique）敌人常驻 15% more 伤害**（1.0.0 JSON 确认覆盖 Rare），且刷图击杀稀有怪后可自动终结（处决）普通/魔法怪。
+> - **生存向（含前后期动态切换，参考 Pohx 12-10）**：走**潜行分支**（`-15% 敌侦测小点 + Into the Shadows`，2 点），**开荒期选 `Elusive Shade`**（潜行期间偏斜所有命中）；**后期异界全屏弹幕环境**可花少量金币切换同一大点的另一变体 **`Veil of Night`**（被偏斜的命中不打破潜行），防止流弹频繁打断潜行节奏。
+> - **纯被动增伤向**：走**收割分支前两层**（`对传奇 +20% 暴伤小点 + Reaper's Touch`，2 点），即便 Boss 战不攒层数，也提供**对稀有（Rare）与传奇（Unique）敌人常驻 15% more 伤害**（1.0.0 JSON 确认覆盖 Rare）；无限阈值终结联动属暗金 Deathblow 说明，归属待核。
 > - 剩余 2~4 点可留着，或补其他分支的小点凑属性。
 
 #### 区域推进与关键节点
@@ -390,8 +389,8 @@ Viper Strike（主技能）
 └─ [5 孔补] Withering Touch（1.0 移除 25% less 伤害惩罚，自动叠 10 层枯萎）
 Herald of Plague（光环，26 级，30 Spirit，击杀扩散全部普通毒）
 Withering Presence 或 Ghost Dance（36 级拿满 60 Spirit 后双开，30 Spirit）
-Plague Bearer（存毒，10 级，不占 Spirit，绑定武器套 II）
-Despair（诅咒，31 级，降混沌抗 25%，绑定武器套 II）
+Plague Bearer（存毒，10 级，精神占用开服看面板确认、暂按 ~30 精神预留，Lv.31+ 绑定武器套 II；与上项同开需额外精神，靠装备补足或二选一）
+Despair（诅咒，31 级，降混沌抗（数值待核），绑定武器套 II）
 Shroud（1 级瞬发位移，打断攻击后摇躲 Boss 大招 + 致盲 + 白赚伏击）
 ```
 
@@ -403,7 +402,7 @@ Shroud（1 级瞬发位移，打断攻击后摇躲 Boss 大招 + 致盲 + 白赚
 
 - [ ] Viper Strike 到手（**1 级就能拿**）
 - [ ] 插上 Deadly Poison I + Escalating Poison
-- [ ] 找**两把**匕首 → **立刻双持**（海滩捡第一把先不装备，点「在检查点复活」白嫖第二把，Glass Shank drop lvl 1）
+- [ ] 找**两把**匕首 → **立刻双持**（海滩捡第一把先不装备，点「在检查点复活」领第二把，技巧待验证，Glass Shank drop lvl 1）
 - [ ] Beira：+10% 冰霜抗
 - [ ] Crowbell：+2 武器套天赋点
 - [ ] King In The Mists：+30 精神
@@ -413,7 +412,7 @@ Shroud（1 级瞬发位移，打断攻击后摇躲 Boss 大招 + 致盲 + 白赚
 #### Act 2（15-30）
 
 - [ ] **~22 级第一次塞克玛试炼**：直接拿 **2 点升华**，点出【小点】+ **Lethal Venom**
-- [ ] Plague Bearer 装上（10 级已解锁，不占 Spirit）
+- [ ] Plague Bearer 装上（10 级已解锁，精神占用开服看面板确认，暂按 ~30 精神预留）
 - [ ] Poison Trap（22 级，可选——需在第二武器套装备陷阱物品，仅用于 Boss 补 1 层坏死性中毒）
 - [ ] **Herald of Plague 装上（26 级，30 Spirit）**
 - [ ] Kabala：+2 武器套天赋点
@@ -457,7 +456,7 @@ Shroud（1 级瞬发位移，打断攻击后摇躲 Boss 大招 + 致盲 + 白赚
 | **贴身刺击** | 目标已在近战范围内 | 本体命中（双持 = 2 次） | **2 层** |
 | **冲刺刺击** | **目标在近战范围外** | 冲刺 + 本体命中 + **Virulent Burst** | **3 层** |
 
-**核心操作结论：远距离起手比贴身攻击更强。**
+**核心操作结论：远距离起手比贴身攻击更强。**（层数计数基于双持双命中假设，毒层上限规则待核）
 
 因为：
 1. 多一个 Virulent Burst 的伤害（59%）
@@ -489,7 +488,7 @@ PoE2 的毒是 **Chaos DoT**，关键特性：
 - 有 ES 的怪（如蓝怪、某些精英）毒会直接穿透
 - 你不需要把怪打到破盾，毒会自己完成
 
-配合 1.0 的 **中毒基础持续 4 秒**（原 2 秒），毒的总伤害是翻倍的。
+配合 1.0 的 **中毒基础持续 4 秒**（原 2 秒无损输出窗口更宽）。
 
 **正确节奏：上毒 → 走开 → 毒烧死 → 你已经在打下一群了。**
 
@@ -556,7 +555,7 @@ PoE2 的毒是 **Chaos DoT**，关键特性：
 
 ### 4.1 Boss 战的核心矛盾
 
-刺客在 Boss 战有个先天问题：**Killstreak 和 Reaper's Touch 都失效**（前者 8 秒衰减且需要击杀，后者只从稀有/传奇获取）。
+刺客在 Boss 战有个先天问题：**Killstreak 与 Reaper's Touch 的层数都失效**（前者 8 秒衰减且需要击杀，后者层数只从稀有/传奇获取；Reaper 的 15% more 被动不受层数影响）。
 
 但 Viper Strike 毒流**不依赖这两个系统**，所以反而没影响。Boss 战靠的是：
 
@@ -569,7 +568,7 @@ PoE2 的毒是 **Chaos DoT**，关键特性：
 
 ```
 阶段 1：起手（0-3 秒）
-  ├─ 先放 Despair（降混沌抗 25%）
+  ├─ 先放 Despair（降混沌抗（数值待核））
   ├─ 点 Boss → 冲刺 + Burst 起手
   └─ 立刻接 2-3 次 Viper Strike 叠毒
 
@@ -628,7 +627,7 @@ PoE2 的毒是 **Chaos DoT**，关键特性：
 - **这是毒流最舒服的 Boss 类型**
 - 小怪会被你的 AoE 顺带毒死
 - 击杀小怪触发 `Herald of Plague` 扩散
-- 甚至可以靠小怪维持 Killstreak
+- 甚至可以靠小怪积累 Killstreak（限已点 Soul Collector 的配点）
 
 #### 阶段型 Boss（换阶段有动画）
 
@@ -638,7 +637,7 @@ PoE2 的毒是 **Chaos DoT**，关键特性：
 
 ### 4.5 什么时候用 Plague Bearer
 
-**Plague Bearer**（4 阶 / **10 级可用**，**不保留 Spirit**）
+**Plague Bearer**（4 阶 / **10 级可用**，精神占用开服看面板确认，暂按 ~30 精神预留）
 
 > While active, stores a portion of the Poison Damage you deal. Using this Skill unleashes the stored Poison to damage and Poison enemies around you.
 
@@ -683,7 +682,7 @@ PoE2 的毒是 **Chaos DoT**，关键特性：
 
 ### 5.2 Despair 的时机（31 级后）
 
-**Despair**（9 阶 / **31 级**，降混沌抗 25%）
+**Despair**（9 阶 / **31 级**，降混沌抗（数值待核））
 
 - 毒的混沌 DoT 直接吃这个减抗
 - **但它是范围诅咒，有短暂延迟**
@@ -739,9 +738,9 @@ PoE2 的毒是 **Chaos DoT**，关键特性：
 >
 > 1. **为何前期仍需实测防锁毒（但 1.0.0 JSON 已大幅改善）**：1.0 中毒基础持续从 2 秒翻倍至 **4 秒**，就算有 `Lethal Venom` 加速 30%，单层普通毒仍持续 **~3.08 秒**。期间由于互斥规则无法再上普通毒；虽然 1.0.0 JSON 已将坏死毒转化率由 20% 暴涨至 **50%**（16 秒不可缩放，期望叠层翻倍），但 `Viper Strike` 技能原文仍标注双持为「**两把武器分别命中**」，若引擎按先后结算，主手上毒后副手与 `Virulent Burst` 仍存在被锁死的风险——**开服拿一试炼后务必第一时间对着木桩/Boss 实测**。
 > 2. **若实测锁死/手感变差，两条即刻止损路线**：
->    - **刺客内延后点**：一试炼先点 `Reaper's Touch`（对**稀有与传奇**常驻 **15% more** + 刷图无限终结白/蓝怪）或 `Elusive Shade`（受击潜行偏斜保命），等后期有减持续手段后再点 `Lethal Venom`。
->    - **同职业渗透者开荒跳板**：改走 **[渗透者毒匕首开荒指南](poe2_1.0.0_infiltrator_poison_leveling_zh.md)**——拿 **`Maligaro's Workshop`**（穿刺转混沌范围爆，与毒共享混沌增伤 + 神经毒素 **5 秒冰冻级定身**，完美解决 DoT 出伤慢挨打的痛点）+ **`Perfect Crime`**（受击出 Shade + 20% 硬减伤）稳健通完战役，终局目标刺客时再跨升华切换（实际入口与金币成本开服待核）。
-> 3. **终局天花板提示**：`Lethal Venom` 的真正质变在终局高造价「**0.01s 瞬逝毒**」黑科技——靠永恒珠宝 `Undying Hate`（征服 Amanamu）洗多 `Fast Rot` + 血脉辅助 `Cadi's Ire` 把普通毒持续压到 **0.01–0.18 秒**，每秒高频抽 **50%** 概率无限叠 **16 秒**坏死毒（详见 `02-analysis/poe2_1.0.0_assassin_analysis_zh.md` 第 9.4 节）。
+>    - **刺客内延后点**：一试炼先点 `Reaper's Touch`（仅对稀有/传奇 15% more；无限斩杀属 Deathblow 联动待核）或 `Elusive Shade`（受击潜行偏斜保命），等后期有减持续手段后再点 `Lethal Venom`。
+>    - **同职业渗透者开荒跳板**：改走 **[渗透者毒匕首开荒指南](poe2_1.0.0_infiltrator_poison_leveling_zh.md)**——拿 **`Maligaro's Workshop`**（穿刺转混沌范围爆 + 神经毒素定身窗口，原图口径待核，缓解 DoT 出伤慢挨打的痛点）+ **`Perfect Crime`**（受击出 Shade + 20% 硬减伤）稳健通完战役，终局目标刺客时再跨升华切换（实际入口与金币成本开服待核）。
+> 3. **终局天花板提示**：`Lethal Venom` 的真正质变在终局高造价「**0.01s 瞬逝毒**」黑科技——靠永恒珠宝 `Undying Hate`（工具原文为 Ulaman 口径；`Fast Rot`/`Cadi's Ire` 为旧树推算待核）把普通毒持续压到 **0.01–0.18 秒**（推算），每秒高频抽 **50%** 概率无限叠 **16 秒**坏死毒（详见 `02-analysis/poe2_1.0.0_assassin_analysis_zh.md` 第 9.4 节）。
 
 ---
 
@@ -762,7 +761,7 @@ PoE2 的毒是 **Chaos DoT**，关键特性：
 
 > ⚠️ 本文早期版本把双持放在「40 级后补强」，这是**错误**的。双持没有任何等级门槛。
 
-**双持 Viper Strike 的实际数学**（1.0 规则）：
+**双持 Viper Strike 的实际数学**（每击 75% 与毒层 +1 为转引口径待核；平均攻速为 PN 确认）：
 
 | 项目 | 单持 | 双持 |
 |---|---|---|
@@ -772,7 +771,7 @@ PoE2 的毒是 **Chaos DoT**，关键特性：
 | 毒层上限 | 基准 | **+1 层** |
 | 攻速 | 单把武器攻速 | **两把武器的平均值**（1.0 新规，不叠加） |
 
-**净收益：伤害 ×1.5，毒层 +1，攻速不亏不赚。**
+**净收益（按上述口径）：伤害约 ×1.5，攻速取平均值。**
 
 1.0 明确规定（PN 第 704 行）：
 
@@ -800,7 +799,7 @@ PoE2 的毒是 **Chaos DoT**，关键特性：
 | **Arcane Dirk** | 奥术短刀 | **56** | 1.55 APS | Act 6 过渡 |
 | **Cinquedea** | 五指短剑 | **65** | 1.55 APS，最高物理白字 | 终局底子 |
 
-**Glass Shank 是 drop lvl 1 的匕首**——Act 1 海滩开局捡到第一把匕首后**先不要装备**，直接点「在检查点复活（Respawn at checkpoint）」就会再刷出一把，**1 级就能直接双持**；进城后商人处也有基础匕首出售。
+**Glass Shank 是 drop lvl 1 的匕首**——Act 1 海滩开局捡到第一把匕首后**先不要装备**，直接点「在检查点复活（Respawn at checkpoint）」就会再刷出一把（技巧待开服验证），**1 级就能直接双持**；进城后商人处也有基础匕首出售。
 
 ### 7.3 正确时机：**拿到第二把能用的匕首就换**
 
@@ -814,7 +813,7 @@ PoE2 的毒是 **Chaos DoT**，关键特性：
 ### 7.4 1.0 武器符文与神像白嫖方案
 
 1.0 补丁大幅加强了武器镶嵌物，开荒期打孔插符文几乎零成本：
-- **Act 1–3 解决蓝血续航**：双匕首分别镶嵌 1 颗 **`Mind Rune`（心灵符文，1.0 加强至 5–8% 物理伤害吸蓝）** 与 **`Body Rune`（躯体符文，1.0 加强至 5–8% 物理伤害吸血）**，实现双吸永动。
+- **Act 1–3 解决蓝血续航**：双匕首分别镶嵌 1 颗 **`Mind Rune`（心灵符文，吸蓝数值待核）** 与 **`Body Rune`（躯体符文，吸血数值待核）** 解决续航。
 - **Act 4–终局拉高单体上限**：主手换插 **`The Idol of Thruldana`**（1.0 重做为**「目标可额外承受 +1 层你施加的中毒，中毒造成伤害仅慢 10%」**），配合双持 `Viper Strike`（+1 层）与 `Escalating Poison`（+1 层），单目标毒层上限直接再加一层。
 
 ---
@@ -826,9 +825,9 @@ PoE2 的毒是 **Chaos DoT**，关键特性：
 | 改动 | 数值 | 对刺客的意义 |
 |---|---|---|
 | **Charm 槽 3 → 6** | 翻倍 | 6 个免疫覆盖，刺客脆皮的救命符 |
-| 药剂回复率天赋 | ×2.5（多为 25%） | 生命药剂回得更快 |
-| 生命回复天赋 | ×2（多为 20%） | 同上 |
-| 每秒充能天赋 | ×2.5（多为 0.25/s） | 药剂永远有充能 |
+| 药剂回复率天赋 | 大幅提高（数值待核） | 生命药剂回得更快 |
+| 生命回复天赋 | 提高（数值待核） | 同上 |
+| 每秒充能天赋 | 提高（数值待核） | 药剂充能更足 |
 | **药剂期间加成改固定持续时间** | 不再因满血消失 | 以前满血药剂效果就没了，现在能吃满 |
 
 **具体建议**：
@@ -877,7 +876,7 @@ PoE2 的毒是 **Chaos DoT**，关键特性：
 ### Act 5-6（52-65+ 级）
 
 - [ ] 升华点满（优先 Lethal Venom）
-- [ ] 保持双持，两把匕首同步升级（毒层 +1，伤害 ×1.5）
+- [ ] 保持双持，两把匕首同步升级（双持收益按待核口径）
 - [ ] **6 个护符（Charm）全部装满**：解冻、止血、解毒、灭火、接地、防眩晕
 - [ ] 抗性全部拉满（**尤其混沌**，毒流自己也怕毒）
 - [ ] 补 Poison Trap（22 级可装，可选——需在第二武器套装备陷阱物品，仅用于 Boss 补 1 层坏死性中毒）
@@ -905,7 +904,7 @@ PoE2 的毒是 **Chaos DoT**，关键特性：
 | **堆穿刺** | 上限 60 → 20 | 天赋与词缀不投资（Boss 战仅可零投资白嫖 `Ethereal Knives` 穿刺插件） |
 | **用 Spectre 召唤** | 1.0 法术伤害 -55%（20 级） | 不碰 |
 | **不堆抗性** | 1.0 暴露 -30%，怪物降抗更狠 | 抗性优先级拉到最高 |
-| **单匕首** | 少 1 层毒上限、少 50% 伤害 | **1 级海滩捡刀先不装备、检查点复活白嫖第二把直接双持** |
+| **单匕首** | 少一次命中（双持收益待核） | **1 级海滩捡刀先不装备、检查点复活领第二把直接双持（技巧待验证）** |
 | **一快一慢的匕首** | 1.0 双持用平均攻速，慢刀拖后腿 | 两把匕首尽量同步升级 |
 
 ### 操作类
@@ -948,16 +947,16 @@ Viper Strike 的冲刺不只是攻击，**也是位移**：
 * **前置条件**：装备 1 阶技能 **`Ethereal Knives`（虚空之刃）**，且确保 Boss 身上**已有毒层**。
 * **操作序列**：按 **`Shroud`** 进潜行后，在接 `Viper Strike` 之前，先朝 Boss 丢 **1–2 发 `Ethereal Knives`**，再立刻按 **`Viper Strike`** 破隐冲刺伏击。
 * **为什么能白嫖爆发**：
-  1. `Ethereal Knives` 是 1.0 **唯一从潜行释放不打破潜行**的技能（双持多 35% 投射物，自带高额穿刺幅度，潜行形态发射收束幽魂匕首施加幽魂穿刺）。
-  2. 随后 `Viper Strike` 破隐伏击一刀同时吃满三重收益：**`Shroud` 留下的 Shade 复制攻击（50% less）+ 后续 3 次 `Virulent Burst` 赋能 + 1.0 新增「从已中毒目标抽取穿刺触发 1.5m 二次物理爆炸」**。
+  1. `Ethereal Knives` 从潜行释放不打破潜行（投射物与穿刺幅度数值待核，潜行形态发射收束幽魂匕首施加幽魂穿刺）。
+  2. 随后 `Viper Strike` 破隐伏击一刀同时吃三重收益：**`Shroud` 留下的 Shade 复制攻击（50% less，关键词口径待核）+ 后续 3 次 `Virulent Burst` 赋能 + 从已中毒目标抽取穿刺的二次爆炸**。
 * **轮椅边界**：纯零天赋、零词缀投资的白嫖插件，只在打高血量单体 Boss 时锦上添花；嫌手忙或懒得多按一个键直接跳过，完全不影响轮椅流通关。
 
 ### 12.3 毒层上限的利用
 
-双持 Viper Strike 有 `+1 毒层上限`。
+双持 Viper Strike 的毒层增益待核（见 7.1 节口径）。
 
 加上：
-- `Escalating Poison`（+1 层，20% 品质再 +1）
+- `Escalating Poison`（+1 层；品质是否再 +1 待核）
 - 主手镶嵌 `The Idol of Thruldana`（+1 层）
 - 天赋树的毒层上限（如果有）
 
@@ -966,8 +965,8 @@ Viper Strike 的冲刺不只是攻击，**也是位移**：
 ### 12.4 终局转型桥梁（Act 6 通关后 → `Eclipse + 3 Shade` 爆发流）
 
 当你用本轮椅方案顺利通关 Act 6、进入异界图鉴（Endgame）并凑齐高物理匕首与生存装后，如果觉得纯毒持续输出打巅峰 Boss 偏慢，只需通过金币洗点即可无缝转型为高上限爆发流（完整洗点、换装、连线与操作轴见 **[刺客终局转型指南：Eclipse + 3 Shade 爆发流](poe2_1.0.0_assassin_endgame_eclipse_zh.md)**）：
-- **升华调整（集齐 8 点）**：**首转推荐零洗点**——保留开荒 `Lethal Venom`（2 点），按 1.0.0 JSON 实测拓扑补齐 **`Elusive Shade → Dark Fortune`（4 点，受击潜行偏斜 + 每秒回 3 黑暗 / +100% more 伏击）** + **`Marked for Death`（2 点，独立终点，`Assassin's Mark` +12.5~14.2% 总暴击率）**；后期彻底毕业后再视情况把 `Lethal Venom` 洗为 `Reaper's Touch`（2 点）。
-- **技能扩充**：加入 52 级解锁的 **`Eclipse`**（前 4 秒不扣黑暗、第 5 秒起 `6/s` 按每秒 +40% 加速流失，默认 50 上限无回复约 **8.3 秒**、含 `Dark Fortune` 3/s 约 **8.9–9.0 秒**窗口内所有攻击视为满额 Darkness 伏击且 Shade 不过期）+ `Shadow Assault` / `Shadow Extraction` 铺满 3 个 Shade，在保留 `Viper Strike` 毒体系的同时获得 **5.0~5.25 倍**理论爆发乘区。
+- **升华调整（集齐 8 点）**：**首转推荐零洗点**——保留开荒 `Lethal Venom`（2 点），按汇聚拓扑补齐 **`Elusive Shade → Dark Fortune`（4 点，受击潜行偏斜 + 每秒回 3 黑暗，满额增伤待核）** + **`Marked for Death`（2 点，独立终点，`Assassin's Mark` 约 +12.5~14.2% 总暴率为推算待核）**；后期彻底毕业后再视情况把 `Lethal Venom` 洗为 `Reaper's Touch`（2 点）。
+- **技能扩充**：加入 52 级解锁的 **`Eclipse`**（前 4 秒不扣黑暗、第 5 秒起 `6/s` 按每秒 +40% 加速流失，默认 50 上限无回复约 **8.3 秒**、含 `Dark Fortune` 3/s 约 **8.9–9.0 秒**窗口内所有攻击视为满额 Darkness 伏击且 Shade 不过期）+ `Shadow Assault` / `Shadow Extraction` 铺满 3 个 Shade，在保留 `Viper Strike` 毒体系的同时获得理论爆发乘区（推算口径待实测）。
 
 ---
 
@@ -992,7 +991,7 @@ Viper Strike 的冲刺不只是攻击，**也是位移**：
 
 | 数据 | 来源 | 置信度 |
 |---|---|---|
-| Viper Strike 数值（164%、100% more 毒、Burst 59%/1.4m/200% more） | poe2db 1.0.0 页 | **高** |
+| Viper Strike 数值（164%、100% more 毒、Burst 59%/1.4m/200% more） | poe2db 1.0.0 页转引（工具快照仅确认 164%/85%） | **中** |
 | Viper Strike 是 Tier 1 | poe2db（已用 Spark/Fireball/Gas Arrow 基准校验） | **高** |
 | Deadly Poison I / Escalating Poison 数值 | poe2brain 0.5.5 实测 | **高** |
 | 1.0 中毒 4 秒 / 天赋树删毒来源 | PN 原文 | **高** |
@@ -1000,14 +999,14 @@ Viper Strike 的冲刺不只是攻击，**也是位移**：
 | 毒穿透能量护盾 | poe2brain 关键词页（EnergyShield） | **高** |
 | Herald of Plague 扩散全部毒 | PN 原文第 1229 行 | **高** |
 | Plague Bearer 4 阶/10 级、6% 存储 | poe2brain + PN | **高** |
-| Despair 9 阶/31 级、-25% 混沌抗 | poe2brain 关键词页 | **高** |
+| Despair 9 阶/31 级、降混沌抗 | poe2brain 关键词页（减抗数值未在工具返回中确认） | **中** |
 | 双持规则（平均攻速、两次独立命中） | PN 原文第 704/705/728 行 | **高** |
 | 1.0 冷却新规则 | PN 原文第 1008-1010 行 | **高** |
 | 匕首基底掉落等级 | poe2brain 0.5.5 实测 | **高** |
-| Act 1-4 任务奖励（16 天赋点 / 30% 抗性 / 60 精神） | poe2brain 0.5.5 实测（PoB2 QuestRewards.lua） | **高** |
+| Act 1-4 任务奖励（16 天赋点 / 30% 抗性 / 60 精神） | poe2brain 同步数据（源文件为 0.5 时代 PoB2 QuestRewards.lua，1.0 结构待复核） | **中** |
 | Act 1-4 内容未改动 | PN 原文（仅移除 Interludes） | **高** |
 | **Herald of Plague = 8 阶 / 26 级 / 30 Spirit** | poe2brain 实测（required_level=26, spirit_cost=30） | **高** |
-| **Plague Bearer 不占 Spirit** | poe2brain 实测（spirit_cost=null） | **高** |
+| **Plague Bearer 精神占用待开服确认** | 数据库 `spirit_cost=null` 但属持续精神技能，暂按 ~30 精神预留 | **中（待实机）** |
 | Escalating Poison（+1 毒层 / -20% 持续） | poe2brain 实测 | **高** |
 | Lethal Venom 效果 | OCR（公告图） | **中高** |
 | **Deadly Poison I 的 -25%/+75%** | poe2brain 字段标 `Quality:` 前缀，**基础值存疑** | **中** |
@@ -1019,7 +1018,7 @@ Viper Strike 的冲刺不只是攻击，**也是位移**：
 
 > **本文件已于 2026-12-08 复核**，修正项：
 > - `Herald of Plague` 从「Act 2 开头」改为「**26 级**」（原文误标为早期可用）
-> - `Plague Bearer` 从「30 Spirit」改为「**不占 Spirit**」
+> - `Plague Bearer` 因数据库快照 `spirit_cost=null` 曾误标为不占 Spirit，已修正为「**精神占用开服看面板确认，暂按 ~30 精神预留**」
 > - `Deadly Poison I` 的数值标注了不确定性（数据字段带 `Quality:` 前缀），并在 25 级补充 `Deadly Poison II` 升级节点
 > - 补充 `Poison Trap` 需第二武器套装备陷阱物品（`Requires: Trap`）及坏死性中毒不扩散的限制
 > - 修正装备优先级表中「混沌伤害」对中毒 DoT 贡献的表述，补全 `Elusive Shade` 单次破潜与 `Reaper's Touch` 15% more 对传奇被动备选
